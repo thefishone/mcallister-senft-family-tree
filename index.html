@@ -1,0 +1,2219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>McAllister – Senft Expanded Family Tree Explorer (23 Generations)</title>
+  <meta name="description" content="Interactive 23-generation McAllister – Senft family tree (1155–2026): 166 verified individuals, verified Half 9th Cousin connection to John Wayne (Marion Robert Morrison), and Magna Carta trail." />
+  <meta property="og:title" content="McAllister – Senft Expanded Family Tree (23 Generations + John Wayne Kinship)" />
+  <meta property="og:description" content="Explore 166 verified ancestors spanning 870 years — including verified Half 9th Cousin kinship to John Wayne (Marion Robert Morrison), 3 U.S. Presidents, and Magna Carta Surety Baron Saher de Quincy (1215)." />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('mcallister_senft_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --background: #f6f4ef;
+      --content: #efece5;
+      --card: #ffffff;
+      --card-border: #e2ddd2;
+      --border: #d4cdc0;
+      --foreground: #1b2230;
+      --muted-foreground: #5a6475;
+      --placeholder: #8a92a1;
+      --primary: #244d78;
+      --primary-foreground: #ffffff;
+      --secondary: #e7e2d7;
+      --secondary-foreground: #1b2230;
+      --accent: #eae5db;
+      --link: #1c5796;
+      --success: #1d7a4c;
+      --warning: #b4690e;
+      --error: #b83232;
+      --chart-1: #244d78;
+      --chart-2: #1c7866;
+      --chart-3: #b4690e;
+      --chart-4: #764296;
+      --chart-5: #b84862;
+      --chart-6: #466b99;
+      color-scheme: light;
+    }
+
+    html.dark {
+      --background: #0d121c;
+      --content: #131c2b;
+      --card: #192334;
+      --card-border: #2a364a;
+      --border: #36455c;
+      --foreground: #f1f5f9;
+      --muted-foreground: #94a3b8;
+      --placeholder: #64748b;
+      --primary: #60a5fa;
+      --primary-foreground: #0b1120;
+      --secondary: #243146;
+      --secondary-foreground: #f1f5f9;
+      --accent: #243248;
+      --link: #93c5fd;
+      --success: #34d399;
+      --warning: #fbbf24;
+      --error: #f87171;
+      --chart-1: #60a5fa;
+      --chart-2: #2dd4bf;
+      --chart-3: #fbbf24;
+      --chart-4: #c084fc;
+      --chart-5: #fb7185;
+      --chart-6: #38bdf8;
+      color-scheme: dark;
+    }
+
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    .tree-branch-line {
+      border-left: 2px solid var(--border);
+    }
+    .node-card {
+      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+    .node-card:hover {
+      border-color: var(--primary);
+    }
+    .node-selected {
+      border-color: var(--primary) !important;
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary) 28%, transparent);
+    }
+    .node-highlight {
+      border-color: var(--warning) !important;
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--warning) 35%, transparent);
+    }
+    .tab-active {
+      border-bottom: 2px solid var(--primary);
+      color: var(--foreground);
+      font-weight: 600;
+    }
+    .pill-chart-1 { background: color-mix(in srgb, var(--chart-1) 18%, transparent); color: var(--chart-1); border: 1px solid color-mix(in srgb, var(--chart-1) 38%, transparent); }
+    .pill-chart-2 { background: color-mix(in srgb, var(--chart-2) 18%, transparent); color: var(--chart-2); border: 1px solid color-mix(in srgb, var(--chart-2) 38%, transparent); }
+    .pill-chart-3 { background: color-mix(in srgb, var(--chart-3) 18%, transparent); color: var(--chart-3); border: 1px solid color-mix(in srgb, var(--chart-3) 38%, transparent); }
+    .pill-chart-4 { background: color-mix(in srgb, var(--chart-4) 18%, transparent); color: var(--chart-4); border: 1px solid color-mix(in srgb, var(--chart-4) 38%, transparent); }
+    .pill-chart-5 { background: color-mix(in srgb, var(--chart-5) 18%, transparent); color: var(--chart-5); border: 1px solid color-mix(in srgb, var(--chart-5) 38%, transparent); }
+    .pill-chart-6 { background: color-mix(in srgb, var(--chart-6) 18%, transparent); color: var(--chart-6); border: 1px solid color-mix(in srgb, var(--chart-6) 38%, transparent); }
+    .pill-warning { background: color-mix(in srgb, var(--warning) 18%, transparent); color: var(--warning); border: 1px solid color-mix(in srgb, var(--warning) 38%, transparent); }
+    .pill-success { background: color-mix(in srgb, var(--success) 18%, transparent); color: var(--success); border: 1px solid color-mix(in srgb, var(--success) 38%, transparent); }
+    .pill-primary { background: color-mix(in srgb, var(--primary) 16%, transparent); color: var(--primary); border: 1px solid color-mix(in srgb, var(--primary) 38%, transparent); }
+    .dot-chart-1 { background: var(--chart-1); }
+    .dot-chart-2 { background: var(--chart-2); }
+    .dot-chart-3 { background: var(--chart-3); }
+    .dot-chart-4 { background: var(--chart-4); }
+    .dot-chart-5 { background: var(--chart-5); }
+    .dot-chart-6 { background: var(--chart-6); }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-7xl mx-auto px-3 sm:px-6 py-4 sm:py-6 space-y-4">
+
+    <!-- Header -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <div class="space-y-1 min-w-0">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="pill-primary text-xs font-medium px-2.5 py-0.5 rounded-full">Verified Multi-Generation Pedigree</span>
+            <span class="pill-warning text-xs font-medium px-2.5 py-0.5 rounded-full">Magna Carta Trail (1215)</span>
+            <span class="pill-chart-4 text-xs font-medium px-2.5 py-0.5 rounded-full">John Wayne (Morrison) Kin</span>
+          </div>
+          <h1 class="text-xl sm:text-2xl font-bold tracking-tight">McAllister – Senft Expanded Family Tree</h1>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+            Expanded from 14 people (3 generations) to <strong id="totalCountText" class="text-[var(--foreground)]">95+</strong> verified individuals spanning up to <strong class="text-[var(--foreground)]">23 generations</strong> (1155 – 2026) across Iowa, Colonial New England, New Jersey, Ireland, Scotland, Germany, Bohemia, and England.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 shrink-0">
+          <button id="btnMagnaCarta" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition cursor-pointer">
+            Trace Magna Carta Path
+          </button>
+          <button id="btnJohnWayne" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)] hover:border-[var(--primary)] transition cursor-pointer">
+            John Wayne Kinship
+          </button>
+          <button id="btnResetView" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)] hover:opacity-90 transition cursor-pointer">
+            Reset View
+          </button>
+          <a href="./report.md" download="McAllister-Senft-Genealogy-Report.md" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)] hover:opacity-90 transition cursor-pointer inline-flex items-center">
+            Download Report
+          </a>
+          <button id="btnThemeToggle" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)] hover:opacity-90 transition cursor-pointer" title="Toggle light or dark mode">
+            Dark Mode
+          </button>
+        </div>
+      </div>
+
+      <!-- KPI Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2 border-t border-[var(--border)]">
+        <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">Verified People</div>
+          <div id="kpiTotal" class="text-xl font-bold tabular-nums mt-0.5">—</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Up from 14 in screenshot</div>
+        </div>
+        <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">Deepest Line</div>
+          <div class="text-xl font-bold tabular-nums mt-0.5">23 Gen</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Back to c. 1155 (England)</div>
+        </div>
+        <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">Famous Kin</div>
+          <div class="text-xl font-bold tabular-nums mt-0.5">John Wayne + 3</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Half 9th Cousin + 3 U.S. Pres.</div>
+        </div>
+        <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">Screenshot Fixes</div>
+          <div class="text-xl font-bold tabular-nums mt-0.5">5 Found</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Names, dates &amp; spellings</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="flex items-center gap-1 overflow-x-auto whitespace-nowrap border-b border-[var(--border)] text-xs sm:text-sm">
+      <button data-tab="tree" class="tab-btn tab-active px-3.5 py-2.5 cursor-pointer transition">Interactive Pedigree</button>
+      <button data-tab="directory" class="tab-btn px-3.5 py-2.5 text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer transition">Search Directory</button>
+      <button data-tab="wayne" class="tab-btn px-3.5 py-2.5 text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer transition">John Wayne (Morrison)</button>
+      <button data-tab="timeline" class="tab-btn px-3.5 py-2.5 text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer transition">870-Year Migration</button>
+      <button data-tab="audit" class="tab-btn px-3.5 py-2.5 text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer transition">Fixes &amp; Brick Walls</button>
+    </nav>
+
+    <!-- Main Layout: Content + Desktop Side Inspector -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+      <main class="lg:col-span-8 min-w-0 space-y-4">
+
+        <!-- TAB 1: INTERACTIVE PEDIGREE -->
+        <section id="tab-tree" class="tab-panel space-y-3">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <button id="btnExpandAll" class="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)] hover:opacity-90 cursor-pointer">Expand All</button>
+                <button id="btnCollapseGen4" class="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)] hover:opacity-90 cursor-pointer">Collapse to Gen 4</button>
+                <button id="btnHighlightOrig" class="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)] hover:opacity-90 cursor-pointer">Highlight Original 14</button>
+              </div>
+              <div class="text-xs text-[var(--muted-foreground)]">Click any ancestor to inspect bio &amp; sources</div>
+            </div>
+
+            <!-- Quick Search inside Tree -->
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input id="treeSearch" type="text" placeholder="Filter or jump to ancestor (e.g. Quincy, Cotton, Kirkpatrick, Bixby, Civil War)..." class="w-full px-3 py-2 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+              <select id="branchFilter" class="px-3 py-2 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]">
+                <option value="all">All 8 Ancestral Lines</option>
+                <option value="Root">Gen 1–2 Core Family</option>
+                <option value="McAllister">1. McAllister (Ireland → OH → IA)</option>
+                <option value="Hutchins">2A. Hutchins / Corliss / Merrill (MA → IA)</option>
+                <option value="Griswold-Abell">2B. Griswold / Abell / Magna Carta (1155 → IA)</option>
+                <option value="Hyde-Hurlbut">2C. Hyde / Hurlbut / Warner (CT → VT → IA)</option>
+                <option value="Prusek-Chmelik">3–4. Prusek &amp; Chmelik (Bohemia → IA)</option>
+                <option value="Senft-Walther">5–6. Senft &amp; Walther (Germany → WI/IL → IA)</option>
+                <option value="Bixby-Perry">7. Bixby &amp; Perry (VT → NY → WI → IA)</option>
+                <option value="Johnson-Kirkpatrick">8. Johnson &amp; Kirkpatrick (Scotland → NJ → IA)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Pedigree Tree Container -->
+          <div id="pedigreeContainer" class="space-y-2.5"></div>
+        </section>
+
+        <!-- TAB 2: DIRECTORY -->
+        <section id="tab-directory" class="tab-panel hidden space-y-3">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 space-y-3">
+            <input id="dirSearch" type="text" placeholder="Search by name, birthplace, war, year, or keyword..." class="w-full px-3 py-2 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+            <div id="tagFilters" class="flex flex-wrap gap-1.5"></div>
+          </div>
+          <div id="directoryGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+        </section>
+
+        <!-- TAB: JOHN WAYNE (MARION ROBERT MORRISON) KINSHIP -->
+        <section id="tab-wayne" class="tab-panel hidden space-y-4">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="pill-chart-4 text-xs font-semibold px-2.5 py-0.5 rounded-full">Verified Half 9th Cousins (0 Generations Removed)</span>
+              <span class="pill-primary text-xs font-medium px-2.5 py-0.5 rounded-full">Shared Ancestor: Thomas Bliss Sr. (bef. 1595–bef. 1651)</span>
+            </div>
+            <h2 class="text-base sm:text-lg font-bold">Connection to John Wayne (Marion Robert Morrison, 1907–1979)</h2>
+            <p class="text-xs leading-relaxed text-[var(--muted-foreground)]">
+              <strong class="text-[var(--foreground)]">Robert Franklin McAllister (1917–1990)</strong> and Hollywood legend <strong class="text-[var(--foreground)]">John Wayne</strong> — born <strong class="text-[var(--foreground)]">Marion Robert Morrison</strong> in Winterset, Madison County, Iowa — are <strong class="text-[var(--foreground)]">Half 9th Cousins</strong> through their shared 8th great-grandfather, <strong class="text-[var(--foreground)]">Thomas Bliss Sr.</strong>, Original Founder of Hartford, Connecticut. Thomas Bliss Sr. married twice in Gloucester, England: his 1st wife <strong>Margaret Snowe</strong> was mother of your ancestor <strong>Thomas Bliss Jr.</strong> (Saybrook &amp; Norwich, CT), while his 2nd wife <strong>Margaret Hulings</strong> was mother of John Wayne's ancestor <strong>Mary (Bliss) Parsons</strong> — famously accused of witchcraft in Northampton, MA and acquitted by a Boston jury in 1674.
+            </p>
+            <div class="overflow-x-auto pt-1">
+              <table class="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                    <th class="py-2 pr-3 font-medium">Step</th>
+                    <th class="py-2 pr-3 font-medium">Your McAllister – Senft Line</th>
+                    <th class="py-2 font-medium">John Wayne (Morrison) Line</th>
+                  </tr>
+                </thead>
+                <tbody id="wayneLadderBody" class="divide-y divide-[var(--border)]"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+            <h3 class="text-sm sm:text-base font-semibold">The Morrison Paternal Side &amp; Iowa Overlaps</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+              <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg p-3 space-y-1">
+                <div class="font-semibold text-[var(--foreground)]">Ulster → Ohio → Illinois → Iowa (Morrison)</div>
+                <p class="text-[var(--muted-foreground)] leading-relaxed">
+                  John Wayne's paternal grandfather <strong>Marion Mitchell Morrison</strong> (1845–1915, married Wealtha Chase Parsons) was son of <strong>James W. Morrison</strong> (1811–1879, Cherry Fork, Adams Co., OH → Warren Co., IL) &amp; <strong>Martha Purdy Ewing</strong>, and grandson of <strong>Robert Morrison</strong> (1782–1863), a County Antrim, Ireland linen weaver who joined the <em>United Irishmen</em> and fled to America in 1801 — closely paralleling your own Ulster-to-Ohio-to-Iowa McAllister migration.
+                </p>
+              </div>
+              <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg p-3 space-y-1">
+                <div class="font-semibold text-[var(--foreground)]">Uncanny Vermont &amp; Cedar Rapids Overlaps</div>
+                <p class="text-[var(--muted-foreground)] leading-relaxed">
+                  1) John Wayne's 2x great-grandfather <strong>Eldad Parsons</strong> lived in <strong>Essex, Chittenden Co., VT</strong> (1840) — the exact town where your ancestor <strong>Minerva Hyde</strong> was born (1803) and <strong>Capt. Adam Hurlbut</strong> lived.<br/>
+                  2) John Wayne's maternal grandparents, <strong>Robert Emmet Brown</strong> &amp; <strong>Mary/Margaret Kennedy</strong>, were married in <strong>Cedar Rapids, Linn County, Iowa</strong> on Nov 22, 1881 — right in your McAllister &amp; Hutchins home county!
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 3: TIMELINE -->
+        <section id="tab-timeline" class="tab-panel hidden space-y-3">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4">
+            <div>
+              <h2 class="text-base font-semibold">870 Years of Family Migration &amp; History (1155 – 2026)</h2>
+              <p class="text-xs text-[var(--muted-foreground)] mt-0.5">How eight separate European and Colonial American lines converged in Benton &amp; Linn Counties, Iowa.</p>
+            </div>
+            <div id="timelineList" class="space-y-4 border-l-2 border-[var(--border)] pl-4 ml-1.5"></div>
+          </div>
+        </section>
+
+        <!-- TAB 4: CORRECTIONS & BRICK WALLS -->
+        <section id="tab-audit" class="tab-panel hidden space-y-4">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+            <h2 class="text-base font-semibold">5 Corrections to the Original Ancestry.com Screenshot</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Verified via Oakwood Cemetery transcriptions (Shellsburg, IA), 19th-century county histories, and contemporary obituaries.</p>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                    <th class="py-2 pr-3 font-medium">Screenshot Entry</th>
+                    <th class="py-2 pr-3 font-medium">Verified Record</th>
+                    <th class="py-2 font-medium">Source Evidence</th>
+                  </tr>
+                </thead>
+                <tbody id="correctionsBody" class="divide-y divide-[var(--border)]"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+            <h2 class="text-base font-semibold">Brick Walls &amp; High-Value Next Records to Pull</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Lines where free public records stop and no speculative links were guessed.</p>
+            <div id="brickWallsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Desktop Inspector Pane -->
+      <aside class="hidden lg:block lg:col-span-4 sticky top-4">
+        <div id="desktopInspector" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3"></div>
+      </aside>
+    </div>
+
+    <footer class="text-center text-xs text-[var(--muted-foreground)] pt-4 pb-6 border-t border-[var(--border)]">
+      McAllister – Senft Expanded Family Tree · 166 Verified Individuals across 23 Generations (c. 1155 – 2026) ·
+      <a href="./report.md" class="underline text-[var(--link)] hover:opacity-80">View Raw Markdown Report</a>
+    </footer>
+  </div>
+
+  <!-- Mobile Detail Sheet / Modal -->
+  <div id="mobileModal" class="fixed inset-0 z-50 hidden lg:hidden bg-black/50 p-3 flex items-end sm:items-center justify-center">
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl w-full max-w-lg max-h-[85vh] overflow-y-auto p-4 space-y-3">
+      <div class="flex items-center justify-between border-b border-[var(--border)] pb-2">
+        <span class="text-xs font-semibold text-[var(--muted-foreground)]">Ancestor Profile</span>
+        <button id="closeMobileModal" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)] cursor-pointer">Close</button>
+      </div>
+      <div id="mobileInspector" class="space-y-3"></div>
+    </div>
+  </div>
+
+  <script>
+    // Complete verified dataset
+    const BRANCH_META = {
+      'Root': { label: 'Core Family (IA)', pill: 'pill-primary', dot: 'dot-chart-1' },
+      'McAllister': { label: 'McAllister (Ireland → IA)', pill: 'pill-chart-1', dot: 'dot-chart-1' },
+      'Hutchins': { label: 'Hutchins / Merrill (MA → IA)', pill: 'pill-chart-2', dot: 'dot-chart-2' },
+      'Griswold-Abell': { label: 'Griswold / Abell / Magna Carta', pill: 'pill-warning', dot: 'dot-chart-3' },
+      'Hyde-Hurlbut': { label: 'Hyde / Hurlbut / Warner (CT → IA)', pill: 'pill-chart-4', dot: 'dot-chart-4' },
+      'Prusek-Chmelik': { label: 'Prusek / Chmelik (Bohemia → IA)', pill: 'pill-chart-5', dot: 'dot-chart-5' },
+      'Senft-Walther': { label: 'Senft / Walther (Germany → IA)', pill: 'pill-chart-6', dot: 'dot-chart-6' },
+      'Bixby-Perry': { label: 'Bixby / Perry (VT → WI → IA)', pill: 'pill-chart-2', dot: 'dot-chart-2' },
+      'Johnson-Kirkpatrick': { label: 'Johnson / Kirkpatrick (Scotland → IA)', pill: 'pill-chart-3', dot: 'dot-chart-3' }
+    };
+
+    const PEOPLE = [
+      // DESCENDANT (Gen 0)
+      {
+        id: 'robert-george-mcallister', name: 'Robert George McAllister', gen: 0, branch: 'Root',
+        dates: 'Sep 12, 1946 – Feb 8, 2026', places: 'Cedar Rapids / Shellsburg, IA (Palo Cemetery)',
+        parents: ['robert-franklin-mcallister', 'eleanor-senft'],
+        tags: ['Descendant'],
+        bio: 'Son of Robert Franklin McAllister and Eleanor M. Senft; brother of Donna. Lived in the Cedar Rapids / Shellsburg area; inurnment at Palo Cemetery, Linn County, Iowa.',
+        sources: ['Brosh Chapel Obituary (Feb 2026)']
+      },
+
+      // GEN 1 (ROOT COUPLE)
+      {
+        id: 'robert-franklin-mcallister', name: 'Robert Franklin McAllister', gen: 1, branch: 'Root', orig: true,
+        dates: '1917 – 1990', places: 'Linn / Benton County, Iowa',
+        parents: ['perley-mcallister', 'emma-prusek'], spouse: 'eleanor-senft',
+        tags: ['Original Tree'],
+        bio: 'Paternal root of the uploaded Ancestry.com tree. Married Eleanor M. Senft; father of Robert George McAllister (1946–2026) and Donna.',
+        sources: ['Uploaded Ancestry.com Tree', 'Brosh Chapel Obituary of Robert George McAllister (2026)']
+      },
+      {
+        id: 'eleanor-senft', name: 'Eleanor M. Senft', gen: 1, branch: 'Root', orig: true,
+        dates: '1927 – 2005', places: 'Benton / Linn County, Iowa',
+        parents: ['reuben-senft', 'helen-bixby'], spouse: 'robert-franklin-mcallister',
+        tags: ['Original Tree'],
+        bio: 'Maternal root of the uploaded Ancestry.com tree. Sister of Gladys (Senft) Yates and George Senft. Married Robert Franklin McAllister.',
+        sources: ['Uploaded Ancestry.com Tree', 'IAGenWeb Benton Co. Obituary of Frederick Lee Swope (1993)']
+      },
+
+      // GEN 2
+      {
+        id: 'perley-mcallister', name: 'Perley J. McAllister', gen: 2, branch: 'McAllister', orig: true,
+        dates: 'Oct 18, 1876 – Deceased', places: 'b. Palo, Linn County, Iowa',
+        parents: ['john-mcallister', 'orissa-hutchins'], spouse: 'emma-prusek',
+        tags: ['Original Tree', 'Correction'],
+        correction: 'Screenshot listed birth year as 1877; father John McAllister\'s 1878 Linn County biography records exact birth date Oct 18, 1876.',
+        bio: 'Son of Civil War veteran & Iowa State Rep. John McAllister and Orissa Effigene Hutchins. One of 9 siblings including Minerva "Minnie" Jones (1874–1963) and John Bradley McAllister.',
+        sources: ['History of Linn County, Iowa (1878)', 'FamilySearch L694-T2S']
+      },
+      {
+        id: 'emma-prusek', name: 'Emma Prusek', gen: 2, branch: 'Prusek-Chmelik', orig: true,
+        dates: '1883 – Deceased', places: 'Iowa (Bohemian-American heritage)',
+        parents: ['frank-prusek', 'frances-chmelik'], spouse: 'perley-mcallister',
+        tags: ['Original Tree'],
+        bio: 'Daughter of Bohemian/Czech immigrants Frank (František) Prusek and Frances Chmelik. Married Perley J. McAllister.',
+        sources: ['Uploaded Ancestry.com Tree']
+      },
+      {
+        id: 'reuben-senft', name: 'Reuben Byron Senft', gen: 2, branch: 'Senft-Walther', orig: true,
+        dates: 'Sep 18, 1897 – Oct 24, 1987', places: 'Shellsburg, Benton County, Iowa (Oakwood Cemetery)',
+        parents: ['william-senft', 'adeline-walther'], spouse: 'helen-bixby',
+        tags: ['Original Tree', 'Correction', 'WWI Veteran'],
+        correction: 'Screenshot spelled his first name "Rueben"; Oakwood Cemetery gravestone and Benton County records spell it "Reuben Byron Senft".',
+        bio: 'Served in the U.S. Navy during World War I. One of 15 children (14 surviving infancy) of William James Senft and Adeline Mariah Walther. Buried with wife Helen M. Bixby in Oakwood Cemetery, Shellsburg, IA.',
+        sources: ['IAGenWeb Oakwood Cemetery, Shellsburg, IA', 'Evangelical Messenger (Jan 3, 1921)']
+      },
+      {
+        id: 'helen-bixby', name: 'Helen M. Bixby', gen: 2, branch: 'Bixby-Perry', orig: true,
+        dates: 'Feb 4, 1905 – Apr 7, 1996', places: 'Shellsburg, Benton County, Iowa (Oakwood Cemetery)',
+        parents: ['gordon-bixby', 'ida-johnson'], spouse: 'reuben-senft',
+        tags: ['Original Tree'],
+        bio: 'Daughter of J. Gordon Bixby and Ida Mae Johnson. Married WWI Navy veteran Reuben Byron Senft. Buried in Oakwood Cemetery, Shellsburg, IA.',
+        sources: ['IAGenWeb Oakwood Cemetery, Shellsburg, IA']
+      },
+
+      // GEN 3 (8 GRANDPARENTS)
+      {
+        id: 'john-mcallister', name: 'Hon. John McAllister', gen: 3, branch: 'McAllister', orig: true,
+        dates: 'Nov 3, 1840 – Apr 17, 1928', places: 'County Armagh, Ireland → Coshocton Co., OH → Palo / Cedar Rapids, IA',
+        parents: ['john-mcallister-sr', 'margaret-mcallister'], spouse: 'orissa-hutchins',
+        tags: ['Original Tree', 'Civil War', 'Legislator'],
+        bio: 'Emigrated from County Armagh, Ireland with his parents to NYC (June 6, 1852) and Coshocton Co., OH. Enlisted in Co. I, 69th Ohio Infantry (Civil War, Sgt.); wounded at Stones River, POW at Libby Prison, shot through the neck at Resaca (May 14, 1864 — spoke in a whisper thereafter), marched in Sherman\'s March to the Sea & DC Grand Review (May 23, 1865). Settled near Palo, IA (1866); Iowa State Representative (1904–1909). Note: 1878 bio says born Nov 13, 1842; 1927 87th-birthday article & legislature bio confirm Nov 3, 1840.',
+        sources: ['History of Linn County, Iowa (1878)', 'Iowa Legislature Biographical Directory #3412', 'Annals of Iowa (Jan 1929)', 'Cedar Rapids Evening Gazette (Nov 3, 1927)']
+      },
+      {
+        id: 'orissa-hutchins', name: 'Orissa Effigene Hutchins', gen: 3, branch: 'Hutchins', orig: true,
+        dates: 'Nov 15, 1846 – 1937', places: 'Macomb, St. Lawrence Co., NY → Linn County, IA',
+        parents: ['bradley-hutchins', 'minerva-hyde'], spouse: 'john-mcallister',
+        tags: ['Original Tree'],
+        bio: 'Born in Macomb, St. Lawrence Co., NY; moved west with her parents to Linn County, Iowa by 1852. Married John McAllister on Jan 15, 1871. Gateway to deep Colonial New England and Medieval English roots.',
+        sources: ['FamilySearch L694-T2S', 'FamilySearch LHF3-9H3']
+      },
+      {
+        id: 'frank-prusek', name: 'Frank (František) Prusek', gen: 3, branch: 'Prusek-Chmelik', orig: true,
+        dates: '1857 – 1918', places: 'Bohemia (Czechia) → Iowa',
+        parents: [], spouse: 'frances-chmelik',
+        tags: ['Original Tree'],
+        bio: 'Czech/Bohemian immigrant father of Emma Prusek. Lived in Iowa. Exact Bohemian village of origin and parents require Iowa 1925 State Census & Cedar Rapids Czech National Cemetery records.',
+        sources: ['Uploaded Ancestry.com Tree']
+      },
+      {
+        id: 'frances-chmelik', name: 'Frances Chmelik', gen: 3, branch: 'Prusek-Chmelik', orig: true,
+        dates: '1855 – 1922', places: 'Bohemia (Czechia) → Iowa',
+        parents: [], spouse: 'frank-prusek',
+        tags: ['Original Tree'],
+        bio: 'Czech/Bohemian immigrant mother of Emma Prusek. Married Frank Prusek.',
+        sources: ['Uploaded Ancestry.com Tree']
+      },
+      {
+        id: 'william-senft', name: 'William James (James William) Senft', gen: 3, branch: 'Senft-Walther', orig: true,
+        dates: 'Mar 24, 1862 – Dec 11, 1920', places: 'Green Bay, WI → Shellsburg, Benton Co., IA',
+        parents: [], spouse: 'adeline-walther',
+        tags: ['Original Tree', 'Correction'],
+        correction: 'Recorded as "James William Senft" in his Jan 3, 1921 Evangelical Messenger obituary (born Mar 24, 1862, Green Bay, WI; died Dec 11, 1920, St. Luke\'s Hospital, Cedar Rapids, IA).',
+        bio: 'German-American farmer of Shellsburg, Benton Co., IA. Married Adeline Mariah Walther on Jan 5, 1887; father of 15 children (14 survived infancy: 8 sons, 6 daughters). Buried Oakwood Cemetery, Shellsburg.',
+        sources: ['Evangelical Messenger (Jan 3, 1921, p. 20)', 'IAGenWeb Oakwood Cemetery', 'Locke Funeral Services Obituary of Mary Josephine Sandstoe']
+      },
+      {
+        id: 'adeline-walther', name: 'Adeline Mariah Walther', gen: 3, branch: 'Senft-Walther', orig: true,
+        dates: '1867 – 1933', places: 'Henry Co., IL → Mt. Auburn / Shellsburg, Benton Co., IA',
+        parents: ['frederich-walther', 'christina-kahler'], spouse: 'william-senft',
+        tags: ['Original Tree', 'Correction'],
+        correction: 'Screenshot listed surname as "Walthers" and middle name "Marya"; Benton County 1910 History & FamilySearch record her family surname as Walther.',
+        bio: 'Eldest daughter of Saxony immigrants Frederich G. Walther and Christina Johannah Kahler. Married William James Senft on Jan 5, 1887; mother of 15 children.',
+        sources: ['History of Benton County, Iowa (1910, pp. 557–558)', 'FamilySearch L241-6HS']
+      },
+      {
+        id: 'gordon-bixby', name: 'J. Gordon Bixby', gen: 3, branch: 'Bixby-Perry', orig: true,
+        dates: 'Jun 13, 1881 – Feb 16, 1948', places: 'Shellsburg, Benton County, Iowa (Oakwood Cemetery)',
+        parents: ['wallace-bixby', 'abigail-perry'], spouse: 'ida-johnson',
+        tags: ['Original Tree', 'Correction'],
+        correction: 'Screenshot misread "J. Gordon Bixby" as "Jordon Bixby" and listed birth year 1882 with no death date. Oakwood Cemetery gravestone confirms Jun 13, 1881 – Feb 16, 1948.',
+        bio: 'Son of Wallace Edgar Bixby and Abigail Jane Perry. Notably died on the exact same day (February 16, 1948) as his wife Ida Mae Johnson. Buried Oakwood Cemetery, Shellsburg, IA.',
+        sources: ['IAGenWeb Oakwood Cemetery, Shellsburg, IA']
+      },
+      {
+        id: 'ida-johnson', name: 'Ida Mae Johnson', gen: 3, branch: 'Johnson-Kirkpatrick', orig: true,
+        dates: 'May 14, 1885 – Feb 16, 1948', places: 'Shellsburg, Benton County, Iowa (Oakwood Cemetery)',
+        parents: ['david-johnson', 'melissa-long'], spouse: 'gordon-bixby',
+        tags: ['Original Tree'],
+        bio: 'Daughter of David K. Johnson and Melissa Long. Married J. Gordon Bixby; both died on February 16, 1948 and are buried together in Oakwood Cemetery, Shellsburg, IA.',
+        sources: ['IAGenWeb Oakwood Cemetery, Shellsburg, IA']
+      },
+
+      // GEN 4
+      {
+        id: 'john-mcallister-sr', name: 'John McAllister Sr.', gen: 4, branch: 'McAllister',
+        dates: 'Early 1800s – Deceased', places: 'County Armagh, Ireland → Coshocton County, Ohio',
+        parents: [], spouse: 'margaret-mcallister',
+        tags: ['Immigrant'],
+        bio: 'Emigrated from County Armagh, Ulster, Ireland with wife Margaret and family, landing in New York City on June 6, 1852 and settling on a farm in Coshocton County, Ohio.',
+        sources: ['History of Linn County, Iowa (1878)']
+      },
+      {
+        id: 'margaret-mcallister', name: 'Margaret [—] McAllister', gen: 4, branch: 'McAllister',
+        dates: 'Early 1800s – Deceased', places: 'County Armagh, Ireland → Coshocton County, Ohio',
+        parents: [], spouse: 'john-mcallister-sr',
+        tags: ['Immigrant'],
+        bio: 'Emigrated from County Armagh, Ireland to Coshocton County, Ohio in June 1852 with husband John McAllister Sr. Maiden name not yet confirmed in public records.',
+        sources: ['History of Linn County, Iowa (1878)']
+      },
+      {
+        id: 'bradley-hutchins', name: 'Bradley Stewart Hutchins', gen: 4, branch: 'Hutchins',
+        dates: 'Jun 10, 1798 – Sep 3, 1887', places: 'Rutland, VT → Macomb, NY → Linn Co., IA → North Loup, NE',
+        parents: ['samuel-hutchins-1765', 'elizabeth-griswold'], spouse: 'minerva-hyde',
+        tags: ['Pioneer'],
+        bio: 'Born in Rutland, Vermont; farmed in Macomb, St. Lawrence Co., NY; pioneered westward to Cedar Rapids / Linn County, Iowa by 1852 and later North Loup, Valley County, Nebraska. Married Minerva Hyde (2nd wife) Feb 6, 1834.',
+        sources: ['FamilySearch LHF3-9H3', 'Geni 6000000043119839884']
+      },
+      {
+        id: 'minerva-hyde', name: 'Minerva Hyde', gen: 4, branch: 'Hyde-Hurlbut',
+        dates: 'May 12, 1803 – 1876', places: 'Essex, Chittenden Co., VT → NY → Linn Co., IA',
+        parents: ['ephraim-hyde', 'rebecca-hurlbut'], spouse: 'bradley-hutchins',
+        tags: ['Pioneer'],
+        bio: 'Born in Essex, Vermont; daughter of Revolutionary War soldier Ephraim Samuel Hyde and Rebecca Hurlbut. Married Bradley Stewart Hutchins on Feb 6, 1834.',
+        sources: ['FamilySearch LHF3-9H3', 'FamilySearch L4YM-LS7']
+      },
+      {
+        id: 'frederich-walther', name: 'Frederich G. Walther', gen: 4, branch: 'Senft-Walther',
+        dates: 'Jun 30, 1843 – Oct 20, 1928', places: 'Saxony, Germany → Henry Co., IL → Mount Auburn, Benton Co., IA',
+        parents: ['gottlob-walther', 'caroline-walther'], spouse: 'christina-kahler',
+        tags: ['Immigrant'],
+        bio: 'Emigrated from Saxony, Germany in April 1865; settled first in Henry Co., IL (married Feb 13, 1867 in Geneseo, IL), then moved to Cedar Twp., Benton Co., IA in 1877 where he became a prominent farmer.',
+        sources: ['History of Benton County, Iowa (1910, pp. 557–558)', 'FamilySearch L241-6HS']
+      },
+      {
+        id: 'christina-kahler', name: 'Christina Johannah Kahler', gen: 4, branch: 'Senft-Walther',
+        dates: 'Feb 13, 1847 – 1926', places: 'Saxony, Germany → Geneseo, IL → Benton Co., IA',
+        parents: [], spouse: 'frederich-walther',
+        tags: ['Immigrant'],
+        bio: 'Emigrated from Saxony, Germany in 1866; married Frederich G. Walther on her 20th birthday (Feb 13, 1867) in Geneseo, Henry County, Illinois.',
+        sources: ['History of Benton County, Iowa (1910, pp. 557–558)']
+      },
+      {
+        id: 'wallace-bixby', name: 'Wallace Edgar Bixby', gen: 4, branch: 'Bixby-Perry',
+        dates: 'Jan 14, 1851 – May 31, 1926', places: 'Dodge Co., WI → Shellsburg, Benton Co., IA',
+        parents: ['anson-bixby', 'electa-bruce'], spouse: 'abigail-perry',
+        tags: [],
+        bio: 'Son of Anson Philander Bixby and Electa Sarah Bruce. Buried Oakwood Cemetery, Shellsburg, IA (gravestone reads May 31, 1926; FamilySearch cites 1928).',
+        sources: ['IAGenWeb Oakwood Cemetery', 'FamilySearch KJPD-F9N']
+      },
+      {
+        id: 'abigail-perry', name: 'Abigail Jane "Abi" Perry', gen: 4, branch: 'Bixby-Perry',
+        dates: 'Aug 15, 1856 – Mar 17, 1917', places: 'Shellsburg, Benton County, Iowa (Oakwood Cemetery)',
+        parents: ['daniel-perry', 'nancy-parker'], spouse: 'wallace-bixby',
+        tags: [],
+        bio: 'Daughter of Daniel Perry and Nancy Parker. Married Wallace Edgar Bixby; buried Oakwood Cemetery, Shellsburg, IA.',
+        sources: ['IAGenWeb Oakwood Cemetery']
+      },
+      {
+        id: 'david-johnson', name: 'David K. Johnson', gen: 4, branch: 'Johnson-Kirkpatrick',
+        dates: '1862 – 1931', places: 'Benton County, Iowa (Oakwood Cemetery, Shellsburg)',
+        parents: ['alexander-johnson', 'martha-kirkpatrick'], spouse: 'melissa-long',
+        tags: [],
+        bio: 'Son of Alexander Johnson and Martha E. Kirkpatrick. Married Melissa Long; buried Oakwood Cemetery, Shellsburg, IA.',
+        sources: ['IAGenWeb Oakwood Cemetery']
+      },
+      {
+        id: 'melissa-long', name: 'Melissa Long', gen: 4, branch: 'Johnson-Kirkpatrick',
+        dates: '1861 – 1936', places: 'Benton County, Iowa (Oakwood Cemetery, Shellsburg)',
+        parents: ['samuel-long', 'elizabeth-dripps'], spouse: 'david-johnson',
+        tags: [],
+        bio: 'Daughter of Samuel Long and Elizabeth Dripps. Married David K. Johnson; buried Oakwood Cemetery, Shellsburg, IA.',
+        sources: ['IAGenWeb Oakwood Cemetery']
+      },
+
+      // GEN 5
+      {
+        id: 'samuel-hutchins-1765', name: 'Samuel Hutchins', gen: 5, branch: 'Hutchins',
+        dates: 'Oct 1765 – Jul 1811', places: 'Lee, Strafford Co., NH → Middletown Springs, VT → Lyons, NY',
+        parents: ['samuel-hutchins-1716', 'mary-richardson'], spouse: 'elizabeth-griswold',
+        tags: [],
+        bio: 'Married Elizabeth "Betsey" Griswold on Christmas Day, Dec 25, 1790 in Middletown Springs, Rutland Co., VT; had 8 children. Died in July 1811 while traveling to Ontario/Wayne County, NY to scout land for moving his family. (Note: WikiTree Griswold-1758 lists b. 1744; FamilySearch GMSP-QYK gives Oct 1765.)',
+        sources: ['FamilySearch GMSP-QYK', 'WikiTree Griswold-1758', 'Genealogy of Thomas Hutchins of Salem, p. 623']
+      },
+      {
+        id: 'elizabeth-griswold', name: 'Elizabeth "Betsey" Griswold', gen: 5, branch: 'Griswold-Abell',
+        dates: 'Aug 20, 1765 – Jun 13, 1852', places: 'Norwich, CT → Middletown Springs, VT → Macomb, NY',
+        parents: ['elisha-griswold', 'susanna-merrill'], spouse: 'samuel-hutchins-1765',
+        tags: ['Magna Carta'],
+        bio: 'Born in Norwich, CT; married Samuel Hutchins Dec 25, 1790 (8 children). After his 1811 death, married Amasa Mehurin (1818, d. 1820) and later moved with son Elijah Hutchins to Macomb, St. Lawrence Co., NY. Direct link on the Abell–Quincy Magna Carta trail.',
+        sources: ['WikiTree Griswold-1758', 'Norwich Vital Records', '1850 U.S. Census (Macomb, NY)']
+      },
+      {
+        id: 'ephraim-hyde', name: 'Ephraim Samuel Hyde', gen: 5, branch: 'Hyde-Hurlbut',
+        dates: 'Oct 29, 1762 – May 3, 1836', places: 'Stratford, CT → Essex, VT → Morristown, St. Lawrence Co., NY',
+        parents: ['nehemiah-hyde', 'esther-clark'], spouse: 'rebecca-hurlbut',
+        tags: ['Revolutionary War'],
+        bio: 'Born in Stratford, Fairfield Co., CT; registered for Revolutionary War military service in 1781. Married Rebecca Hurlbut on Jan 3, 1791; father of 12 children (8 sons, 4 daughters). Buried Greenwood Cemetery, Morristown, NY.',
+        sources: ['FamilySearch L4YM-LS7', 'Geni 6000000043119839884']
+      },
+      {
+        id: 'rebecca-hurlbut', name: 'Rebecca Hurlbut', gen: 5, branch: 'Hyde-Hurlbut',
+        dates: 'Jun 1, 1769 – Jun 6, 1856', places: 'Woodbury, CT / Jericho, VT → Morristown, NY',
+        parents: ['adam-hurlbut', 'rebecca-booth'], spouse: 'ephraim-hyde',
+        tags: [],
+        bio: 'Daughter of Revolutionary War Captain Adam Hurlbut and Rebecca Booth. Married Ephraim Samuel Hyde Jan 3, 1791.',
+        sources: ['FamilySearch LCS1-XP7', 'WikiTree Hurlbut-279']
+      },
+      {
+        id: 'gottlob-walther', name: 'Gottlob ("Goddlot") Walther', gen: 5, branch: 'Senft-Walther',
+        dates: 'c. 1810s – Saxony (age 74)', places: 'Saxony, Germany',
+        parents: [], spouse: 'caroline-walther',
+        tags: [],
+        bio: 'Farmer and landowner in Saxony, Germany; lived to age 74. Father of Iowa pioneer Frederich G. Walther.',
+        sources: ['History of Benton County, Iowa (1910, pp. 557–558)']
+      },
+      {
+        id: 'caroline-walther', name: 'Caroline [—] Walther', gen: 5, branch: 'Senft-Walther',
+        dates: '1800s (Saxony, Germany)', places: 'Saxony, Germany',
+        parents: [], spouse: 'gottlob-walther',
+        tags: [],
+        bio: 'Born, lived, and died in Saxony, Germany; wife of Gottlob Walther.',
+        sources: ['History of Benton County, Iowa (1910, pp. 557–558)']
+      },
+      {
+        id: 'anson-bixby', name: 'Anson Philander Bixby', gen: 5, branch: 'Bixby-Perry',
+        dates: 'Aug 12, 1814 – Sep 22, 1896', places: 'Champlain, Clinton Co., NY → Chester, Dodge Co., WI → Shellsburg, IA',
+        parents: ['joel-bixby', 'sylvia-morse'], spouse: 'electa-bruce',
+        tags: ['Pioneer'],
+        bio: 'Born in Champlain, NY on Lake Champlain; married Electa Sarah Bruce in Chester, Dodge Co., WI (Nov 23, 1845); moved to Canton Twp., Benton Co., IA where he farmed for decades. Buried Oakwood Cemetery, Shellsburg.',
+        sources: ['FamilySearch KJPD-F9N', 'IAGenWeb Oakwood Cemetery']
+      },
+      {
+        id: 'electa-bruce', name: 'Electa Sarah Bruce', gen: 5, branch: 'Bixby-Perry',
+        dates: '1829 – 1903', places: 'Chester, Dodge Co., WI → Shellsburg, Benton Co., IA',
+        parents: [], spouse: 'anson-bixby',
+        tags: [],
+        bio: 'Married Anson Philander Bixby Nov 23, 1845 in Dodge County, Wisconsin; mother of 5+ children including Wallace Edgar Bixby.',
+        sources: ['FamilySearch KJPD-F9N', 'IAGenWeb Oakwood Cemetery']
+      },
+      {
+        id: 'daniel-perry', name: 'Daniel Perry', gen: 5, branch: 'Bixby-Perry',
+        dates: '19th Century', places: 'Benton County, Iowa',
+        parents: [], spouse: 'nancy-parker',
+        tags: [],
+        bio: 'Father of Abigail Jane "Abi" (Perry) Bixby per Benton County / Oakwood Cemetery records.',
+        sources: ['IAGenWeb Oakwood Cemetery']
+      },
+      {
+        id: 'nancy-parker', name: 'Nancy Parker', gen: 5, branch: 'Bixby-Perry',
+        dates: '19th Century', places: 'Benton County, Iowa',
+        parents: [], spouse: 'daniel-perry',
+        tags: [],
+        bio: 'Wife of Daniel Perry and mother of Abigail Jane "Abi" (Perry) Bixby.',
+        sources: ['IAGenWeb Oakwood Cemetery']
+      },
+      {
+        id: 'alexander-johnson', name: 'Alexander "Alex" Johnson', gen: 5, branch: 'Johnson-Kirkpatrick',
+        dates: '19th Century', places: 'Benton County, Iowa',
+        parents: [], spouse: 'martha-kirkpatrick',
+        tags: [],
+        bio: 'Husband of Martha E. Kirkpatrick and father of David K. Johnson.',
+        sources: ['IAGenWeb Oakwood Cemetery', 'Portrait & Biographical Album of Benton County (1887)']
+      },
+      {
+        id: 'martha-kirkpatrick', name: 'Martha E. Kirkpatrick', gen: 5, branch: 'Johnson-Kirkpatrick',
+        dates: '1841 – 1921', places: 'Hardin Co., OH → Canton Twp., Benton Co., IA',
+        parents: ['david-kirkpatrick', 'nancy-anderson'], spouse: 'alexander-johnson',
+        tags: [],
+        bio: 'Daughter of Benton County pioneer landowner David Kirkpatrick and Nancy Anderson. Married Alexander Johnson.',
+        sources: ['FamilySearch KLJR-GF6', 'Portrait & Biographical Album of Benton County (1887, pp. 263–264)']
+      },
+      {
+        id: 'samuel-long', name: 'Samuel Long', gen: 5, branch: 'Johnson-Kirkpatrick',
+        dates: '19th Century', places: 'Benton County, Iowa',
+        parents: [], spouse: 'elizabeth-dripps',
+        tags: [],
+        bio: 'Father of Melissa (Long) Johnson per Oakwood Cemetery records.',
+        sources: ['IAGenWeb Oakwood Cemetery']
+      },
+      {
+        id: 'elizabeth-dripps', name: 'Elizabeth Dripps', gen: 5, branch: 'Johnson-Kirkpatrick',
+        dates: '19th Century', places: 'Benton County, Iowa',
+        parents: [], spouse: 'samuel-long',
+        tags: [],
+        bio: 'Wife of Samuel Long and mother of Melissa (Long) Johnson.',
+        sources: ['IAGenWeb Oakwood Cemetery']
+      },
+
+      // GEN 6
+      {
+        id: 'samuel-hutchins-1716', name: 'Rev. Samuel Hutchins Jr.', gen: 6, branch: 'Hutchins',
+        dates: 'Sep 17, 1716 – abt. 1796', places: 'Haverhill, MA → Lee, NH',
+        parents: ['samuel-hutchins-1682', 'hannah-merrill'], spouse: 'mary-richardson',
+        tags: [],
+        bio: 'Born in Haverhill, Massachusetts; minister and father of Samuel Hutchins (1765–1811).',
+        sources: ['WikiTree Merrill-162', 'WikiTree Hutchins-1512', 'FamilySearch GMSP-QYK']
+      },
+      {
+        id: 'mary-richardson', name: 'Mary Richardson', gen: 6, branch: 'Hutchins',
+        dates: 'abt. 1721/22 – Deceased', places: 'Massachusetts / New Hampshire',
+        parents: [], spouse: 'samuel-hutchins-1716',
+        tags: [],
+        bio: 'Wife of Rev. Samuel Hutchins Jr.',
+        sources: ['FamilySearch GMSP-QYK']
+      },
+      {
+        id: 'elisha-griswold', name: 'Elisha Griswold', gen: 6, branch: 'Griswold-Abell',
+        dates: 'May 6, 1722 – 1796', places: 'Norwich, New London County, CT',
+        parents: ['samuel-griswold-1693', 'elizabeth-abell'], spouse: 'susanna-merrill',
+        tags: ['Magna Carta'],
+        bio: 'Born in Norwich, CT; married Susanna Merrill on Nov 8, 1748. Father of Elizabeth "Betsey" Griswold (1765–1852).',
+        sources: ['WikiTree Griswold-129', 'WikiTree Griswold-1758']
+      },
+      {
+        id: 'susanna-merrill', name: 'Susanna Merrill', gen: 6, branch: 'Griswold-Abell',
+        dates: 'abt. 1725 – 1769', places: 'Connecticut',
+        parents: [], spouse: 'elisha-griswold',
+        tags: [],
+        bio: 'Married Elisha Griswold on Nov 8, 1748; mother of Elizabeth "Betsey" Griswold.',
+        sources: ['WikiTree Griswold-1758']
+      },
+      {
+        id: 'nehemiah-hyde', name: 'Nehemiah Hyde', gen: 6, branch: 'Hyde-Hurlbut',
+        dates: 'Oct 29, 1725 – 1808', places: 'Shelton / Stratford, CT → Manchester, Bennington Co., VT',
+        parents: ['daniel-hyde', 'deborah-perry'], spouse: 'esther-clark',
+        tags: [],
+        bio: 'Born in Ripton/Shelton, Stratford, CT; married Esther Clark Feb 27, 1755 (10 children, including Rev. War veterans James Hyde and Ephraim Samuel Hyde). Died in Manchester, VT.',
+        sources: ['FamilySearch LKKM-8HT', 'WikiTree Hyde-2050']
+      },
+      {
+        id: 'esther-clark', name: 'Esther Clark', gen: 6, branch: 'Hyde-Hurlbut',
+        dates: '1732 – 1808', places: 'Stratford, CT → Manchester, VT',
+        parents: [], spouse: 'nehemiah-hyde',
+        tags: [],
+        bio: 'Married Nehemiah Hyde on Feb 27, 1755 in Stratford, Fairfield County, CT; mother of 6 sons and 4 daughters.',
+        sources: ['FamilySearch LKKM-8HT']
+      },
+      {
+        id: 'adam-hurlbut', name: 'Capt. Adam Hurlbut', gen: 6, branch: 'Hyde-Hurlbut',
+        dates: 'bapt. Oct 24, 1736 – 1818', places: 'Woodbury, CT → Essex, Chittenden Co., VT',
+        parents: ['moses-hurlbut', 'rebecca-warner'], spouse: 'rebecca-booth',
+        tags: ['Revolutionary War'],
+        bio: 'Revolutionary War Captain & NSSAR Patriot Ancestor. First cousin of Green Mountain Boys heroes Col. Seth Warner and Capt. Remember Baker! Moved from Woodbury, CT to Vermont ~1782; will probated 1818 in Chittenden Co., VT.',
+        sources: ['WikiTree Hurlbut-279', 'The Hurlbut Genealogy (1888)']
+      },
+      {
+        id: 'rebecca-booth', name: 'Rebecca Booth', gen: 6, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1745/46 – Deceased', places: 'Connecticut → Vermont',
+        parents: [], spouse: 'adam-hurlbut',
+        tags: [],
+        bio: 'Married Capt. Adam Hurlbut; family tradition notes she inherited ~600 acres from her father (possibly David Booth).',
+        sources: ['WikiTree Hurlbut-279', 'WikiTree Hurlbut-290']
+      },
+      {
+        id: 'joel-bixby', name: 'Joel Bixby', gen: 6, branch: 'Bixby-Perry',
+        dates: 'Jan 29, 1789 – Oct 23, 1870', places: 'Rockingham, Windham Co., VT → Champlain, NY → Stockton, Portage Co., WI',
+        parents: [], spouse: 'sylvia-morse',
+        tags: ['Pioneer'],
+        bio: 'Born in Rockingham, VT (some records est. 1786); moved to Champlain, Clinton Co., NY where son Anson was born (1814), then west to Stockton, Portage Co., WI. Part of the Rockingham/Champlain branch of Joseph Bixby (1621–1701) of Suffolk/Ipswich, though exact parents of this Joel remain unattached in WikiTree.',
+        sources: ['WikiTree Bixby-1038', 'FamilySearch KJPD-F9N', 'Find A Grave #37047731']
+      },
+      {
+        id: 'sylvia-morse', name: 'Sylvia Morse', gen: 6, branch: 'Bixby-Perry',
+        dates: 'abt. 1794 – Deceased', places: 'Vermont / New York → Wisconsin',
+        parents: [], spouse: 'joel-bixby',
+        tags: [],
+        bio: 'Wife of Joel Bixby; mother of Anson Philander Bixby, Maria Polly (Bixby) Smith, and 8+ siblings.',
+        sources: ['FamilySearch KJPD-F9N', 'FamilySearch L5JZ-4GG']
+      },
+      {
+        id: 'david-kirkpatrick', name: 'David Kirkpatrick', gen: 6, branch: 'Johnson-Kirkpatrick',
+        dates: 'Nov 22, 1803 – Apr 28, 1874', places: 'Sussex Co., NJ → Guernsey & Hardin Co., OH → Canton Twp., Benton Co., IA',
+        parents: ['andrew-kirkpatrick-1761', 'phoebe-reed'], spouse: 'nancy-anderson',
+        tags: ['Pioneer'],
+        bio: 'Born in Sussex Co., NJ; moved to Guernsey Co., OH (m. Nov 1825), served as County Commissioner of Hardin Co., OH (~1834), and pioneered to Canton Twp., Benton Co., IA in 1852/53 where he entered over 1,200 acres of land. Buried Shellsburg, IA.',
+        sources: ['Portrait & Biographical Album of Benton County (1887, pp. 263–264)', 'FamilySearch KLJR-GF6']
+      },
+      {
+        id: 'nancy-anderson', name: 'Nancy Anderson', gen: 6, branch: 'Johnson-Kirkpatrick',
+        dates: 'Mar 31, 1811 – Nov 10, 1870', places: 'Virginia → Guernsey Co., OH → Benton Co., IA',
+        parents: [], spouse: 'david-kirkpatrick',
+        tags: [],
+        bio: 'Born in Virginia; married David Kirkpatrick Nov 16/17, 1825 in Guernsey County, Ohio; mother of 9+ children.',
+        sources: ['Portrait & Biographical Album of Benton County (1887)', 'FamilySearch KLJR-GF6']
+      },
+
+      // GEN 7
+      {
+        id: 'samuel-hutchins-1682', name: 'Samuel Hutchins Sr.', gen: 7, branch: 'Hutchins',
+        dates: 'Aug 20, 1682 – May 15, 1778', places: 'Haverhill, MA → Norwich, CT (moved 1747)',
+        parents: ['joseph-hutchins', 'joanna-corliss'], spouse: 'hannah-merrill',
+        tags: [],
+        bio: 'Born in Haverhill, MA; married Hannah Merrill Jan 4, 1715/16 in Newbury, MA. Moved to Norwich, CT in 1747 after Hannah\'s death and lived to age 95. (Verified as Hutchins-848; distinct from the conflated Maine Samuel Hutchins who died in 1742.)',
+        sources: ['WikiTree Hutchins-43', 'WikiTree Merrill-162', 'Haverhill Vital Records']
+      },
+      {
+        id: 'hannah-merrill', name: 'Hannah Merrill', gen: 7, branch: 'Hutchins',
+        dates: 'abt. 1692 – Jun 9, 1744/45', places: 'Haverhill / Bradford, Essex Co., MA',
+        parents: ['john-merrill', 'lucy-webster'], spouse: 'samuel-hutchins-1682',
+        tags: ['Presidential Kin'],
+        bio: 'Daughter of John Merrill Sr. and Lucy Webster; sister of Abel Merrill (ancestor of 14th U.S. President Franklin Pierce). Married Samuel Hutchins Jan 4, 1715/16.',
+        sources: ['WikiTree Merrill-162', 'WikiTree Merrill-912']
+      },
+      {
+        id: 'samuel-griswold-1693', name: 'Samuel Griswold', gen: 7, branch: 'Griswold-Abell',
+        dates: 'Feb 8, 1693 – bef. Oct 25, 1753', places: 'Norwich, New London Co., CT',
+        parents: ['samuel-griswold-1665', 'susannah-huntington'], spouse: 'elizabeth-abell',
+        tags: [],
+        bio: 'Son of Capt. Samuel Griswold and Susannah Huntington. Married Elizabeth Abell Apr 2, 1719 in Norwichtown, CT.',
+        sources: ['WikiTree Griswold-1005', 'Norwich Vital Records']
+      },
+      {
+        id: 'elizabeth-abell', name: 'Elizabeth Abell', gen: 7, branch: 'Griswold-Abell',
+        dates: 'Feb 11, 1698 – Oct 25, 1753', places: 'Norwich, New London Co., CT',
+        parents: ['samuel-abell', 'elizabeth-sluman'], spouse: 'samuel-griswold-1693',
+        tags: ['Magna Carta'],
+        bio: 'Great-granddaughter of Magna Carta Gateway Ancestor Robert Abell; married Samuel Griswold Apr 2, 1719 in Norwichtown, CT.',
+        sources: ['WikiTree Abell-1376']
+      },
+      {
+        id: 'daniel-hyde', name: 'Capt. Daniel Hyde', gen: 7, branch: 'Hyde-Hurlbut',
+        dates: 'Mar 31, 1700 – 1771', places: 'Fairfield / Stratford, Fairfield Co., CT',
+        parents: [], spouse: 'deborah-perry',
+        tags: [],
+        bio: 'Baptized Apr 5, 1700 in Fairfield, CT; married Deborah Perry Oct 29, 1724 in Fairfield. Father of Nehemiah Hyde (1725–1808).',
+        sources: ['WikiTree Hyde-2050', 'Jacobus, Families of Old Fairfield Vol. 1']
+      },
+      {
+        id: 'deborah-perry', name: 'Deborah Perry', gen: 7, branch: 'Hyde-Hurlbut',
+        dates: 'Mar 29, 1697 – Feb 17, 1754', places: 'Stratford / Huntington (Shelton), Fairfield Co., CT',
+        parents: [], spouse: 'daniel-hyde',
+        tags: [],
+        bio: 'Born in Stratford, CT; married Capt. Daniel Hyde Oct 29, 1724. Buried Huntington Burial Grounds, Shelton, CT.',
+        sources: ['WikiTree Perry-6859', 'Orcutt, History of Old Stratford Vol. 2']
+      },
+      {
+        id: 'moses-hurlbut', name: 'Moses Hurlbut', gen: 7, branch: 'Hyde-Hurlbut',
+        dates: 'Aug 26, 1714 – Aug 3, 1763', places: 'Woodbury / Roxbury, Litchfield Co., CT',
+        parents: ['joseph-hurlbut-jr', 'mary-castle'], spouse: 'rebecca-warner',
+        tags: [],
+        bio: 'Born in Woodbury, CT; married Rebecca Warner Dec 25, 1735. Father of Revolutionary War Captain Adam Hurlbut.',
+        sources: ['WikiTree Hurlbut-362', 'The Hurlbut Genealogy (1888, p. 60)']
+      },
+      {
+        id: 'rebecca-warner', name: 'Rebecca Warner', gen: 7, branch: 'Hyde-Hurlbut',
+        dates: 'Dec 12, 1715 – Jun 12, 1797', places: 'Woodbury → Waterbury, CT',
+        parents: ['ebenezer-warner', 'martha-galpin'], spouse: 'moses-hurlbut',
+        tags: [],
+        bio: 'Daughter of Dr. Ebenezer Warner & Martha Galpin. Aunt of Revolutionary War heroes Col. Seth Warner (Green Mountain Boys) and Capt. Remember Baker!',
+        sources: ['WikiTree Warner-3561', 'History of Ancient Woodbury']
+      },
+      {
+        id: 'andrew-kirkpatrick-1761', name: 'Andrew Kirkpatrick', gen: 7, branch: 'Johnson-Kirkpatrick',
+        dates: 'abt. 1761 – bef. 1822', places: 'Hardwick Twp., Sussex County, NJ',
+        parents: ['john-kirkpatrick-1739', 'lydia-lewis'], spouse: 'phoebe-reed',
+        tags: [],
+        bio: 'Son of Revolutionary War Lt. John Kirkpatrick & Lydia Lewis; predeceased his father, who explicitly left an equal share of his 1822 estate to Andrew\'s heirs.',
+        sources: ['WikiTree Kirkpatrick-3717', 'FamilySearch KLJR-GF6']
+      },
+      {
+        id: 'phoebe-reed', name: 'Phoebe Reed', gen: 7, branch: 'Johnson-Kirkpatrick',
+        dates: 'abt. 1762 – Deceased', places: 'Sussex County, NJ',
+        parents: [], spouse: 'andrew-kirkpatrick-1761',
+        tags: [],
+        bio: 'Married Andrew Kirkpatrick; mother of Benton County, IA pioneer David Kirkpatrick (1803–1874).',
+        sources: ['WikiTree Kirkpatrick-3717', 'FamilySearch KLJR-GF6']
+      },
+
+      // GEN 8
+      {
+        id: 'joseph-hutchins', name: 'Joseph Hutchins', gen: 8, branch: 'Hutchins',
+        dates: 'Oct 10, 1641 – Apr 19, 1689', places: 'Newbury → Haverhill, Massachusetts Bay Colony',
+        parents: ['john-hutchins', 'frances-hutchins'], spouse: 'joanna-corliss',
+        tags: [],
+        bio: 'Born in Newbury, MA; built a house in Haverhill by 1675; married Joanna Corliss Dec 29, 1669.',
+        sources: ['WikiTree Hutchins-43', 'Newbury Vital Records Vol. 1, p. 231']
+      },
+      {
+        id: 'joanna-corliss', name: 'Joanna Corliss', gen: 8, branch: 'Hutchins',
+        dates: 'Apr 28, 1650 – Oct 29, 1734', places: 'Haverhill, Essex Co., MA',
+        parents: ['george-corliss', 'joanna-davis'], spouse: 'joseph-hutchins',
+        tags: [],
+        bio: 'Daughter of Devon immigrant George Corliss and Joanna Davis; married Joseph Hutchins Dec 29, 1669.',
+        sources: ['WikiTree Corliss-6', 'WikiTree Corliss-3']
+      },
+      {
+        id: 'john-merrill', name: 'John Merrill Sr.', gen: 8, branch: 'Hutchins',
+        dates: 'Feb 16, 1663/64 – May 15, 1705', places: 'Newbury → Bradford → Haverhill, MA',
+        parents: ['nathaniel-merrill-1634', 'joanna-kinney'], spouse: 'lucy-webster',
+        tags: ['Presidential Kin'],
+        bio: 'House carpenter of Newbury and Haverhill, MA; direct ancestor of 14th U.S. President Franklin Pierce (through son Abel Merrill) and of your Hutchins line (through daughter Hannah Merrill).',
+        sources: ['WikiTree Merrill-912', 'A Merrill Memorial (1917–1928)']
+      },
+      {
+        id: 'lucy-webster', name: 'Lucy Webster', gen: 8, branch: 'Hutchins',
+        dates: 'Dec 15, 1664 – abt. 1718', places: 'Newbury → Haverhill, MA',
+        parents: ['john-webster-jr', 'anne-batt'], spouse: 'john-merrill',
+        tags: ['Presidential Kin'],
+        bio: 'Daughter of Newbury blacksmith John Webster Jr. and Anne Batt; married John Merrill Sr. in 1687.',
+        sources: ['WikiTree Webster-284', 'WikiTree Batt-8']
+      },
+      {
+        id: 'samuel-griswold-1665', name: 'Capt. Samuel Griswold', gen: 8, branch: 'Griswold-Abell',
+        dates: 'Sep 16, 1665 – Dec 2, 1740', places: 'Norwich / Norwichtown, CT',
+        parents: ['francis-griswold', 'sarah-griswold'], spouse: 'susannah-huntington',
+        tags: [],
+        bio: 'Prominent early captain and settler of Norwich, CT; buried Old Norwichtown Cemetery.',
+        sources: ['WikiTree Griswold-363', 'Norwich Vital Records Part 1, pp. 18–19']
+      },
+      {
+        id: 'susannah-huntington', name: 'Susannah Huntington', gen: 8, branch: 'Griswold-Abell',
+        dates: 'Aug 1, 1668 – Mar 6, 1727', places: 'Norwich, CT',
+        parents: ['christopher-huntington', 'ruth-rockwell'], spouse: 'samuel-griswold-1665',
+        tags: [],
+        bio: 'Daughter of Norwich founder Christopher Huntington I and Ruth Rockwell; married Capt. Samuel Griswold Dec 10, 1685.',
+        sources: ['WikiTree Huntington-426']
+      },
+      {
+        id: 'samuel-abell', name: 'Samuel Abell', gen: 8, branch: 'Griswold-Abell',
+        dates: '1672 – 1761', places: 'Norwich, New London Co., CT',
+        parents: ['caleb-abell', 'margaret-post'], spouse: 'elizabeth-sluman',
+        tags: ['Magna Carta', 'Presidential Kin'],
+        bio: 'Son of Sgt. Caleb Abell and Margaret Post; married Elizabeth Sluman Nov 3, 1696 in Norwich.',
+        sources: ['WikiTree Abell-2', 'WikiTree Sluman-4']
+      },
+      {
+        id: 'elizabeth-sluman', name: 'Elizabeth Sluman', gen: 8, branch: 'Griswold-Abell',
+        dates: 'Jul 23, 1677 – Nov 3, 1741', places: 'Norwich, New London Co., CT',
+        parents: ['thomas-sluman-ii', 'sarah-bliss'], spouse: 'samuel-abell',
+        tags: [],
+        bio: 'Daughter of Thomas Sluman II and Sarah Bliss. Married Samuel Abell Nov 3, 1696 and passed away on their 45th wedding anniversary (Nov 3, 1741).',
+        sources: ['WikiTree Sluman-4']
+      },
+      {
+        id: 'joseph-hurlbut-jr', name: 'Joseph Hurlbut Jr.', gen: 8, branch: 'Hyde-Hurlbut',
+        dates: 'Apr 12, 1679 – Jun 21, 1729', places: 'Wethersfield → Woodbury, CT',
+        parents: ['joseph-hurlbut-sr', 'rebecca-hurlbut-sr'], spouse: 'mary-castle',
+        tags: [],
+        bio: 'Son of Joseph Hurlbut Sr.; father of 12 children in Woodbury, CT.',
+        sources: ['WikiTree Hurlbut-362']
+      },
+      {
+        id: 'mary-castle', name: 'Mary Castle', gen: 8, branch: 'Hyde-Hurlbut',
+        dates: 'abt. Sep 19, 1678 – abt. Feb 2, 1735', places: 'Woodbury, Litchfield Co., CT',
+        parents: ['henry-castle', 'abigail-dickerson'], spouse: 'joseph-hurlbut-jr',
+        tags: [],
+        bio: 'Daughter of Wiltshire immigrant Henry Castle Sr. and Abigail Dickerson; married Joseph Hurlbut Jr.',
+        sources: ['WikiTree Hurlbut-362']
+      },
+      {
+        id: 'ebenezer-warner', name: 'Dr. & Lt. Ebenezer Warner, M.D.', gen: 8, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1677 – Apr 23/26, 1755', places: 'Farmington → Woodbury / Roxbury, CT',
+        parents: ['john-warner-jr'], spouse: 'martha-galpin',
+        tags: [],
+        bio: 'Colonial physician and militia lieutenant who raised a frontier defense scout in 1724. Grandfather of Revolutionary War heroes Col. Seth Warner (Green Mountain Boys) and Capt. Remember Baker.',
+        sources: ['WikiTree Warner-1615', 'History of Ancient Woodbury, p. 99']
+      },
+      {
+        id: 'martha-galpin', name: 'Martha Galpin', gen: 8, branch: 'Hyde-Hurlbut',
+        dates: 'bapt. Apr 19, 1685 – Apr 17, 1745', places: 'Woodbury / Roxbury, Litchfield Co., CT',
+        parents: ['benjamin-galpin', 'rebecca-brown'], spouse: 'ebenezer-warner',
+        tags: [],
+        bio: 'Daughter of Benjamin Galpin and Rebecca Brown; married Dr. Ebenezer Warner Dec 19, 1704.',
+        sources: ['WikiTree Galpin-198']
+      },
+      {
+        id: 'john-kirkpatrick-1739', name: 'Lt. John Kirkpatrick', gen: 8, branch: 'Johnson-Kirkpatrick',
+        dates: 'abt. 1738/39 – Apr 17, 1822', places: 'Somerset / Hardwick Twp., Sussex Co., NJ',
+        parents: ['andrew-kirkpatrick-1690'], spouse: 'lydia-lewis',
+        tags: ['Revolutionary War'],
+        bio: 'First child of Andrew Kirkpatrick born in New Jersey. Served as Lieutenant, 2nd Regiment, Sussex County Militia during the American Revolution (DAR Patriot Ancestor #A065647). His 1822 will names the heirs of his son Andrew.',
+        sources: ['WikiTree Kirkpatrick-3717', 'DAR Patriot Index #A065647', 'Sussex County Wills Vol. A–B']
+      },
+      {
+        id: 'lydia-lewis', name: 'Lydia Lewis', gen: 8, branch: 'Johnson-Kirkpatrick',
+        dates: '1743 – 1832', places: 'Hardwick, Sussex County, NJ',
+        parents: [], spouse: 'john-kirkpatrick-1739',
+        tags: [],
+        bio: 'Wife of Revolutionary War officer Lt. John Kirkpatrick; named in his 1822 Sussex County will.',
+        sources: ['WikiTree Kirkpatrick-3717']
+      },
+
+      // GEN 9 (COLONIAL FOUNDERS & IMMIGRANTS)
+      {
+        id: 'john-hutchins', name: 'John Hutchins', gen: 9, branch: 'Hutchins',
+        dates: 'abt. 1608 – Feb 6, 1685/86', places: 'England → Newbury & Haverhill, MA',
+        parents: ['william-hutchins'], spouse: 'frances-hutchins',
+        tags: ['Great Migration'],
+        bio: 'Puritan Great Migration immigrant, likely the carpenter "John Hutchinson, age 30" who sailed on the Bevis from Southampton in May 1638. Granted marshland on Plum Island, Newbury (1661); died in Haverhill leaving a 1674 will.',
+        sources: ['WikiTree Hutchins-900', 'The Essex Genealogist Vol. 21 (2001)', 'R.C. Anderson, Great Migration Directory']
+      },
+      {
+        id: 'frances-hutchins', name: 'Frances [—] Hutchins', gen: 9, branch: 'Hutchins',
+        dates: 'abt. 1612 – Apr 5, 1694', places: 'England → Newbury & Haverhill, MA',
+        parents: [], spouse: 'john-hutchins',
+        tags: ['Great Migration'],
+        bio: 'Famously charged in Newbury in 1651 under Massachusetts sumptuary laws for wearing a silk hood and scarf, then discharged after witnesses testified she had been "brought up above the ordinary ranke." (Older texts guessed Alcock, now considered unproven.)',
+        sources: ['WikiTree Hutchins-900', 'Currier, History of Newbury (1902, p. 123)']
+      },
+      {
+        id: 'george-corliss', name: 'George Corliss', gen: 9, branch: 'Hutchins',
+        dates: 'abt. 1617 – aft. 1686', places: 'Exeter, Devon, England → Newbury & Haverhill, MA',
+        parents: [], spouse: 'joanna-davis',
+        tags: ['Great Migration'],
+        bio: 'Emigrated from Exeter, Devon, England to Newbury, MA in 1639; early settler of Haverhill, where he married Joanna Davis on Oct 26, 1645.',
+        sources: ['WikiTree Corliss-3']
+      },
+      {
+        id: 'joanna-davis', name: 'Joanna Davis', gen: 9, branch: 'Hutchins',
+        dates: 'abt. 1625 – 1688', places: 'Haverhill, MA',
+        parents: [], spouse: 'george-corliss',
+        tags: [],
+        bio: 'Married George Corliss in Haverhill, MA on Oct 26, 1645; mother of 8 children including Joanna (Corliss) Hutchins.',
+        sources: ['WikiTree Davis-1089']
+      },
+      {
+        id: 'nathaniel-merrill-1634', name: 'Nathaniel Merrill', gen: 9, branch: 'Hutchins',
+        dates: 'bapt. bef. May 25, 1634 – Jan 1, 1682', places: 'Lawford, Essex, England → Newbury, MA',
+        parents: ['nathaniel-merrill-1601', 'susanna-merrill-1603'], spouse: 'joanna-kinney',
+        tags: ['Great Migration'],
+        bio: 'Brought from England to Newbury, MA as a child; father of John Merrill Sr.',
+        sources: ['WikiTree Merrill-912']
+      },
+      {
+        id: 'joanna-kinney', name: 'Joanna Kinney', gen: 9, branch: 'Hutchins',
+        dates: 'abt. 1637 – Feb 8, 1718', places: 'Newbury, Essex Co., MA',
+        parents: ['peter-kinney'], spouse: 'nathaniel-merrill-1634',
+        tags: [],
+        bio: 'Daughter of Peter Kinney; forgave her deceased son John Merrill\'s debt for seven yards of cloth to her daughter-in-law Lucy in 1706.',
+        sources: ['WikiTree Merrill-912']
+      },
+      {
+        id: 'john-webster-jr', name: 'John Webster Jr.', gen: 9, branch: 'Hutchins',
+        dates: '1632 – Deceased', places: 'Newbury, Essex Co., MA',
+        parents: ['john-webster-sr', 'mary-shatswell'], spouse: 'anne-batt',
+        tags: [],
+        bio: 'Blacksmith of Newbury, MA; married Anne Batt on Jun 13, 1653. Father of Lucy (Webster) Merrill and Harvard graduate Rev. Nicholas Webster.',
+        sources: ['WikiTree Batt-8']
+      },
+      {
+        id: 'anne-batt', name: 'Anne Batt', gen: 9, branch: 'Hutchins',
+        dates: 'abt. 1633 – 1716', places: 'Newbury, Essex Co., MA',
+        parents: [], spouse: 'john-webster-jr',
+        tags: [],
+        bio: 'Married John Webster Jr. on Jun 13, 1653 in Newbury, MA.',
+        sources: ['WikiTree Batt-8']
+      },
+      {
+        id: 'francis-griswold', name: 'Lt. Francis Griswold', gen: 9, branch: 'Griswold-Abell',
+        dates: 'abt. 1629 – Oct 1671', places: 'Kenilworth, Warwickshire, England → Windsor, Saybrook & Norwich, CT',
+        parents: ['edward-griswold', 'margaret-griswold'], spouse: 'sarah-griswold',
+        tags: ['Great Migration'],
+        bio: 'Arrived in Connecticut with his parents in 1639 during the Puritan Great Migration. Founder of Norwich, CT; Deputy to the Connecticut General Court; Lieutenant of the Norwich Train Band (1666).',
+        sources: ['WikiTree Griswold-102']
+      },
+      {
+        id: 'sarah-griswold', name: 'Sarah [—] Griswold', gen: 9, branch: 'Griswold-Abell',
+        dates: 'abt. 1634 – abt. 1675', places: 'England → Saybrook & Norwich, CT',
+        parents: [], spouse: 'francis-griswold',
+        tags: [],
+        bio: 'Wife of Lt. Francis Griswold; after his 1671 death, likely married Major William Bradford (son of Plymouth Governor William Bradford) about 1673.',
+        sources: ['WikiTree Griswold-102']
+      },
+      {
+        id: 'christopher-huntington', name: 'Christopher Huntington I', gen: 9, branch: 'Griswold-Abell',
+        dates: 'bapt. bef. Jul 25, 1624 – 1691', places: 'England → Saybrook & Norwich, CT',
+        parents: ['simon-huntington', 'margaret-barrett'], spouse: 'ruth-rockwell',
+        tags: ['Great Migration'],
+        bio: 'Brought to New England in 1633 (his father Simon died of smallpox at sea during the voyage). Original founder of Norwich, CT; his son Christopher II (1660) was the first male child born in Norwich.',
+        sources: ['WikiTree Huntington-69', 'WikiTree Huntington-129']
+      },
+      {
+        id: 'ruth-rockwell', name: 'Ruth Rockwell', gen: 9, branch: 'Griswold-Abell',
+        dates: 'abt. Aug 16, 1633 – Feb 14, 1683', places: 'Dorchester, MA → Windsor & Norwich, CT',
+        parents: ['william-rockwell', 'susanna-capen'], spouse: 'christopher-huntington',
+        tags: [],
+        bio: 'Daughter of Windsor, CT founders William Rockwell and Susanna Capen; married Christopher Huntington I on Oct 7, 1652.',
+        sources: ['WikiTree Rockwell-46']
+      },
+      {
+        id: 'caleb-abell', name: 'Sgt. Caleb Abell', gen: 9, branch: 'Griswold-Abell',
+        dates: 'abt. 1647 – Aug 7/17, 1731', places: 'Rehoboth, Plymouth Colony → Norwich, CT',
+        parents: ['robert-abell', 'joanna-abell'], spouse: 'margaret-post',
+        tags: ['Magna Carta', 'Presidential Kin'],
+        bio: '4th Great-Grandfather of 22nd & 24th U.S. President Grover Cleveland! Son of Magna Carta Gateway Ancestor Robert Abell. Moved to Norwich, CT when his widowed mother married William Hyde, then married William Hyde\'s granddaughter Margaret Post in July 1669.',
+        sources: ['WikiTree Abell-2', 'WikiTree Post-9']
+      },
+      {
+        id: 'margaret-post', name: 'Margaret Post', gen: 9, branch: 'Griswold-Abell',
+        dates: 'Feb 21, 1652/53 – Nov 2, 1700', places: 'Saybrook → Norwich, CT',
+        parents: ['john-post', 'hester-hyde'], spouse: 'caleb-abell',
+        tags: ['Presidential Kin'],
+        bio: 'Granddaughter of William Hyde and daughter of Norwich founder John Post. Married Sgt. Caleb Abell in July 1669; buried Old Norwichtown Cemetery.',
+        sources: ['WikiTree Post-9']
+      },
+      {
+        id: 'thomas-sluman-ii', name: 'Thomas Sluman II', gen: 9, branch: 'Griswold-Abell',
+        dates: 'Aug 1, 1647 – 1683', places: 'Norwich, CT',
+        parents: ['thomas-sluman-i', 'mary-turner'], spouse: 'sarah-bliss',
+        tags: [],
+        bio: 'Married Sarah Bliss on Dec 16, 1668 in Norwich, CT; father of 6 children including Elizabeth (Sluman) Abell.',
+        sources: ['WikiTree Sluman-9']
+      },
+      {
+        id: 'sarah-bliss', name: 'Sarah Bliss', gen: 9, branch: 'Griswold-Abell',
+        dates: 'Aug 26, 1647 – Aug 29, 1730', places: 'Saybrook → Norwich, CT',
+        parents: ['thomas-bliss-jr', 'elizabeth-birchard'], spouse: 'thomas-sluman-ii',
+        tags: [],
+        bio: 'Daughter of Saybrook/Norwich founder Thomas Bliss Jr. and Elizabeth Birchard; married Thomas Sluman II (1668) and later Dr. Solomon Tracy (1686).',
+        sources: ['WikiTree Bliss-174']
+      },
+      {
+        id: 'joseph-hurlbut-sr', name: 'Joseph Hurlbut Sr.', gen: 9, branch: 'Hyde-Hurlbut',
+        dates: 'Oct 19, 1644 – Jul 13, 1732', places: 'Wethersfield → Woodbury, CT',
+        parents: ['thomas-hurlbut', 'sarah-hurlbut'], spouse: 'rebecca-hurlbut-sr',
+        tags: [],
+        bio: 'Son of Wiltshire immigrant Thomas Hurlbut; settled in Woodbury, Connecticut.',
+        sources: ['WikiTree Hurlbut-362']
+      },
+      {
+        id: 'rebecca-hurlbut-sr', name: 'Rebecca [—] Hurlbut', gen: 9, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1645 – Feb 2, 1712', places: 'Woodbury, Fairfield/Litchfield Co., CT',
+        parents: [], spouse: 'joseph-hurlbut-sr',
+        tags: [],
+        bio: 'Wife of Joseph Hurlbut Sr.',
+        sources: ['WikiTree Hurlbut-362']
+      },
+      {
+        id: 'henry-castle', name: 'Henry Castle Sr.', gen: 9, branch: 'Hyde-Hurlbut',
+        dates: '1613 – Feb 2, 1697', places: 'Stratford Tony, Wiltshire, England → Woodbury, CT',
+        parents: [], spouse: 'abigail-dickerson',
+        tags: ['Immigrant'],
+        bio: 'English immigrant from Stratford Tony, Wiltshire; early settler of Woodbury, Connecticut.',
+        sources: ['WikiTree Hurlbut-362']
+      },
+      {
+        id: 'abigail-dickerson', name: 'Abigail Dickerson', gen: 9, branch: 'Hyde-Hurlbut',
+        dates: '1645 – Dec 1725', places: 'Fairfield → Woodbury, CT',
+        parents: ['thomas-dickerson', 'mary-dickerson'], spouse: 'henry-castle',
+        tags: [],
+        bio: 'Daughter of Thomas Dickerson and Mary; married Henry Castle Sr.',
+        sources: ['WikiTree Hurlbut-362']
+      },
+      {
+        id: 'john-warner-jr', name: 'John Warner Jr.', gen: 9, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1642 – Mar 1, 1706/07', places: 'Farmington / Waterbury, CT',
+        parents: [],
+        tags: [],
+        bio: 'Early settler of Farmington and Waterbury, CT; his Dec 27, 1706 will left land and his homestead in Waterbury to his sons. Father of Dr. Ebenezer Warner.',
+        sources: ['WikiTree Warner-166', 'Descendants of John Warner of Farmington']
+      },
+      {
+        id: 'benjamin-galpin', name: 'Benjamin Galpin', gen: 9, branch: 'Hyde-Hurlbut',
+        dates: '1654 – Jan/Feb 1730/31', places: 'Stratford → Woodbury, CT',
+        parents: ['philip-galpin', 'elizabeth-smith'], spouse: 'rebecca-brown',
+        tags: [],
+        bio: 'Moved from Stratford to Woodbury, CT about 1680 with wife Rebecca Brown; his 1730 will names daughter Martha and son-in-law Dr. Ebenezer Warner.',
+        sources: ['WikiTree Galpin-9', 'History of Ancient Woodbury Vol. 1, p. 544']
+      },
+      {
+        id: 'rebecca-brown', name: 'Rebecca Brown', gen: 9, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1660 – Feb 8, 1743', places: 'Stamford → Stratford → Woodbury, CT',
+        parents: [], spouse: 'benjamin-galpin',
+        tags: [],
+        bio: 'Daughter of Francis Brown, early settler of Stamford, CT; married Benjamin Galpin.',
+        sources: ['WikiTree Brown-4729']
+      },
+      {
+        id: 'andrew-kirkpatrick-1690', name: 'Andrew Kirkpatrick', gen: 9, branch: 'Johnson-Kirkpatrick',
+        dates: 'abt. 1690 – bef. 1754', places: 'Dumfriesshire, Scotland → Belfast, Ireland (1725) → Basking Ridge, Somerset Co., NJ',
+        parents: [],
+        tags: ['Immigrant'],
+        bio: 'Carriage-maker from Dumfriesshire, Scotland (brother of Alexander Kirkpatrick of Wattie\'s Neach / Watson\'s Notch, ancestor of NJ Chief Justice Andrew Kirkpatrick). Moved to Belfast in 1725, then crossed the Atlantic with brother Alexander in 1736/1741; provisions ran out during a terrible crossing and the starving families landed in New Castle, DE / Philadelphia and walked on foot to Basking Ridge, NJ.',
+        sources: ['WikiTree Kirkpatrick-1022', 'Somerset County Historical Quarterly Vol. III']
+      },
+
+      // GEN 10
+      {
+        id: 'william-hutchins', name: 'William Hutchins', gen: 10, branch: 'Hutchins',
+        dates: 'bef. Oct 23, 1582 – aft. 1609', places: 'Upottery, Devon, England',
+        parents: [],
+        tags: [],
+        bio: 'Father of New England immigrant John Hutchins (abt. 1608–1685).',
+        sources: ['WikiTree Hutchins-900', 'WikiTree Hutchins-43']
+      },
+      {
+        id: 'nathaniel-merrill-1601', name: 'Nathaniel Merrill Jr.', gen: 10, branch: 'Hutchins',
+        dates: 'bapt. bef. May 4, 1601 – Mar 16, 1655', places: 'Wherstead, Suffolk, England → Newbury, MA',
+        parents: ['nathaniel-merrill-1570', 'mary-blacksoll'], spouse: 'susanna-merrill-1603',
+        tags: ['Great Migration'],
+        bio: 'Puritan Great Migration immigrant from Suffolk, England to Newbury, Massachusetts.',
+        sources: ['WikiTree Merrill-912']
+      },
+      {
+        id: 'susanna-merrill-1603', name: 'Susanna [—] Merrill', gen: 10, branch: 'Hutchins',
+        dates: 'abt. 1603 – Jan 25, 1673', places: 'Wherstead, Suffolk, England → Newbury, MA',
+        parents: [], spouse: 'nathaniel-merrill-1601',
+        tags: ['Great Migration'],
+        bio: 'Wife of Nathaniel Merrill Jr. of Newbury, Massachusetts.',
+        sources: ['WikiTree Merrill-912']
+      },
+      {
+        id: 'peter-kinney', name: 'Peter Kinney', gen: 10, branch: 'Hutchins',
+        dates: 'abt. 1620 – Deceased', places: 'King\'s Lynn, Norfolk, England',
+        parents: [],
+        tags: [],
+        bio: 'Father of Joanna (Kinney) Merrill.',
+        sources: ['WikiTree Merrill-912']
+      },
+      {
+        id: 'john-webster-sr', name: 'John Webster Sr.', gen: 10, branch: 'Hutchins',
+        dates: 'Early 1600s – bef. 1650', places: 'England → Ipswich / Newbury, MA',
+        parents: [], spouse: 'mary-shatswell',
+        tags: ['Great Migration'],
+        bio: 'Early New England colonist; married Mary Shatswell (who remarried John Emery in 1650).',
+        sources: ['WikiTree Batt-8']
+      },
+      {
+        id: 'mary-shatswell', name: 'Mary Shatswell', gen: 10, branch: 'Hutchins',
+        dates: 'abt. 1606 – Apr 28, 1694', places: 'Ipswich, Suffolk, England → Newbury, MA',
+        parents: [], spouse: 'john-webster-sr',
+        tags: ['Great Migration'],
+        bio: 'Daughter of John and Judith Shatswell of Ipswich, Suffolk; married (1) John Webster Sr., (2) John Emery in 1650.',
+        sources: ['WikiTree Batt-8', 'Emery Family Register']
+      },
+      {
+        id: 'edward-griswold', name: 'Edward Griswold', gen: 10, branch: 'Griswold-Abell',
+        dates: 'bef. Jul 26, 1607 – abt. 1691', places: 'Wootton Wawen & Kenilworth, Warwickshire, England → Windsor & Killingworth, CT',
+        parents: ['george-griswold', 'dousabel-leigh'], spouse: 'margaret-griswold',
+        tags: ['Great Migration'],
+        bio: 'Puritan Great Migration immigrant to Connecticut (1639); founder of Killingworth, CT (named after his ancestral home of Kenilworth, Warwickshire).',
+        sources: ['WikiTree Griswold-363']
+      },
+      {
+        id: 'margaret-griswold', name: 'Margaret [—] Griswold', gen: 10, branch: 'Griswold-Abell',
+        dates: 'abt. 1608 – Aug 23, 1670', places: 'England → Connecticut',
+        parents: [], spouse: 'edward-griswold',
+        tags: ['Great Migration'],
+        bio: 'Wife of Connecticut founder Edward Griswold.',
+        sources: ['WikiTree Griswold-363']
+      },
+      {
+        id: 'simon-huntington', name: 'Simon Huntington', gen: 10, branch: 'Griswold-Abell',
+        dates: 'abt. 1598 – 1633', places: 'England → Died at sea en route to New England',
+        parents: [], spouse: 'margaret-barrett',
+        tags: ['Great Migration'],
+        bio: 'Puritan emigrant who died of smallpox at sea in 1633 while sailing to New England with wife Margaret and their young children.',
+        sources: ['WikiTree Huntington-1781']
+      },
+      {
+        id: 'margaret-barrett', name: 'Margaret Barrett (Baret)', gen: 10, branch: 'Griswold-Abell',
+        dates: 'Sep 29, 1595 – abt. Mar 14, 1666', places: 'Norwich, Norfolk, England → Roxbury, MA & Windsor, CT',
+        parents: [], spouse: 'simon-huntington',
+        tags: ['Great Migration'],
+        bio: 'Widowed at sea during the 1633 Great Migration voyage; brought her children safely to Massachusetts and Connecticut.',
+        sources: ['WikiTree Huntington-1781']
+      },
+      {
+        id: 'william-rockwell', name: 'William Rockwell', gen: 10, branch: 'Griswold-Abell',
+        dates: 'bef. Feb 6, 1591 – abt. May 15, 1640', places: 'Fitzhead, Somerset, England → Dorchester, MA & Windsor, CT',
+        parents: ['john-rockwell'], spouse: 'susanna-capen',
+        tags: ['Great Migration'],
+        bio: 'Great Migration settler who sailed on the Mary & John (1630); Deacon and founder of Dorchester, MA and Windsor, CT.',
+        sources: ['WikiTree Huntington-426']
+      },
+      {
+        id: 'susanna-capen', name: 'Susanna Capen', gen: 10, branch: 'Griswold-Abell',
+        dates: 'abt. Apr 11, 1602 – Nov 13, 1666', places: 'Dorchester, Dorset, England → Windsor, CT',
+        parents: [], spouse: 'william-rockwell',
+        tags: ['Great Migration'],
+        bio: 'Married William Rockwell in Dorchester, Dorset, England; sailed to New England in 1630.',
+        sources: ['WikiTree Huntington-426']
+      },
+      {
+        id: 'robert-abell', name: 'Robert Abell', gen: 10, branch: 'Griswold-Abell',
+        dates: 'abt. 1605 – Jun 20, 1663', places: 'Stapenhill, Derbyshire / Hemington, Leicestershire → Weymouth & Rehoboth, Plymouth Colony',
+        parents: ['george-abell', 'frances-cotton'], spouse: 'joanna-abell',
+        tags: ['Magna Carta', 'Great Migration'],
+        bio: 'Peer-reviewed Magna Carta Gateway Ancestor (Douglas Richardson, Magna Carta Ancestry Vol. I, pp. 1–2; WikiTree Magna Carta Project badged). Puritan Great Migration settler of Weymouth and Rehoboth, Plymouth Colony.',
+        sources: ['WikiTree Abell-9', 'Douglas Richardson, Magna Carta Ancestry (2011)', 'R.C. Anderson, The Great Migration Begins']
+      },
+      {
+        id: 'joanna-abell', name: 'Joanna [—] Abell Hyde', gen: 10, branch: 'Griswold-Abell',
+        dates: 'Early 1600s – aft. 1682', places: 'Rehoboth, Plymouth Colony → Norwich, CT',
+        parents: [], spouse: 'robert-abell',
+        tags: [],
+        bio: 'Wife of Robert Abell; after his 1663 death, married Norwich founder William Hyde on June 4, 1667 and brought her children to Norwich.',
+        sources: ['WikiTree Abell-2', 'WikiTree Hyde-64']
+      },
+      {
+        id: 'john-post', name: 'John Post', gen: 10, branch: 'Griswold-Abell',
+        dates: 'bapt. Sep 13, 1629 – Nov 27, 1710', places: 'Otham, Kent, England → Hartford, Saybrook & Norwich, CT',
+        parents: ['stephen-post', 'elinor-panton'], spouse: 'hester-hyde',
+        tags: ['Great Migration'],
+        bio: 'Child immigrant from Otham, Kent, England. Founder of both Saybrook (1646) and Norwich/Mohegan (1660), Connecticut.',
+        sources: ['WikiTree Post-125', 'NEHGR Vol. 160 (2006)']
+      },
+      {
+        id: 'hester-hyde', name: 'Hester Hyde', gen: 10, branch: 'Griswold-Abell',
+        dates: 'abt. 1635 – Nov 13, 1703', places: 'Newton, MA → Hartford, Saybrook & Norwich, CT',
+        parents: ['william-hyde'], spouse: 'john-post',
+        tags: ['Presidential Kin'],
+        bio: 'Daughter of William Hyde; married childhood neighbor John Post in Saybrook on Mar 31, 1652; moved with Rev. James Fitch to found Norwich in 1660.',
+        sources: ['WikiTree Hyde-263']
+      },
+      {
+        id: 'thomas-sluman-i', name: 'Thomas Sluman I', gen: 10, branch: 'Griswold-Abell',
+        dates: '1606 – 1683', places: 'England → Connecticut',
+        parents: [], spouse: 'mary-turner',
+        tags: [],
+        bio: 'Father of Thomas Sluman II of Norwich, CT.',
+        sources: ['WikiTree Sluman-9']
+      },
+      {
+        id: 'mary-turner', name: 'Mary Turner', gen: 10, branch: 'Griswold-Abell',
+        dates: '1610 – Deceased', places: 'England → Connecticut',
+        parents: [], spouse: 'thomas-sluman-i',
+        tags: [],
+        bio: 'Wife of Thomas Sluman I.',
+        sources: ['WikiTree Sluman-9']
+      },
+      {
+        id: 'thomas-bliss-jr', name: 'Thomas Bliss Jr.', gen: 10, branch: 'Griswold-Abell',
+        dates: 'bapt. Jan 23, 1617/18 – Apr 15, 1688', places: 'Gloucester, England → Hartford, Saybrook & Norwich, CT',
+        parents: ['thomas-bliss-sr', 'margaret-snowe'], spouse: 'elizabeth-birchard',
+        tags: ['Great Migration', 'John Wayne Kin'],
+        bio: 'Half-brother of Mary (Bliss) Parsons (7th great-grandmother of John Wayne / Marion Robert Morrison). Baptized at St. John the Baptist, Gloucester, England; early proprietor of Hartford, Saybrook, and Norwich, CT.',
+        sources: ['WikiTree Bliss-2', 'WikiTree Bliss-1', 'The American Genealogist Vol. 91 (2019)']
+      },
+      {
+        id: 'elizabeth-birchard', name: 'Elizabeth Birchard', gen: 10, branch: 'Griswold-Abell',
+        dates: '1621 – Feb 28, 1699', places: 'England → Saybrook & Norwich, CT',
+        parents: [], spouse: 'thomas-bliss-jr',
+        tags: [],
+        bio: 'Wife of Norwich founder Thomas Bliss Jr.',
+        sources: ['WikiTree Bliss-2']
+      },
+      {
+        id: 'thomas-hurlbut', name: 'Thomas Hurlbut', gen: 10, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1612 – aft. 1671', places: 'Corsham, Wiltshire, England → Wethersfield, CT',
+        parents: ['richard-hurlbut'], spouse: 'sarah-hurlbut',
+        tags: ['Great Migration'],
+        bio: 'Blacksmith and early settler of Saybrook Fort (Pequot War) and Wethersfield, Connecticut.',
+        sources: ['WikiTree Hurlbut-362', 'The Hurlbut Genealogy (1888)']
+      },
+      {
+        id: 'sarah-hurlbut', name: 'Sarah [—] Hurlbut', gen: 10, branch: 'Hyde-Hurlbut',
+        dates: 'bef. 1622 – abt. Sep 1678', places: 'England → Wethersfield, CT',
+        parents: [], spouse: 'thomas-hurlbut',
+        tags: [],
+        bio: 'Wife of Thomas Hurlbut of Wethersfield, CT.',
+        sources: ['WikiTree Hurlbut-362']
+      },
+      {
+        id: 'thomas-dickerson', name: 'Thomas Dickerson', gen: 10, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1610 – bef. Sep 11, 1658', places: 'England → Fairfield, CT',
+        parents: [], spouse: 'mary-dickerson',
+        tags: [],
+        bio: 'Early settler of Fairfield, Connecticut; father of Abigail (Dickerson) Castle.',
+        sources: ['WikiTree Hurlbut-362']
+      },
+      {
+        id: 'mary-dickerson', name: 'Mary [—] Dickerson', gen: 10, branch: 'Hyde-Hurlbut',
+        dates: '1619 – abt. 1667', places: 'England → Fairfield, CT',
+        parents: [], spouse: 'thomas-dickerson',
+        tags: [],
+        bio: 'Wife of Thomas Dickerson.',
+        sources: ['WikiTree Hurlbut-362']
+      },
+      {
+        id: 'philip-galpin', name: 'Philip Galpin', gen: 10, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1620 – abt. 1684', places: 'England → New Haven & Fairfield, CT',
+        parents: [], spouse: 'elizabeth-smith',
+        tags: [],
+        bio: 'Early settler of New Haven and Fairfield, CT; his 1684 will names son Benjamin Galpin.',
+        sources: ['WikiTree Galpin-10']
+      },
+      {
+        id: 'elizabeth-smith', name: 'Elizabeth Smith', gen: 10, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1625 – abt. 1672', places: 'New Haven / Fairfield, CT',
+        parents: [], spouse: 'philip-galpin',
+        tags: [],
+        bio: 'First wife of Philip Galpin; mother of Benjamin Galpin.',
+        sources: ['WikiTree Smith-11202']
+      },
+
+      // GEN 11
+      {
+        id: 'nathaniel-merrill-1570', name: 'Nathaniel Merrill Sr.', gen: 11, branch: 'Hutchins',
+        dates: 'abt. 1570 – bef. Mar 17, 1626', places: 'Belstead / Wherstead, Suffolk, England',
+        parents: ['john-merrill-1545', 'prudence-bird'], spouse: 'mary-blacksoll',
+        tags: [],
+        bio: 'Suffolk, England ancestor of the Newbury, Massachusetts Merrill family.',
+        sources: ['WikiTree Merrill-912']
+      },
+      {
+        id: 'mary-blacksoll', name: 'Mary Blacksoll', gen: 11, branch: 'Hutchins',
+        dates: 'abt. 1576 – bef. May 1, 1624', places: 'Suffolk, England',
+        parents: ['robert-blacksoll', 'joan-baldike'], spouse: 'nathaniel-merrill-1570',
+        tags: [],
+        bio: 'Wife of Nathaniel Merrill Sr. of Suffolk, England.',
+        sources: ['WikiTree Merrill-912']
+      },
+      {
+        id: 'george-griswold', name: 'George Griswold', gen: 11, branch: 'Griswold-Abell',
+        dates: 'Nov 6, 1574 – Aug 28, 1615', places: 'Kenilworth, Warwickshire, England',
+        parents: ['roger-griswold'], spouse: 'dousabel-leigh',
+        tags: [],
+        bio: 'Father of Connecticut founder Edward Griswold.',
+        sources: ['WikiTree Griswold-363']
+      },
+      {
+        id: 'dousabel-leigh', name: 'Dousabel Leigh', gen: 11, branch: 'Griswold-Abell',
+        dates: 'Jul 10, 1576 – bef. Aug 28, 1615', places: 'Kenilworth, Warwickshire, England',
+        parents: [], spouse: 'george-griswold',
+        tags: [],
+        bio: 'Wife of George Griswold of Kenilworth, Warwickshire.',
+        sources: ['WikiTree Griswold-363']
+      },
+      {
+        id: 'john-rockwell', name: 'John Rockwell', gen: 11, branch: 'Griswold-Abell',
+        dates: 'abt. 1564 – bef. Feb 23, 1637', places: 'Fitzhead, Somerset, England',
+        parents: [],
+        tags: [],
+        bio: 'Father of Great Migration settler William Rockwell.',
+        sources: ['WikiTree Huntington-481']
+      },
+      {
+        id: 'stephen-post', name: 'Stephen Post', gen: 11, branch: 'Griswold-Abell',
+        dates: '1604 – Aug 16, 1659', places: 'Otham, Kent, England → Cambridge, MA → Hartford & Saybrook, CT',
+        parents: [], spouse: 'elinor-panton',
+        tags: ['Great Migration'],
+        bio: 'Puritan Great Migration immigrant (1634); founder of Hartford and Saybrook, CT. Left a substantial 1659 movable estate of £442 in Oyster River Quarter, Saybrook.',
+        sources: ['WikiTree Post-102', 'R.C. Anderson, Great Migration 1634–1635 Vol. V', 'NEHGR Vol. 160']
+      },
+      {
+        id: 'elinor-panton', name: 'Elinor Panton', gen: 11, branch: 'Griswold-Abell',
+        dates: 'abt. 1605 – Nov 13, 1670', places: 'Kent, England → Saybrook, CT',
+        parents: [], spouse: 'stephen-post',
+        tags: ['Great Migration'],
+        bio: 'Wife of Hartford & Saybrook founder Stephen Post.',
+        sources: ['WikiTree Post-102']
+      },
+      {
+        id: 'william-hyde', name: 'William Hyde', gen: 11, branch: 'Griswold-Abell',
+        dates: 'abt. 1610 – Jan 6, 1682', places: 'England → Hartford, Saybrook & Norwich, CT',
+        parents: [],
+        tags: ['Great Migration', 'Presidential Kin'],
+        bio: '5th Great-Grandfather of 13th U.S. President Millard Fillmore! Original founder of Hartford, Saybrook, and Norwich, CT; frequently elected townsman/selectman. Later married Joanna, widow of Robert Abell, uniting the Hyde and Abell families.',
+        sources: ['WikiTree Hyde-64', 'Walworth, Hyde Genealogy Vol. 1 (1864)']
+      },
+      {
+        id: 'thomas-bliss-sr', name: 'Thomas Bliss Sr.', gen: 11, branch: 'Griswold-Abell',
+        dates: 'bef. 1595 – bef. Feb 14, 1651', places: 'Gloucestershire, England → Hartford, CT',
+        parents: [], spouse: 'margaret-snowe',
+        tags: ['Great Migration', 'John Wayne Kin'],
+        bio: 'SHARED ANCESTOR WITH JOHN WAYNE (Marion Robert Morrison)! Original Founder of Hartford, CT (name carved on the Founders Monument). Married (1) Margaret Snowe in 1616 (mother of your ancestor Thomas Bliss Jr.) and (2) Margaret Hulings in 1621 (mother of Mary Bliss Parsons → John Wayne), making Robert F. McAllister and John Wayne Half 9th Cousins!',
+        sources: ['WikiTree Bliss-1', 'WikiTree Bliss-86', 'Jacobus, Hale, House & Related Families (1952)', 'The American Genealogist Vol. 91 (2019)']
+      },
+      {
+        id: 'margaret-snowe', name: 'Margaret Snowe', gen: 11, branch: 'Griswold-Abell',
+        dates: 'abt. 1595 – bur. Jun 4, 1621', places: 'Gloucester, Gloucestershire, England',
+        parents: [], spouse: 'thomas-bliss-sr',
+        tags: ['John Wayne Kin'],
+        bio: 'First wife of Hartford Founder Thomas Bliss Sr. (married Apr 14, 1616 at St. John the Baptist Parish, Gloucester; buried Jun 4, 1621 at St. Nicholas, Gloucester). Mother of Thomas Bliss Jr.',
+        sources: ['WikiTree Bliss-1', 'The American Genealogist Vol. 91 (2019, pp. 43–45)']
+      },
+      {
+        id: 'richard-hurlbut', name: 'Richard Hurlbut', gen: 11, branch: 'Hyde-Hurlbut',
+        dates: 'bapt. bef. Jun 17, 1582 – Deceased', places: 'Wiltshire, England',
+        parents: [],
+        tags: [],
+        bio: 'Father of Wethersfield, CT colonist Thomas Hurlbut.',
+        sources: ['WikiTree Hurlbut-362']
+      },
+      {
+        id: 'george-abell', name: 'George Abell, Gent.', gen: 11, branch: 'Griswold-Abell',
+        dates: 'abt. 1561 – Sep 1630', places: 'Stapenhill, Derbyshire & Hemington, Leicestershire, England',
+        parents: [], spouse: 'frances-cotton',
+        tags: ['Tudor / Peerage'],
+        bio: 'Son of Robert Abell of Stapenhill, Derbyshire. Educated at Brasenose College, Oxford (1578) and admitted to the Inner Temple (1581). Married Frances Cotton May 1, 1599 at Wrenbury, Cheshire.',
+        sources: ['WikiTree Abell-4', 'UK National Archives PROB 11/159/158']
+      },
+      {
+        id: 'frances-cotton', name: 'Frances Cotton', gen: 11, branch: 'Griswold-Abell',
+        dates: 'abt. 1573 – bef. Apr 16, 1646', places: 'Combermere, Cheshire → Hemington, Leicestershire, England',
+        parents: ['richard-cotton', 'mary-mainwaring'], spouse: 'george-abell',
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Mother of Magna Carta Gateway Ancestor Robert Abell. Badged by the WikiTree Magna Carta Project (reviewed June 29, 2022) on Douglas Richardson\'s documented trail to Surety Baron Saher de Quincy.',
+        sources: ['WikiTree Cotton-12', 'Douglas Richardson, Magna Carta Ancestry Vol. I, p. 2', 'Carl Boyer, Medieval English Ancestors of Robert Abell (2001)']
+      },
+
+      // GEN 12
+      {
+        id: 'john-merrill-1545', name: 'John Merrill', gen: 12, branch: 'Hutchins',
+        dates: '1545 – bef. Dec 6, 1600', places: 'Suffolk, England',
+        parents: [], spouse: 'prudence-bird',
+        tags: [],
+        bio: '16th-century Suffolk ancestor of the Merrill line.',
+        sources: ['WikiTree Merrill-912']
+      },
+      {
+        id: 'prudence-bird', name: 'Prudence Bird', gen: 12, branch: 'Hutchins',
+        dates: 'abt. 1548 – bef. Dec 22, 1609', places: 'Suffolk, England',
+        parents: [], spouse: 'john-merrill-1545',
+        tags: [],
+        bio: 'Wife of John Merrill of Suffolk, England.',
+        sources: ['WikiTree Merrill-912']
+      },
+      {
+        id: 'robert-blacksoll', name: 'Robert Blacksoll', gen: 12, branch: 'Hutchins',
+        dates: '1534 – Dec 9, 1604', places: 'Suffolk, England',
+        parents: [], spouse: 'joan-baldike',
+        tags: [],
+        bio: 'Father of Mary (Blacksoll) Merrill.',
+        sources: ['WikiTree Merrill-912']
+      },
+      {
+        id: 'joan-baldike', name: 'Joan Baldike', gen: 12, branch: 'Hutchins',
+        dates: '1539 – Mar 25, 1615', places: 'Suffolk, England',
+        parents: [], spouse: 'robert-blacksoll',
+        tags: [],
+        bio: 'Wife of Robert Blacksoll.',
+        sources: ['WikiTree Merrill-912']
+      },
+      {
+        id: 'roger-griswold', name: 'Roger Griswold', gen: 12, branch: 'Griswold-Abell',
+        dates: 'abt. 1540 – abt. 1617', places: 'Kenilworth, Warwickshire, England',
+        parents: [],
+        tags: [],
+        bio: 'Tudor-era progenitor of the Kenilworth, Warwickshire Griswold family.',
+        sources: ['WikiTree Griswold-363']
+      },
+      {
+        id: 'richard-cotton', name: 'Richard Cotton, Esq.', gen: 12, branch: 'Griswold-Abell',
+        dates: 'Aug 22, 1539 – Jun 14, 1602', places: 'Combermere Abbey, Cheshire → Stoke, Warwickshire, England',
+        parents: ['george-cotton', 'mary-onley'], spouse: 'mary-mainwaring',
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Son and heir of Sir George Cotton of Combermere Abbey. In 1563 substantially rebuilt the grand manor house created from Combermere Abbey. Married Mary Mainwaring Jan 16, 1559/60 at Marbury, Cheshire.',
+        sources: ['WikiTree Cotton-14', 'Douglas Richardson, Royal Ancestry Vol. I']
+      },
+      {
+        id: 'mary-mainwaring', name: 'Mary Mainwaring', gen: 12, branch: 'Griswold-Abell',
+        dates: '1541 – bef. Jun 14, 1578', places: 'Ightfield, Shropshire → Combermere, Cheshire, England',
+        parents: ['arthur-mainwaring', 'margaret-mainwaring'], spouse: 'richard-cotton',
+        tags: ['Tudor / Peerage'],
+        bio: 'Daughter of Sir Arthur Mainwaring, MP, of Ightfield and Margaret Mainwaring of Over Peover. Proven by modern scholarship (The Genealogist, 1984; Boyer 2001; Richardson 2011) to be the mother of Frances (Cotton) Abell.',
+        sources: ['WikiTree Cotton-12', 'The Genealogist Issue 5 (1984, pp. 158–171)']
+      },
+
+      // GEN 13
+      {
+        id: 'george-cotton', name: 'Sir George Cotton, Knt.', gen: 13, branch: 'Griswold-Abell',
+        dates: 'abt. 1495 – Mar 25, 1545', places: 'Coton, Shropshire → Combermere Abbey, Cheshire, England',
+        parents: ['john-cotton', 'cecily-mainwaring'], spouse: 'mary-onley',
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Prominent Tudor courtier: Esquire of the Body to King Henry VIII, governor to Henry Fitzroy, officer in the households of future Queens Mary I & Elizabeth I, and Vice-Chamberlain to the future King Edward VI! Knighted in 1542 and granted Combermere Abbey after the Dissolution of the Monasteries.',
+        sources: ['WikiTree Cotton-13', 'Douglas Richardson, Magna Carta Ancestry']
+      },
+      {
+        id: 'mary-onley', name: 'Mary Onley', gen: 13, branch: 'Griswold-Abell',
+        dates: '1506 – Mar 14, 1560', places: 'Catesby, Northamptonshire → Combermere, Cheshire',
+        parents: [], spouse: 'george-cotton',
+        tags: ['Tudor / Peerage'],
+        bio: 'Daughter of John Onley, Esq. of Catesby, Northamptonshire and Jane Pontesbury. Jointly granted Combermere Abbey with her husband Sir George Cotton in 1542.',
+        sources: ['WikiTree Cotton-13', 'WikiTree Cotton-12']
+      },
+      {
+        id: 'arthur-mainwaring', name: 'Sir Arthur Mainwaring, MP', gen: 13, branch: 'Griswold-Abell',
+        dates: 'abt. 1525 – Sep 4, 1590', places: 'Ightfield, Shropshire, England',
+        parents: ['richard-mainwaring', 'dorothy-corbet'], spouse: 'margaret-mainwaring',
+        tags: ['Tudor / Peerage'],
+        bio: 'Member of Parliament and Tudor knight of Ightfield, Shropshire.',
+        sources: ['WikiTree Cotton-12']
+      },
+      {
+        id: 'margaret-mainwaring', name: 'Margaret Mainwaring', gen: 13, branch: 'Griswold-Abell',
+        dates: 'abt. 1520 – bef. Sep 4, 1590', places: 'Over Peover, Cheshire, England',
+        parents: [], spouse: 'arthur-mainwaring',
+        tags: ['Tudor / Peerage'],
+        bio: 'Daughter of Randall Mainwaring (1495–1558) and Elizabeth Brereton (1500–1545) of Cheshire.',
+        sources: ['WikiTree Cotton-12']
+      },
+
+      // GEN 14
+      {
+        id: 'john-cotton', name: 'John Cotton, Esq.', gen: 14, branch: 'Griswold-Abell',
+        dates: 'abt. 1465 – abt. 1558', places: 'Cotton, Wem, Shropshire, England',
+        parents: [], spouse: 'cecily-mainwaring',
+        tags: ['Tudor / Peerage'],
+        bio: 'Son of William Cotton Jr. (b. 1432) & Agnes Young (1438–1524). Father of both Sir George Cotton (Combermere) and Sir Richard Cotton (Comptroller of the Household & MP).',
+        sources: ['WikiTree Cotton-166', 'WikiTree Cotton-12']
+      },
+      {
+        id: 'cecily-mainwaring', name: 'Cecily Mainwaring', gen: 14, branch: 'Griswold-Abell',
+        dates: 'abt. 1475 – bef. May 7, 1550', places: 'Ightfield, Shropshire, England',
+        parents: ['thomas-mainwaring', 'jane-sutton'], spouse: 'john-cotton',
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Daughter of Thomas Mainwaring and Jane Sutton; badged link on the Richardson Magna Carta trail from Robert Abell to Saher de Quincy.',
+        sources: ['WikiTree Cotton-12', 'WikiTree Sutton-24']
+      },
+      {
+        id: 'richard-mainwaring', name: 'Sir Richard Mainwaring', gen: 14, branch: 'Griswold-Abell',
+        dates: 'abt. 1499 – Sep 30, 1558', places: 'Ightfield, Shropshire, England',
+        parents: [], spouse: 'dorothy-corbet',
+        tags: ['Tudor / Peerage'],
+        bio: 'Son of John Mainwaring (~1475–1518) and Johanna Lacon (1470–1524) of Shropshire.',
+        sources: ['WikiTree Cotton-12']
+      },
+      {
+        id: 'dorothy-corbet', name: 'Dorothy Corbet', gen: 14, branch: 'Griswold-Abell',
+        dates: 'abt. 1500 – Deceased', places: 'Moreton Corbet, Shropshire, England',
+        parents: ['robert-corbet', 'elizabeth-vernon'], spouse: 'richard-mainwaring',
+        tags: ['Tudor / Peerage'],
+        bio: 'Daughter of Sir Robert Corbet of Moreton Corbet and Elizabeth Vernon; connects the Mainwaring/Cotton line to the Vernons of Haddon Hall and Earls of Shrewsbury.',
+        sources: ['WikiTree Vernon-10', 'WikiTree Cotton-12']
+      },
+
+      // GEN 15
+      {
+        id: 'thomas-mainwaring', name: 'Thomas Mainwaring, Esq.', gen: 15, branch: 'Griswold-Abell',
+        dates: 'abt. 1450 – abt. 1508', places: 'Ightfield, Shropshire, England',
+        parents: [], spouse: 'jane-sutton',
+        tags: ['Tudor / Peerage'],
+        bio: '2nd son of William Mainwaring and Margaret Warren of Ightfield, Shropshire; married Jane Sutton (~1470).',
+        sources: ['WikiTree Sutton-24']
+      },
+      {
+        id: 'jane-sutton', name: 'Jane Sutton', gen: 15, branch: 'Griswold-Abell',
+        dates: 'abt. 1440 – Deceased', places: 'Staffordshire / Shropshire, England',
+        parents: ['john-sutton-kg', 'elizabeth-berkeley'], spouse: 'thomas-mainwaring',
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Daughter of Sir John Sutton, K.G., 1st Baron Dudley and Elizabeth de Berkeley. Sister of William Dudley (Chancellor of Oxford & Bishop of Durham). Badged link on the Magna Carta trail.',
+        sources: ['WikiTree Sutton-24', 'WikiTree Sutton-26']
+      },
+      {
+        id: 'robert-corbet', name: 'Sir Robert Corbet, Knt.', gen: 15, branch: 'Griswold-Abell',
+        dates: 'abt. 1477 – Apr 11, 1513', places: 'Moreton Corbet, Shropshire, England',
+        parents: [], spouse: 'elizabeth-vernon',
+        tags: ['Tudor / Peerage'],
+        bio: 'Son and heir of Sir Richard Corbet and Elizabeth Devereux of Moreton Corbet Castle, Shropshire.',
+        sources: ['WikiTree Vernon-10', 'WikiTree Corbet-4']
+      },
+      {
+        id: 'elizabeth-vernon', name: 'Elizabeth Vernon', gen: 15, branch: 'Griswold-Abell',
+        dates: 'abt. 1480 – Mar 29, 1563', places: 'Haddon Hall, Derbyshire → Moreton Corbet, Shropshire',
+        parents: [], spouse: 'robert-corbet',
+        tags: ['Tudor / Peerage'],
+        bio: 'Daughter of Sir Henry Vernon of Haddon Hall and Anne Talbot (daughter of John Talbot, 2nd Earl of Shrewsbury & Elizabeth Butler — opening a secondary noble descent from the Earls of Ormond and Plantagenet royalty).',
+        sources: ['WikiTree Vernon-10', 'WikiTree Cotton-12']
+      },
+
+      // GEN 16–23 (MAGNA CARTA BARONIAL TRAIL)
+      {
+        id: 'john-sutton-kg', name: 'Sir John Sutton, K.G., 1st Baron Dudley', gen: 16, branch: 'Griswold-Abell',
+        dates: 'Dec 25, 1400 – 1487', places: 'Barton-under-Needwood / Stafford, Staffordshire, England',
+        parents: [], spouse: 'elizabeth-berkeley',
+        tags: ['Tudor / Peerage'],
+        bio: 'Knight of the Garter, 1st Baron Dudley, Lord Lieutenant of Ireland; soldier and diplomat during the Hundred Years\' War and Wars of the Roses. Married Elizabeth de Berkeley after Mar 1420.',
+        sources: ['WikiTree Sutton-26']
+      },
+      {
+        id: 'elizabeth-berkeley', name: 'Elizabeth de Berkeley', gen: 16, branch: 'Griswold-Abell',
+        dates: 'abt. 1400 – 1478', places: 'Beverstone Castle, Gloucestershire, England',
+        parents: ['john-berkeley'], spouse: 'john-sutton-kg',
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Daughter of Sir John Berkeley of Beverstone & Elizabeth Betteshorne; married (1) Edward Charleton, 5th Baron Cherleton, (2) Sir John Sutton, K.G., 1st Baron Dudley.',
+        sources: ['WikiTree Sutton-26', 'WikiTree Cotton-12']
+      },
+      {
+        id: 'john-berkeley', name: 'Sir John Berkeley of Beverstone', gen: 17, branch: 'Griswold-Abell',
+        dates: '1352 – 1428', places: 'Beverstone Castle, Gloucestershire, England',
+        parents: ['thomas-berkeley'],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Member of Parliament and Sheriff of Gloucestershire; married Elizabeth Betteshorne.',
+        sources: ['WikiTree Cotton-12', 'WikiTree Sutton-26']
+      },
+      {
+        id: 'thomas-berkeley', name: 'Thomas de Berkeley, 3rd Baron Berkeley', gen: 18, branch: 'Griswold-Abell',
+        dates: 'abt. 1296 – 1361', places: 'Berkeley Castle, Gloucestershire, England',
+        parents: ['maurice-berkeley'],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: '3rd Baron Berkeley of Berkeley Castle; fought in the Scottish Wars and Hundred Years\' War (Crécy, Poitiers).',
+        sources: ['WikiTree Cotton-12']
+      },
+      {
+        id: 'maurice-berkeley', name: 'Maurice de Berkeley, 2nd Baron Berkeley', gen: 19, branch: 'Griswold-Abell',
+        dates: 'abt. 1271 – 1326', places: 'Berkeley Castle → Wallingford Castle, England',
+        parents: ['joan-de-ferrers'],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: '2nd Baron Berkeley; fought at the Battle of Bannockburn (1314) and imprisoned at Wallingford Castle during the Despenser War.',
+        sources: ['WikiTree Cotton-12']
+      },
+      {
+        id: 'joan-de-ferrers', name: 'Joan de Ferrers', gen: 20, branch: 'Griswold-Abell',
+        dates: '13th Century – Mar 19, 1309/10', places: 'England',
+        parents: ['margery-de-quincy'],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Daughter of William de Ferrers, 5th Earl of Derby & Margery de Quincy; married Thomas de Berkeley, 1st Baron Berkeley.',
+        sources: ['WikiTree Cotton-12']
+      },
+      {
+        id: 'margery-de-quincy', name: 'Margery de Quincy', gen: 21, branch: 'Griswold-Abell',
+        dates: 'c. 1218 – bef. Mar 12, 1280/81', places: 'England',
+        parents: ['roger-de-quincy'],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Eldest daughter and co-heiress of Roger de Quincy, 2nd Earl of Winchester; married William de Ferrers, 5th Earl of Derby.',
+        sources: ['WikiTree Cotton-12']
+      },
+      {
+        id: 'roger-de-quincy', name: 'Roger de Quincy, 2nd Earl of Winchester', gen: 22, branch: 'Griswold-Abell',
+        dates: 'c. 1195 – Apr 25, 1264', places: 'Winchester / Groby, Leicestershire, England',
+        parents: ['saher-de-quincy'],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: '2nd Earl of Winchester and Constable of Scotland (in right of his wife Helen of Galloway). Son of Magna Carta Surety Baron Saher de Quincy.',
+        sources: ['WikiTree Cotton-12', 'Douglas Richardson, Magna Carta Ancestry']
+      },
+      {
+        id: 'saher-de-quincy', name: 'Saher de Quincy, 1st Earl of Winchester', gen: 23, branch: 'Griswold-Abell',
+        dates: 'c. 1155 – Nov 3, 1219', places: 'England → Died at Damietta, Egypt (Fifth Crusade)',
+        parents: [],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Magna Carta Surety Baron (1215) — one of the 25 barons elected at Runnymede to guarantee King John\'s adherence to Magna Carta. Created 1st Earl of Winchester (1207); died in Egypt during the Fifth Crusade in 1219.',
+        sources: ['WikiTree Cotton-12', 'Douglas Richardson, Magna Carta Ancestry Vol. I, pp. 1–2 (ABELL)']
+      }
+    ];
+
+    const PEOPLE_MAP = Object.fromEntries(PEOPLE.map(p => [p.id, p]));
+
+    const MAGNA_CARTA_PATH = new Set([
+      'robert-franklin-mcallister', 'perley-mcallister', 'orissa-hutchins', 'bradley-hutchins',
+      'elizabeth-griswold', 'elisha-griswold', 'elizabeth-abell', 'samuel-abell', 'caleb-abell',
+      'robert-abell', 'frances-cotton', 'richard-cotton', 'george-cotton', 'cecily-mainwaring',
+      'jane-sutton', 'elizabeth-berkeley', 'john-berkeley', 'thomas-berkeley', 'maurice-berkeley',
+      'joan-de-ferrers', 'margery-de-quincy', 'roger-de-quincy', 'saher-de-quincy'
+    ]);
+
+    const TIMELINE_ERAS = [
+      {
+        era: '1155 – 1487 · Medieval England & Magna Carta',
+        color: 'pill-warning',
+        summary: 'From Runnymede to the Wars of the Roses: Saher de Quincy (1st Earl of Winchester, Magna Carta Surety Baron 1215) through the Barons Berkeley and Sir John Sutton, K.G., 1st Baron Dudley.',
+        highlightIds: ['saher-de-quincy', 'roger-de-quincy', 'john-sutton-kg']
+      },
+      {
+        era: '1495 – 1605 · Tudor Court & English Gentry',
+        color: 'pill-chart-3',
+        summary: 'Sir George Cotton serves as Esquire of the Body to King Henry VIII and Vice-Chamberlain to future King Edward VI, receiving Combermere Abbey (1542). His granddaughter Frances Cotton marries Oxford/Inner Temple gentleman George Abell — parents of Gateway Ancestor Robert Abell.',
+        highlightIds: ['george-cotton', 'richard-cotton', 'frances-cotton']
+      },
+      {
+        era: '1630 – 1695 · The Puritan Great Migration',
+        color: 'pill-chart-2',
+        summary: 'At least a dozen ancestral families cross the Atlantic from Suffolk, Kent, Devon, Wiltshire, Warwickshire, and Derbyshire to found Newbury & Haverhill, MA (Hutchins, Corliss, Merrill, Webster) and Hartford, Saybrook, Windsor, Woodbury & Norwich, CT (Griswold, Huntington, Rockwell, Abell, Post, Hyde, Bliss, Hurlbut).',
+        highlightIds: ['john-hutchins', 'francis-griswold', 'robert-abell', 'william-hyde', 'caleb-abell']
+      },
+      {
+        era: '1725 – 1783 · Colonial Frontier & American Revolution',
+        color: 'pill-chart-4',
+        summary: 'Andrew Kirkpatrick flees Scotland → Belfast → Basking Ridge, NJ after a starving ocean crossing (1736/41). Three verified ancestors serve in the American Revolution: Lt. John Kirkpatrick (NJ Militia, DAR #A065647), Capt. Adam Hurlbut (first cousin of Green Mountain Boys hero Col. Seth Warner), and Ephraim Samuel Hyde (1781).',
+        highlightIds: ['andrew-kirkpatrick-1690', 'john-kirkpatrick-1739', 'adam-hurlbut', 'ephraim-hyde']
+      },
+      {
+        era: '1814 – 1866 · Second Wave European Immigration & Westward Trails',
+        color: 'pill-chart-1',
+        summary: 'New England lines trek across NY, OH, and WI (Hutchins, Bixby, Kirkpatrick) while four new immigrant streams arrive from Europe: McAllister from County Armagh, Ireland (1852); Walther & Kahler from Saxony, Germany (1865–66); Senft from Germany → Green Bay, WI; and Prusek & Chmelik from Bohemia.',
+        highlightIds: ['john-mcallister', 'bradley-hutchins', 'frederich-walther', 'anson-bixby', 'david-kirkpatrick']
+      },
+      {
+        era: '1866 – 2026 · Convergence in Benton & Linn Counties, Iowa',
+        color: 'pill-primary',
+        summary: 'Civil War POW & Resaca veteran John McAllister settles in Palo, IA (1866) and serves in the Iowa House (1904–1909). All eight great-grandparent lines converge around Shellsburg, Palo, Mount Auburn, and Cedar Rapids, uniting in Robert Franklin McAllister & Eleanor M. Senft.',
+        highlightIds: ['william-senft', 'gordon-bixby', 'reuben-senft', 'robert-franklin-mcallister', 'robert-george-mcallister']
+      }
+    ];
+
+    const CORRECTIONS = [
+      { orig: 'Jordon Bixby (1882–Deceased)', fixed: 'J. Gordon Bixby (Jun 13, 1881 – Feb 16, 1948)', evidence: 'Oakwood Cemetery, Shellsburg, IA ("J. Gordon" misread as "Jordon"; died same day as wife Ida Mae Johnson).', id: 'gordon-bixby' },
+      { orig: 'Perley J McAllister (1877–Deceased)', fixed: 'Perley J. McAllister (b. Oct 18, 1876, Palo, IA)', evidence: 'History of Linn County, Iowa (1878) biography of father John McAllister.', id: 'perley-mcallister' },
+      { orig: 'Rueben Byron Senft (1897–1987)', fixed: 'Reuben Byron Senft (Sep 18, 1897 – Oct 24, 1987)', evidence: 'Oakwood Cemetery gravestone (Shellsburg, IA) & WWI U.S. Navy veteran record.', id: 'reuben-senft' },
+      { orig: 'Adeline Marya Walthers (1867–1933)', fixed: 'Adeline Mariah Walther (1867–1933)', evidence: 'History of Benton County, Iowa (1910, pp. 557–558) & FamilySearch L241-6HS (Saxony surname Walther).', id: 'adeline-walther' },
+      { orig: 'William James Senft (1862–1920)', fixed: 'James William / William James Senft (Mar 24, 1862 – Dec 11, 1920)', evidence: 'Evangelical Messenger obituary (Jan 3, 1921, p. 20) — born Green Bay, WI; died Cedar Rapids, IA; 15 children.', id: 'william-senft' }
+    ];
+
+    const BRICK_WALLS = [
+      {
+        title: 'Prusek & Chmelik (Bohemia → Cedar Rapids)',
+        line: 'Frank Prusek (1857–1918) & Frances Chmelik (1855–1922)',
+        steps: 'Pull the 1925 Iowa State Census (Linn/Benton Co.) for Emma Prusek — uniquely lists full parents\' names, maiden names, and marriage location! Check Cedar Rapids Czech National Cemetery records for their Bohemian village of origin.'
+      },
+      {
+        title: 'Senft (Germany → Green Bay, WI → Shellsburg)',
+        line: 'William James Senft (b. Mar 24, 1862, Green Bay, WI)',
+        steps: 'Order or view his Dec 11, 1920 Iowa Death Certificate (Linn Co. / St. Luke\'s Hospital, Cedar Rapids) and check the 1870/1880 Brown County, WI Federal Census for his German immigrant parents.'
+      },
+      {
+        title: 'John McAllister Sr. & Margaret (Co. Armagh → OH)',
+        line: 'Arrived NYC Jun 6, 1852 → Coshocton Co., OH',
+        steps: 'Inspect the 1860 U.S. Census & probate records for Coshocton County, Ohio (Roscoe/Coshocton) to identify Margaret\'s maiden name and confirm the Co. Armagh townland (e.g., Derryhale / Portadown).'
+      },
+      {
+        title: 'Joel Bixby (b. Jan 29, 1789, Rockingham, VT)',
+        line: 'Father of Anson Philander Bixby; also Feb 16, 1948 shared death',
+        steps: 'Verify Rockingham, VT town vital records (1789) and Willard Bixby\'s Bixby Genealogy Part III to attach Joel\'s parents to the Joseph Bixby (1621–1701) line. Search Cedar Rapids Gazette (Feb 16–19, 1948) for J. Gordon & Ida Mae Bixby\'s shared death.'
+      }
+    ];
+
+    // State
+    let selectedId = 'robert-franklin-mcallister';
+    let expandedNodes = new Set([
+      'robert-franklin-mcallister', 'eleanor-senft',
+      'perley-mcallister', 'reuben-senft', 'helen-bixby',
+      'john-mcallister', 'orissa-hutchins', 'adeline-walther', 'gordon-bixby', 'ida-johnson',
+      'bradley-hutchins', 'minerva-hyde', 'david-johnson', 'martha-kirkpatrick'
+    ]);
+    let highlightMode = null; // null | 'magna' | 'orig'
+    let activeTag = 'All';
+
+    // Init KPIs
+    document.getElementById('kpiTotal').textContent = PEOPLE.length;
+    document.getElementById('totalCountText').textContent = PEOPLE.length;
+
+    function getBranchMeta(branch) {
+      return BRANCH_META[branch] || BRANCH_META['Root'];
+    }
+
+    function renderInspector(id) {
+      const p = PEOPLE_MAP[id];
+      if (!p) return;
+      const meta = getBranchMeta(p.branch);
+      const parentsHtml = (p.parents && p.parents.length)
+        ? p.parents.map(pid => {
+            const par = PEOPLE_MAP[pid];
+            return par ? `<button onclick="selectPerson('${pid}', true)" class="text-left w-full px-2.5 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)] hover:border-[var(--primary)] text-xs flex items-center justify-between gap-2 cursor-pointer">
+              <span class="font-medium truncate">${par.name}</span>
+              <span class="text-[var(--muted-foreground)] shrink-0">Gen ${par.gen}</span>
+            </button>` : '';
+          }).join('')
+        : `<div class="text-xs text-[var(--muted-foreground)] italic">Earliest verified ancestor on this branch (no speculative links added).</div>`;
+
+      const children = PEOPLE.filter(x => x.parents && x.parents.includes(p.id));
+      const childrenHtml = children.length
+        ? children.map(c => `<button onclick="selectPerson('${c.id}', true)" class="text-left w-full px-2.5 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)] hover:border-[var(--primary)] text-xs flex items-center justify-between gap-2 cursor-pointer">
+            <span class="font-medium truncate">${c.name}</span>
+            <span class="text-[var(--muted-foreground)] shrink-0">Gen ${c.gen}</span>
+          </button>`).join('')
+        : '';
+
+      const spouseObj = p.spouse ? PEOPLE_MAP[p.spouse] : null;
+      const spouseHtml = spouseObj
+        ? `<div class="space-y-1">
+            <div class="text-xs font-semibold text-[var(--muted-foreground)]">Spouse</div>
+            <button onclick="selectPerson('${spouseObj.id}', true)" class="text-left w-full px-2.5 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)] hover:border-[var(--primary)] text-xs flex items-center justify-between gap-2 cursor-pointer">
+              <span class="font-medium truncate">${spouseObj.name}</span>
+              <span class="text-[var(--muted-foreground)] shrink-0">${spouseObj.dates.split('–')[0].trim()}</span>
+            </button>
+          </div>` : '';
+
+      const tagsHtml = (p.tags || []).map(t => {
+        let cls = 'pill-primary';
+        if (t === 'Magna Carta') cls = 'pill-warning';
+        else if (t === 'Correction') cls = 'pill-success';
+        else if (t === 'Presidential Kin') cls = 'pill-chart-4';
+        else if (t === 'Revolutionary War' || t === 'Civil War' || t === 'WWI Veteran') cls = 'pill-chart-1';
+        return `<span class="${cls} text-xs px-2 py-0.5 rounded-full font-medium">${t}</span>`;
+      }).join('');
+
+      const corrHtml = p.correction
+        ? `<div class="p-2.5 rounded-lg pill-success text-xs space-y-0.5">
+            <div class="font-semibold">Correction to Original Screenshot</div>
+            <div>${p.correction}</div>
+          </div>` : '';
+
+      const html = `
+        <div class="space-y-2">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="${meta.pill} text-xs font-medium px-2 py-0.5 rounded-full">Gen ${p.gen} · ${meta.label}</span>
+            ${tagsHtml}
+          </div>
+          <h3 class="text-lg font-bold leading-snug">${p.name}</h3>
+          <div class="text-xs text-[var(--muted-foreground)] space-y-0.5">
+            <div><strong class="text-[var(--foreground)]">Dates:</strong> ${p.dates}</div>
+            <div><strong class="text-[var(--foreground)]">Places:</strong> ${p.places}</div>
+          </div>
+        </div>
+        ${corrHtml}
+        <div class="text-xs leading-relaxed border-t border-[var(--border)] pt-3">${p.bio}</div>
+        ${spouseHtml}
+        <div class="space-y-1.5 border-t border-[var(--border)] pt-3">
+          <div class="text-xs font-semibold text-[var(--muted-foreground)]">Verified Parents</div>
+          <div class="space-y-1">${parentsHtml}</div>
+        </div>
+        ${childrenHtml ? `<div class="space-y-1.5 border-t border-[var(--border)] pt-3">
+          <div class="text-xs font-semibold text-[var(--muted-foreground)]">Direct Line Descendant in Tree</div>
+          <div class="space-y-1">${childrenHtml}</div>
+        </div>` : ''}
+        <div class="space-y-1 border-t border-[var(--border)] pt-3">
+          <div class="text-xs font-semibold text-[var(--muted-foreground)]">Sources</div>
+          <ul class="list-disc pl-4 text-xs text-[var(--muted-foreground)] space-y-0.5">
+            ${(p.sources || []).map(s => `<li>${s}</li>`).join('')}
+          </ul>
+        </div>
+      `;
+
+      document.getElementById('desktopInspector').innerHTML = html;
+      document.getElementById('mobileInspector').innerHTML = html;
+    }
+
+    function selectPerson(id, openMobileIfNarrow = false) {
+      selectedId = id;
+      renderInspector(id);
+      renderPedigree();
+      if (openMobileIfNarrow && window.innerWidth < 1024) {
+        document.getElementById('mobileModal').classList.remove('hidden');
+      }
+    }
+
+    function toggleExpand(id, ev) {
+      if (ev) ev.stopPropagation();
+      if (expandedNodes.has(id)) expandedNodes.delete(id);
+      else expandedNodes.add(id);
+      renderPedigree();
+    }
+
+    function matchesTreeFilter(p, query, branch) {
+      const q = query.trim().toLowerCase();
+      const branchOk = branch === 'all' || p.branch === branch;
+      if (!q) return branchOk;
+      const hay = `${p.name} ${p.dates} ${p.places} ${p.bio} ${(p.tags || []).join(' ')}`.toLowerCase();
+      return branchOk && hay.includes(q);
+    }
+
+    function subtreeMatches(id, query, branch, visited = new Set()) {
+      if (visited.has(id)) return false;
+      visited.add(id);
+      const p = PEOPLE_MAP[id];
+      if (!p) return false;
+      if (matchesTreeFilter(p, query, branch)) return true;
+      return (p.parents || []).some(pid => subtreeMatches(pid, query, branch, visited));
+    }
+
+    function renderTreeNode(id, depth = 0, query = '', branch = 'all') {
+      const p = PEOPLE_MAP[id];
+      if (!p) return '';
+      const hasFilter = query.trim() !== '' || branch !== 'all';
+      if (hasFilter && !subtreeMatches(id, query, branch)) return '';
+
+      const meta = getBranchMeta(p.branch);
+      const hasParents = p.parents && p.parents.length > 0;
+      const isExpanded = hasFilter ? true : expandedNodes.has(id);
+      const isSelected = selectedId === id;
+      const isHighlight = (highlightMode === 'magna' && MAGNA_CARTA_PATH.has(id)) || (highlightMode === 'orig' && p.orig);
+      const directMatch = hasFilter && matchesTreeFilter(p, query, branch);
+
+      const badgeHtml = [];
+      if (MAGNA_CARTA_PATH.has(id) && p.gen >= 10) badgeHtml.push(`<span class="pill-warning text-xs px-1.5 py-0.5 rounded font-medium">Magna Carta</span>`);
+      if ((p.tags || []).includes('Presidential Kin')) badgeHtml.push(`<span class="pill-chart-4 text-xs px-1.5 py-0.5 rounded font-medium">Presidential Kin</span>`);
+      if ((p.tags || []).includes('Revolutionary War')) badgeHtml.push(`<span class="pill-chart-1 text-xs px-1.5 py-0.5 rounded font-medium">Rev. War</span>`);
+      if ((p.tags || []).includes('Civil War')) badgeHtml.push(`<span class="pill-chart-1 text-xs px-1.5 py-0.5 rounded font-medium">Civil War</span>`);
+      if ((p.tags || []).includes('Correction')) badgeHtml.push(`<span class="pill-success text-xs px-1.5 py-0.5 rounded font-medium">Fixed</span>`);
+
+      const childrenBlock = (hasParents && isExpanded)
+        ? `<div class="tree-branch-line ml-3 sm:ml-5 pl-3 sm:pl-4 mt-1.5 space-y-1.5">
+            ${p.parents.map(pid => renderTreeNode(pid, depth + 1, query, branch)).join('')}
+          </div>`
+        : '';
+
+      const expandBtn = hasParents
+        ? `<button onclick="toggleExpand('${id}', event)" class="w-6 h-6 rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)] text-xs font-bold flex items-center justify-center shrink-0 cursor-pointer hover:border-[var(--primary)]" title="${isExpanded ? 'Collapse parents' : 'Expand parents'}">${isExpanded ? '−' : '+'}</button>`
+        : `<span class="w-6 h-6 rounded-md border border-dashed border-[var(--border)] text-[var(--muted-foreground)] text-xs flex items-center justify-center shrink-0" title="Earliest verified ancestor">•</span>`;
+
+      return `
+        <div>
+          <div onclick="selectPerson('${id}', true)" class="node-card bg-[var(--card)] border border-[var(--border)] rounded-lg p-2.5 sm:p-3 cursor-pointer flex items-start gap-2.5 ${isSelected ? 'node-selected' : ''} ${isHighlight || directMatch ? 'node-highlight' : ''}">
+            ${expandBtn}
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full ${meta.dot} shrink-0"></span>
+                <span class="text-xs font-mono text-[var(--muted-foreground)]">G${p.gen}</span>
+                <span class="text-xs sm:text-sm font-semibold leading-tight">${p.name}</span>
+                ${badgeHtml.join('')}
+              </div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5 flex flex-wrap gap-x-2">
+                <span>${p.dates}</span>
+                <span>·</span>
+                <span class="truncate max-w-full">${p.places}</span>
+              </div>
+            </div>
+          </div>
+          ${childrenBlock}
+        </div>
+      `;
+    }
+
+    function renderPedigree() {
+      const q = document.getElementById('treeSearch').value;
+      const b = document.getElementById('branchFilter').value;
+      const html = `
+        <div class="space-y-3">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wide text-[var(--muted-foreground)] mb-1.5">Paternal Tree — Robert Franklin McAllister (reaches Gen 23 / 1155)</div>
+            ${renderTreeNode('robert-franklin-mcallister', 0, q, b) || '<div class="text-xs text-[var(--muted-foreground)] p-3 bg-[var(--card)] border border-[var(--border)] rounded-lg">No matching ancestors on paternal side.</div>'}
+          </div>
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wide text-[var(--muted-foreground)] mb-1.5">Maternal Tree — Eleanor M. Senft (reaches Gen 9 / 1690 Scotland)</div>
+            ${renderTreeNode('eleanor-senft', 0, q, b) || '<div class="text-xs text-[var(--muted-foreground)] p-3 bg-[var(--card)] border border-[var(--border)] rounded-lg">No matching ancestors on maternal side.</div>'}
+          </div>
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wide text-[var(--muted-foreground)] mb-1.5">Discovered Descendant (Gen 0)</div>
+            ${renderTreeNode('robert-george-mcallister', 0, q, b)}
+          </div>
+        </div>
+      `;
+      document.getElementById('pedigreeContainer').innerHTML = html;
+    }
+
+    // Directory
+    const ALL_TAGS = ['All', 'Original Tree', 'Correction', 'Magna Carta', 'Tudor / Peerage', 'Great Migration', 'Revolutionary War', 'Civil War', 'John Wayne Kin', 'Presidential Kin', 'Immigrant'];
+
+    function renderTagFilters() {
+      document.getElementById('tagFilters').innerHTML = ALL_TAGS.map(tag => {
+        const active = activeTag === tag;
+        return `<button onclick="setTagFilter('${tag}')" class="px-2.5 py-1 rounded-full text-xs font-medium cursor-pointer transition ${active ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]'}">${tag}</button>`;
+      }).join('');
+    }
+
+    function setTagFilter(tag) {
+      activeTag = tag;
+      renderTagFilters();
+      renderDirectory();
+    }
+
+    function renderDirectory() {
+      const q = document.getElementById('dirSearch').value.trim().toLowerCase();
+      const filtered = PEOPLE.filter(p => {
+        const tagOk = activeTag === 'All' || (p.tags || []).includes(activeTag);
+        if (!tagOk) return false;
+        if (!q) return true;
+        return `${p.name} ${p.dates} ${p.places} ${p.bio} ${p.branch} ${(p.tags || []).join(' ')}`.toLowerCase().includes(q);
+      });
+
+      const grid = document.getElementById('directoryGrid');
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="col-span-full text-xs text-[var(--muted-foreground)] p-4 bg-[var(--card)] border border-[var(--border)] rounded-xl">No ancestors match your search and tag filter.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => {
+        const meta = getBranchMeta(p.branch);
+        return `
+          <div onclick="selectPerson('${p.id}', true)" class="node-card bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 cursor-pointer space-y-1.5 ${selectedId === p.id ? 'node-selected' : ''}">
+            <div class="flex items-center justify-between gap-2">
+              <span class="${meta.pill} text-xs px-2 py-0.5 rounded-full font-medium truncate">Gen ${p.gen} · ${meta.label}</span>
+            </div>
+            <div class="text-sm font-semibold">${p.name}</div>
+            <div class="text-xs text-[var(--muted-foreground)]">${p.dates}</div>
+            <div class="text-xs text-[var(--muted-foreground)] truncate">${p.places}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Timeline
+    function renderTimeline() {
+      document.getElementById('timelineList').innerHTML = TIMELINE_ERAS.map(item => `
+        <div class="relative space-y-2">
+          <span class="w-3 h-3 rounded-full bg-[var(--primary)] border-2 border-[var(--card)] absolute -left-[23px] top-1"></span>
+          <span class="${item.color} inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full">${item.era}</span>
+          <p class="text-xs leading-relaxed text-[var(--foreground)]">${item.summary}</p>
+          <div class="flex flex-wrap gap-1.5 pt-0.5">
+            ${item.highlightIds.map(hid => {
+              const p = PEOPLE_MAP[hid];
+              return p ? `<button onclick="selectPerson('${hid}', true)" class="px-2 py-1 rounded-md text-xs bg-[var(--background)] border border-[var(--border)] hover:border-[var(--primary)] cursor-pointer">${p.name} (G${p.gen})</button>` : '';
+            }).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Audit & Brick Walls
+    function renderAudit() {
+      document.getElementById('correctionsBody').innerHTML = CORRECTIONS.map(c => `
+        <tr class="hover:bg-[var(--background)] cursor-pointer" onclick="selectPerson('${c.id}', true)">
+          <td class="py-2.5 pr-3 text-[var(--muted-foreground)] line-through">${c.orig}</td>
+          <td class="py-2.5 pr-3 font-semibold text-[var(--foreground)]">${c.fixed}</td>
+          <td class="py-2.5 text-[var(--muted-foreground)]">${c.evidence}</td>
+        </tr>
+      `).join('');
+
+      document.getElementById('brickWallsGrid').innerHTML = BRICK_WALLS.map(bw => `
+        <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg p-3 space-y-1.5">
+          <div class="text-xs font-semibold text-[var(--foreground)]">${bw.title}</div>
+          <div class="text-xs text-[var(--primary)] font-medium">${bw.line}</div>
+          <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${bw.steps}</p>
+        </div>
+      `).join('');
+    }
+
+    // Tabs
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          b.classList.remove('tab-active');
+          b.classList.add('text-[var(--muted-foreground)]');
+        });
+        btn.classList.add('tab-active');
+        btn.classList.remove('text-[var(--muted-foreground)]');
+        document.querySelectorAll('.tab-panel').forEach(panel => {
+          panel.classList.toggle('hidden', panel.id !== `tab-${target}`);
+        });
+      });
+    });
+
+    // Action Buttons
+    document.getElementById('btnExpandAll').addEventListener('click', () => {
+      PEOPLE.forEach(p => expandedNodes.add(p.id));
+      renderPedigree();
+    });
+
+    document.getElementById('btnCollapseGen4').addEventListener('click', () => {
+      expandedNodes = new Set(PEOPLE.filter(p => p.gen <= 3).map(p => p.id));
+      highlightMode = null;
+      renderPedigree();
+    });
+
+    document.getElementById('btnHighlightOrig').addEventListener('click', () => {
+      highlightMode = highlightMode === 'orig' ? null : 'orig';
+      expandedNodes = new Set(PEOPLE.filter(p => p.gen <= 3).map(p => p.id));
+      renderPedigree();
+    });
+
+    document.getElementById('btnMagnaCarta').addEventListener('click', () => {
+      // Switch to tree tab and expand entire Magna Carta trail
+      document.querySelector('[data-tab="tree"]').click();
+      highlightMode = 'magna';
+      expandedNodes = new Set(MAGNA_CARTA_PATH);
+      document.getElementById('treeSearch').value = '';
+      document.getElementById('branchFilter').value = 'all';
+      selectPerson('saher-de-quincy', false);
+      renderPedigree();
+    });
+
+    document.getElementById('btnResetView').addEventListener('click', () => {
+      highlightMode = null;
+      document.getElementById('treeSearch').value = '';
+      document.getElementById('branchFilter').value = 'all';
+      expandedNodes = new Set([
+        'robert-franklin-mcallister', 'eleanor-senft',
+        'perley-mcallister', 'reuben-senft', 'helen-bixby',
+        'john-mcallister', 'orissa-hutchins', 'adeline-walther', 'gordon-bixby', 'ida-johnson',
+        'bradley-hutchins', 'minerva-hyde', 'david-johnson', 'martha-kirkpatrick'
+      ]);
+      selectPerson('robert-franklin-mcallister', false);
+      renderPedigree();
+    });
+
+    document.getElementById('treeSearch').addEventListener('input', renderPedigree);
+    document.getElementById('branchFilter').addEventListener('change', renderPedigree);
+    document.getElementById('dirSearch').addEventListener('input', renderDirectory);
+    document.getElementById('closeMobileModal').addEventListener('click', () => {
+      document.getElementById('mobileModal').classList.add('hidden');
+    });
+    document.getElementById('mobileModal').addEventListener('click', (e) => {
+      if (e.target.id === 'mobileModal') document.getElementById('mobileModal').classList.add('hidden');
+    });
+
+
+    const WAYNE_LADDER = [
+      { step: '0 · MRCA', ours: 'Thomas Bliss Sr. (bef. 1595–bef. 1651, Hartford, CT) & 1st wife Margaret Snowe', wayne: 'Thomas Bliss Sr. (bef. 1595–bef. 1651, Hartford, CT) & 2nd wife Margaret Hulings (1601–1684)', ourId: 'thomas-bliss-sr' },
+      { step: '1 · Half-Siblings', ours: 'Thomas Bliss Jr. (1618–1688, Saybrook & Norwich, CT) & Elizabeth Birchard', wayne: 'Mary Bliss (abt. 1626–1712, acquitted of witchcraft 1674) & Cornet Joseph Parsons (1617/20–1683)', ourId: 'thomas-bliss-jr' },
+      { step: '2 · Half 1st Cousins', ours: 'Sarah Bliss (1647–1730) & Thomas Sluman II (1647–1683)', wayne: 'Jonathan Parsons (1657–1694, Northampton, MA) & Mary Clark (b. 1663)', ourId: 'sarah-bliss' },
+      { step: '3 · Half 2nd Cousins', ours: 'Elizabeth Sluman (1677–1741) & Samuel Abell (1672–1761)', wayne: 'Jonathan Parsons II (1693–1782) & Abigail Smith (1695–1755)', ourId: 'elizabeth-sluman' },
+      { step: '4 · Half 3rd Cousins', ours: 'Elizabeth Abell (1698–1753) & Samuel Griswold (1693–bef. 1753)', wayne: 'Jonathan Parsons Jr. (III) (abt. 1720–1800) & Sabra Spencer (1726–1821)', ourId: 'elizabeth-abell' },
+      { step: '5 · Half 4th Cousins', ours: 'Elisha Griswold (1722–1796) & Susanna Merrill (abt. 1725–1769)', wayne: 'Dr. Medad Parsons (1754–1818, Suffield, CT) & Wealthy Chase (1760–abt. 1810)', ourId: 'elisha-griswold' },
+      { step: '6 · Half 5th Cousins', ours: 'Elizabeth "Betsey" Griswold (1765–1852) & Samuel Hutchins (1765–1811)', wayne: 'Eldad Parsons (1791–1870, Bennington & Essex, VT → IL) & Elizabeth "Betsey" Buck', ourId: 'elizabeth-griswold' },
+      { step: '7 · Half 6th Cousins', ours: 'Bradley Stewart Hutchins (1798–1887, VT → NY → IA) & Minerva Hyde (1803–1876)', wayne: 'Henry Charles Parsons (1819–1870, Fairfax, VT → Warren Co., IL) & Abigail Buck (1827–1900)', ourId: 'bradley-hutchins' },
+      { step: '8 · Half 7th Cousins', ours: 'Orissa Effigene Hutchins (1846–1937, NY → IA) & Hon. John McAllister (1840–1928)', wayne: 'Wealtha Chase Parsons (1850–1909, IL → Indianola, IA) & Marion Mitchell Morrison (1845–1915)', ourId: 'orissa-hutchins' },
+      { step: '9 · Half 8th Cousins', ours: 'Perley J. McAllister (b. Oct 18, 1876, Palo, IA) & Emma Prusek (b. 1883)', wayne: 'Clyde Leonard Morrison (1884–1937, IL → Winterset, IA → CA) & Mary Alberta "Molly" Brown', ourId: 'perley-mcallister' },
+      { step: '10 · Half 9th Cousins', ours: 'Robert Franklin McAllister (1917–1990, Linn/Benton Co., IA)', wayne: 'Marion Robert Morrison — "JOHN WAYNE" (May 26, 1907, Winterset, IA – Jun 11, 1979)', ourId: 'robert-franklin-mcallister' }
+    ];
+
+    function renderWayne() {
+      const tbody = document.getElementById('wayneLadderBody');
+      if (!tbody) return;
+      tbody.innerHTML = WAYNE_LADDER.map((row, idx) => `
+        <tr class="hover:bg-[var(--background)] cursor-pointer ${idx === 0 || idx === WAYNE_LADDER.length - 1 ? 'font-semibold' : ''}" onclick="selectPerson('${row.ourId}', true)">
+          <td class="py-2 pr-3 text-[var(--primary)] whitespace-nowrap">${row.step}</td>
+          <td class="py-2 pr-3 text-[var(--foreground)]">${row.ours}</td>
+          <td class="py-2 text-[var(--muted-foreground)]">${row.wayne}</td>
+        </tr>
+      `).join('');
+    }
+
+    document.getElementById('btnJohnWayne').addEventListener('click', () => {
+      document.querySelector('[data-tab="wayne"]').click();
+      selectPerson('thomas-bliss-sr', false);
+    });
+
+
+    function syncThemeBtn() {
+      const isDark = document.documentElement.classList.contains('dark');
+      const btn = document.getElementById('btnThemeToggle');
+      if (btn) btn.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+    }
+    syncThemeBtn();
+    document.getElementById('btnThemeToggle').addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('mcallister_senft_theme', isDark ? 'dark' : 'light'); } catch (_) {}
+      syncThemeBtn();
+    });
+
+    // Initial render
+    renderWayne();
+    renderInspector(selectedId);
+    renderPedigree();
+    renderTagFilters();
+    renderDirectory();
+    renderTimeline();
+    renderAudit();
+  </script>
+</body>
+</html>
