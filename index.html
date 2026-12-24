@@ -8,6 +8,7 @@
   <meta property="og:title" content="McAllister – Senft Expanded Family Tree (23 Generations + John Wayne Kinship)" />
   <meta property="og:description" content="Explore 166 verified ancestors spanning 870 years — including verified Half 9th Cousin kinship to John Wayne (Marion Robert Morrison), 3 U.S. Presidents, and Magna Carta Surety Baron Saher de Quincy (1215)." />
   <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23244d78'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='18' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     (function () {
@@ -133,6 +134,12 @@
           </p>
         </div>
         <div class="flex flex-wrap gap-2 shrink-0">
+          <a href="./mcallister-story/" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--primary)]/40 bg-[var(--primary)]/10 text-[var(--primary)] hover:bg-[var(--primary)] hover:text-[var(--primary-foreground)] transition-colors shrink-0" title="Read the illustrated McAllister &amp; John Wayne storybook: Magna Carta, Libby Prison, and the Duke">
+            <span>&#10022; McAllister Story</span>
+          </a>
+          <a href="./senft-story/" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--chart-2)]/40 bg-[var(--chart-2)]/10 text-[var(--chart-2)] hover:bg-[var(--chart-2)] hover:text-white transition-colors shrink-0" title="Read the illustrated Senft &amp; Bixby storybook: Starving Crossings, Fifteen Children, and One Final Day">
+            <span>&#10022; Senft Story</span>
+          </a>
           <button id="btnMagnaCarta" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition cursor-pointer">
             Trace Magna Carta Path
           </button>
@@ -173,6 +180,26 @@
           <div class="text-xl font-bold tabular-nums mt-0.5">5 Found</div>
           <div class="text-xs text-[var(--muted-foreground)]">Names, dates &amp; spellings</div>
         </div>
+      </div>
+
+      <!-- Illustrated Heirloom Storybooks Shelf -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 border-t border-[var(--border)]">
+        <a href="./mcallister-story/" class="group flex items-center justify-between gap-3 rounded-lg bg-[var(--background)] border border-[var(--border)] hover:border-[var(--primary)] px-3.5 py-2.5 transition">
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-[var(--primary)]">&#10022; Heirloom Storybook I &middot; Paternal Line (1155&ndash;2026)</div>
+            <div class="text-sm font-bold text-[var(--foreground)] group-hover:text-[var(--primary)] transition truncate">Magna Carta, Libby Prison, and the Duke</div>
+            <div class="text-xs text-[var(--muted-foreground)] truncate">Saher de Quincy, Sir George Cotton, John Wayne kinship &amp; Hon. John McAllister</div>
+          </div>
+          <span class="text-xs font-semibold text-[var(--primary)] shrink-0">Read &rarr;</span>
+        </a>
+        <a href="./senft-story/" class="group flex items-center justify-between gap-3 rounded-lg bg-[var(--background)] border border-[var(--border)] hover:border-[var(--chart-2)] px-3.5 py-2.5 transition">
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-[var(--chart-2)]">&#10022; Heirloom Storybook II &middot; Maternal Line (1690&ndash;2026)</div>
+            <div class="text-sm font-bold text-[var(--foreground)] group-hover:text-[var(--chart-2)] transition truncate">Starving Crossings, Fifteen Children, and One Final Day</div>
+            <div class="text-xs text-[var(--muted-foreground)] truncate">Kirkpatrick walk, DAR Patriot, Saxony Walthers, 15 Senft kids &amp; Feb. 16, 1948</div>
+          </div>
+          <span class="text-xs font-semibold text-[var(--chart-2)] shrink-0">Read &rarr;</span>
+        </a>
       </div>
     </header>
 
@@ -321,9 +348,14 @@
       </aside>
     </div>
 
-    <footer class="text-center text-xs text-[var(--muted-foreground)] pt-4 pb-6 border-t border-[var(--border)]">
-      McAllister – Senft Expanded Family Tree · 166 Verified Individuals across 23 Generations (c. 1155 – 2026) ·
-      <a href="./report.md" class="underline text-[var(--link)] hover:opacity-80">View Raw Markdown Report</a>
+    <footer class="text-center text-xs text-[var(--muted-foreground)] pt-4 pb-6 border-t border-[var(--border)] flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5">
+      <span>McAllister – Senft Expanded Family Tree &middot; 166 Verified Individuals across 23 Generations (c. 1155 &ndash; 2026)</span>
+      <span>&middot;</span>
+      <a href="./mcallister-story/" class="font-semibold underline text-[var(--link)] hover:opacity-80">McAllister &amp; John Wayne Story</a>
+      <span>&middot;</span>
+      <a href="./senft-story/" class="font-semibold underline text-[var(--link)] hover:opacity-80">Senft &amp; Bixby Story</a>
+      <span>&middot;</span>
+      <a href="./report.md" class="underline text-[var(--link)] hover:opacity-80">Raw Markdown Report</a>
     </footer>
   </div>
 
