@@ -1238,7 +1238,7 @@
           <text x="320" y="66" text-anchor="middle" fill="var(--foreground)" font-size="18" font-weight="700" class="serif-display">Eleanor M. Senft &amp; Robert Franklin McAllister</text>
           <line x1="145" y1="80" x2="495" y2="80" stroke="var(--border)" stroke-width="1.2"/>
           <text x="320" y="104" text-anchor="middle" fill="var(--chart-2)" font-size="12.5" font-weight="700">Kirkpatrick (Scotland) &middot; Bixby (Vermont) &middot; Walther (Saxony) &middot; Senft (Green Bay)</text>
-          <text x="320" y="128" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">Robert George McAllister (1946&ndash;2026) &amp; Donna &middot; Children: Jeff, Stacy, Rob, Doug, Jennifer, Michael &amp; Timothy</text>
+          <text x="320" y="128" text-anchor="middle" fill="var(--muted-foreground)" font-size="11.5">Robert George McAllister (1946&ndash;2026) &amp; Donna &middot; Children: Jeff, Stacy, Rob, Jason, Doug, Jennifer, Michael &amp; Timothy</text>
         </svg>
       </div>
 
@@ -1402,18 +1402,18 @@
       {
         id: 'jason-mcallister', name: 'Jason McAllister', gen: -1, branch: 'Root',
         dates: 'Living', places: 'Cedar Rapids, Iowa',
-        parents: ['judy-kendall'],
+        parents: ['robert-george-mcallister', 'judy-kendall'],
         tags: ['Descendant'],
-        bio: 'Son of Judy Kay (Kendall) McVay-Edgerly; resident of Cedar Rapids, Iowa.',
-        sources: ['Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)']
+        bio: 'Son of Robert George "Bob" McAllister and Judy Kay (Kendall) McVay-Edgerly; resident of Cedar Rapids, Iowa.',
+        sources: ['Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)', 'Family Confirmation (Dec 2026)']
       },
       {
         id: 'robert-george-mcallister', name: 'Robert George McAllister', gen: 0, branch: 'Root',
         dates: 'Sep 12, 1946 – Feb 8, 2026', places: 'Shellsburg → Cedar Rapids, IA (Palo Cemetery)',
         parents: ['robert-franklin-mcallister', 'eleanor-senft'],
         tags: ['Descendant'],
-        bio: 'Son of Robert Franklin McAllister and Eleanor M. Senft; brother of Donna; significant other of Betty. Attended Shellsburg High School and proudly made his living as a truck driver. Loved attending his grandchildren\'s events, country western dancing, watching the Iowa Hawkeyes, and taking Sunday drives any day of the week. Father of Jeff (wife Denise), Stacy, Robert "Rob" (wife Jen), Doug (wife Hope), Jennifer (husband Jim), Michael (wife Jamie), and late son Timothy, plus stepchildren Amy (husband John) and David (wife Jody). Celebration of Life held Feb 13, 2026 at Wild Hogs Saloon in Walford; private family inurnment at Palo Cemetery.',
-        sources: ['Brosh Chapel Obituary (Feb 2026)', 'Legacy.com #60749203']
+        bio: 'Son of Robert Franklin McAllister and Eleanor M. Senft; brother of Donna; significant other of Betty. Attended Shellsburg High School and proudly made his living as a truck driver. Loved attending his grandchildren\'s events, country western dancing, watching the Iowa Hawkeyes, and taking Sunday drives any day of the week. Father of Jeff (wife Denise), Stacy, Robert "Rob" (wife Jen), Jason, Doug (wife Hope), Jennifer (husband Jim), Michael (wife Jamie), and late son Timothy, plus stepchildren Amy (husband John) and David (wife Jody). Celebration of Life held Feb 13, 2026 at Wild Hogs Saloon in Walford; private family inurnment at Palo Cemetery.',
+        sources: ['Brosh Chapel Obituary (Feb 2026)', 'Legacy.com #60749203', 'Family Confirmation (Dec 2026)']
       },
       {
         id: 'donna-mcallister', name: 'Donna McAllister', gen: 0, branch: 'Root',
@@ -4106,7 +4106,7 @@
               <div class="tree-branch-line ml-3 sm:ml-5 pl-3 sm:pl-4 space-y-1.5">
                 <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Children &amp; Stepchildren of Robert George McAllister</div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-                  ${['jeff-mcallister','stacy-mcallister','rob-mcallister','doug-mcallister','jennifer-mcallister','michael-mcallister','timothy-mcallister','amy-stepchild','david-stepchild'].map(cid => {
+                  ${['jeff-mcallister','stacy-mcallister','rob-mcallister','jason-mcallister','doug-mcallister','jennifer-mcallister','michael-mcallister','timothy-mcallister','amy-stepchild','david-stepchild'].map(cid => {
                     const cp = PEOPLE_MAP[cid];
                     if (!cp) return '';
                     return `<div onclick="selectPerson('${cid}', true)" class="node-card bg-[var(--background)] border border-[var(--border)] rounded-lg p-2 cursor-pointer ${selectedId === cid ? 'node-selected' : ''}">
@@ -4120,9 +4120,9 @@
                 <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)] mb-1">Kendall / Morrison Maternal Side — Judy Kay (Kendall) McVay-Edgerly</div>
                 ${renderTreeNode('judy-kendall', 0, q, b, new Set())}
                 <div class="tree-branch-line ml-3 sm:ml-5 pl-3 sm:pl-4 space-y-1.5">
-                  <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Additional Children of Judy Kendall (with Jeff, Stacy, Rob &amp; Timothy above)</div>
-                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-1.5">
-                    ${['chelsea-koeppen','ashley-heeren','jason-mcallister'].map(cid => {
+                  <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Additional Children of Judy Kendall (with Jeff, Stacy, Rob, Jason &amp; Timothy above)</div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                    ${['chelsea-koeppen','ashley-heeren'].map(cid => {
                       const cp = PEOPLE_MAP[cid];
                       if (!cp) return '';
                       return `<div onclick="selectPerson('${cid}', true)" class="node-card bg-[var(--background)] border border-[var(--border)] rounded-lg p-2 cursor-pointer ${selectedId === cid ? 'node-selected' : ''}">
