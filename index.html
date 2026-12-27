@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>McAllister – Senft Complete Family Hub (39 Generations · 748–2026)</title>
-  <meta name="description" content="Interactive 39-generation McAllister – Senft family tree (c. 748–2026): 296 verified individuals, verified Half 9th Cousin connection to John Wayne (Marion Robert Morrison), and Magna Carta trail." />
-  <meta property="og:title" content="McAllister – Senft Complete Family Hub (39 Generations · 296 People)" />
-  <meta property="og:description" content="Explore 296 verified family members &amp; ancestors spanning 1,275 years (39 generations back to Charlemagne) — including verified Half 9th Cousin kinship to John Wayne (Marion Robert Morrison), 4 U.S. Presidents, and 5 Magna Carta Surety Barons (1215)." />
+  <meta name="description" content="Interactive 39-generation McAllister – Senft family tree (c. 748–2026): 346 verified individuals, verified Half 9th Cousin connection to John Wayne (Marion Robert Morrison), and Magna Carta trail." />
+  <meta property="og:title" content="McAllister – Senft Complete Family Hub (39 Generations · 346 People)" />
+  <meta property="og:description" content="Explore 346 verified family members &amp; ancestors spanning 1,275 years (39 generations back to Charlemagne) — including verified Half 9th Cousin kinship to John Wayne (Marion Robert Morrison), 4 U.S. Presidents, 5 Magna Carta Surety Barons (1215), and expanded Kendall–Knox maternal lines." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23244d78'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='18' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com"></script>
@@ -259,8 +259,9 @@
             <div class="flex flex-col sm:flex-row gap-2">
               <input id="treeSearch" type="text" placeholder="Filter or jump to ancestor (e.g. Quincy, Cotton, Kirkpatrick, Bixby, Civil War)..." class="w-full px-3 py-2 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
               <select id="branchFilter" class="px-3 py-2 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]">
-                <option value="all">All 8 Ancestral Lines</option>
-                <option value="Root">Gen 1–2 Core Family</option>
+                <option value="all">All 9 Ancestral Lines</option>
+                <option value="Root">Gen -1 to 1 Core McAllister Family</option>
+                <option value="Kendall-Knox">0. Kendall / Knox / Turner (Judy's Maternal Side)</option>
                 <option value="McAllister">1. McAllister (Ireland → OH → IA)</option>
                 <option value="Hutchins">2A. Hutchins / Corliss / Merrill (MA → IA)</option>
                 <option value="Griswold-Abell">2B. Griswold / Abell / Magna Carta (1155 → IA)</option>
@@ -1274,7 +1275,7 @@
     </div>
 
     <footer class="no-print text-center text-xs text-[var(--muted-foreground)] pt-4 pb-6 border-t border-[var(--border)] flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5">
-      <span>McAllister – Senft Complete Family Hub &middot; 296 Verified Individuals across 39 Generations (c. 748 &ndash; 2026)</span>
+      <span>McAllister – Senft Complete Family Hub &middot; 346 Verified Individuals across 39 Generations (c. 748 &ndash; 2026)</span>
       <span>&middot;</span>
       <button type="button" onclick="openStoryBook('mcallister', 0)" class="font-semibold underline text-[var(--link)] hover:opacity-80 cursor-pointer">Book I: McAllister &amp; John Wayne Story</button>
       <span>&middot;</span>
@@ -1299,6 +1300,7 @@
     // Complete verified dataset
     const BRANCH_META = {
       'Root': { label: 'Core Family (IA)', pill: 'pill-primary', dot: 'dot-chart-1' },
+      'Kendall-Knox': { label: 'Kendall / Knox / Turner (IA)', pill: 'pill-chart-4', dot: 'dot-chart-4' },
       'McAllister': { label: 'McAllister (Ireland → IA)', pill: 'pill-chart-1', dot: 'dot-chart-1' },
       'Hutchins': { label: 'Hutchins / Merrill (MA → IA)', pill: 'pill-chart-2', dot: 'dot-chart-2' },
       'Griswold-Abell': { label: 'Griswold / Abell / Magna Carta', pill: 'pill-warning', dot: 'dot-chart-3' },
@@ -1384,20 +1386,68 @@
         sources: ['Brosh Chapel Obituary of Robert George McAllister (Feb 2026)']
       },
       {
-        id: 'chelsea-koeppen', name: 'Chelsea Koeppen', gen: -1, branch: 'Root',
-        dates: 'Living · Husband: Kyle', places: 'Vinton, Iowa',
+        id: 'chelsea-koeppen', name: 'Chelsea Koeppen', gen: -1, branch: 'Kendall-Knox',
+        dates: 'Living · Husband: Dr. Kyle Koeppen', places: 'Vinton → Pella, Iowa',
         parents: ['judy-kendall'],
         tags: ['Descendant'],
-        bio: 'Daughter of Judy Kay (Kendall) McVay-Edgerly; wife of Kyle Koeppen of Vinton, Iowa.',
+        bio: 'Daughter of Judy Kay (Kendall) McVay-Edgerly; wife of Dr. Kyle Koeppen (Vinton-Shellsburg CSD Superintendent → Pella CSD Superintendent, 2026). Served with Volunteer Iowa / AmeriCorps VISTA mentoring youth in Vinton-Shellsburg. Mother of four sons: Colt, Cael, Clay, and Cruz Koeppen.',
+        sources: ['Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)', 'Vinton Today Obituary of Catherine Koeppen (Feb 2026)', 'Volunteer Iowa Profile — Chelsea Koeppen', 'Family Confirmation (Dec 2026)']
+      },
+      {
+        id: 'colt-koeppen', name: 'Colt Koeppen', gen: -2, branch: 'Kendall-Knox',
+        dates: 'Living (Class of 2027)', places: 'Vinton → Pella, Iowa',
+        parents: ['chelsea-koeppen'],
+        tags: ['Descendant'],
+        bio: 'Eldest son of Chelsea (McVay) and Dr. Kyle Koeppen; grandson of Judy Kay (Kendall) McVay-Edgerly. Multi-sport athlete (football & track) at Vinton-Shellsburg High School and Pella High School.',
+        sources: ['Vinton Today Obituary of Catherine Koeppen (Feb 2026)', 'NCSA Recruiting — Colt Koeppen', 'Athletic.net — Colt Koeppen (Pella)', 'Family Confirmation (Dec 2026)']
+      },
+      {
+        id: 'cael-koeppen', name: 'Cael Koeppen', gen: -2, branch: 'Kendall-Knox',
+        dates: 'Living', places: 'Vinton → Pella, Iowa',
+        parents: ['chelsea-koeppen'],
+        tags: ['Descendant'],
+        bio: 'Son of Chelsea (McVay) and Dr. Kyle Koeppen; grandson of Judy Kay (Kendall) McVay-Edgerly. Track & field athlete in Vinton and Pella, Iowa.',
+        sources: ['Vinton Today Obituary of Catherine Koeppen (Feb 2026)', 'Athletic.net — Cael Koeppen (Pella)', 'Family Confirmation (Dec 2026)']
+      },
+      {
+        id: 'clay-koeppen', name: 'Clay Koeppen', gen: -2, branch: 'Kendall-Knox',
+        dates: 'Living (Class of 2032)', places: 'Vinton → Pella, Iowa',
+        parents: ['chelsea-koeppen'],
+        tags: ['Descendant'],
+        bio: 'Son of Chelsea (McVay) and Dr. Kyle Koeppen; grandson of Judy Kay (Kendall) McVay-Edgerly. Youth baseball player in Vinton / Pella, Iowa.',
+        sources: ['Vinton Today Obituary of Catherine Koeppen (Feb 2026)', 'Perfect Game — Clay Koeppen', 'Family Confirmation (Dec 2026)']
+      },
+      {
+        id: 'cruz-koeppen', name: 'Cruz Koeppen', gen: -2, branch: 'Kendall-Knox',
+        dates: 'Living', places: 'Vinton → Pella, Iowa',
+        parents: ['chelsea-koeppen'],
+        tags: ['Descendant'],
+        bio: 'Youngest son of Chelsea (McVay) and Dr. Kyle Koeppen; grandson of Judy Kay (Kendall) McVay-Edgerly.',
+        sources: ['Vinton Today Obituary of Catherine Koeppen (Feb 2026)', 'Family Confirmation (Dec 2026)']
+      },
+      {
+        id: 'ashley-heeren', name: 'Ashley Heeren', gen: -1, branch: 'Kendall-Knox',
+        dates: 'Living', places: 'Sebring / Avon Park, Florida',
+        parents: ['judy-kendall'],
+        tags: ['Descendant'],
+        bio: 'Daughter of Judy Kay (Kendall) McVay-Edgerly; full-charge bookkeeper in the Sebring / Avon Park, Florida area. Mother of Lauren Heeren and Logan Heeren.',
         sources: ['Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)', 'Family Confirmation (Dec 2026)']
       },
       {
-        id: 'ashley-heeren', name: 'Ashley Heeren', gen: -1, branch: 'Root',
-        dates: 'Living', places: 'Sebring, Florida',
-        parents: ['judy-kendall'],
+        id: 'lauren-heeren', name: 'Lauren Heeren', gen: -2, branch: 'Kendall-Knox',
+        dates: 'Living · Married (1 child)', places: 'Sebring, Florida',
+        parents: ['ashley-heeren'],
         tags: ['Descendant'],
-        bio: 'Daughter of Judy Kay (Kendall) McVay-Edgerly; resident of Sebring, Florida.',
-        sources: ['Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)', 'Family Confirmation (Dec 2026)']
+        bio: 'Daughter of Ashley Heeren and granddaughter of Judy Kay (Kendall) McVay-Edgerly. Active in Sebring FFA Chapter: 2023 Tractor Supply FFA Future Leaders Scholarship recipient and 2024 Florida FFA American FFA Degree candidate. Married with one baby (married surname, husband, and baby\'s name not publicly listed — ready to add once confirmed by family).',
+        sources: ['Family Confirmation (Dec 2026)', 'Tractor Supply 2023 FFA Future Leaders Scholarship', 'Florida FFA 2024 American Degree Candidates']
+      },
+      {
+        id: 'logan-heeren', name: 'Logan Heeren', gen: -2, branch: 'Kendall-Knox',
+        dates: 'Living', places: 'Sebring, Florida',
+        parents: ['ashley-heeren'],
+        tags: ['Descendant'],
+        bio: 'Son of Ashley Heeren and grandson of Judy Kay (Kendall) McVay-Edgerly; brother of Lauren Heeren.',
+        sources: ['Family Confirmation (Dec 2026)']
       },
       {
         id: 'jason-mcallister', name: 'Jason McAllister', gen: -1, branch: 'Root',
@@ -1424,27 +1474,219 @@
         sources: ['Brosh Chapel Obituary of Robert George McAllister (Feb 2026)']
       },
       {
-        id: 'judy-kendall', name: 'Judy Kay (Kendall) McVay-Edgerly', gen: 0, branch: 'Root',
+        id: 'judy-kendall', name: 'Judy Kay (Kendall) McVay-Edgerly', gen: 0, branch: 'Kendall-Knox',
         dates: 'Nov 9, 1947 – Apr 22, 2023', places: 'b. Ottumwa, IA → Cedar Rapids, IA (Cedar Memorial)',
         parents: ['donald-kendall', 'betty-turner'],
         tags: ['Descendant'],
-        bio: 'Born in Ottumwa, Iowa to Donald and Betty (Turner) Kendall; mother of Rob (wife Jen), Jeff (wife Denise), Stacy, Jason McAllister, Chelsea (husband Kyle) Koeppen, Ashley Heeren, and late son Timothy McAllister (18 grandchildren and 17 great-grandchildren). Sister of Connie Pfiffner, Jane Caster, Mike Kendall, Steve Genovese, Raymond (Kathy) Morrison of AZ, and late brothers Terry and Pat Kendall. Later married Robert Edgerly in 2008; loved cards, bingo, craft shows, garage sales, and family.',
+        bio: 'Born in Ottumwa, Iowa to Donald and Betty (Turner) Kendall; mother of Rob (wife Jen), Jeff (wife Denise), Stacy, Jason McAllister, Chelsea (husband Dr. Kyle) Koeppen, Ashley Heeren, and late son Timothy McAllister (18 grandchildren and 17 great-grandchildren). Sister of Connie Pfiffner, Jane Caster, Mike Kendall, Steve Genovese, Raymond (wife Kathy) Morrison of AZ, and late brothers Terry and Patrick Rand "Pat" Kendall. Later married Robert Edgerly in 2008; loved cards, bingo, craft shows, garage sales, and family.',
         sources: ['Cedar Memorial Obituary (Apr 22, 2023)', 'Vinton Today (Apr 26, 2023)']
       },
       {
-        id: 'donald-kendall', name: 'Donald Kendall', gen: 1, branch: 'Root',
-        dates: 'Deceased', places: 'Ottumwa / Iowa',
-        parents: [], spouse: 'betty-turner',
+        id: 'donald-kendall', name: 'Donald Kendall', gen: 1, branch: 'Kendall-Knox',
+        dates: 'Deceased (bef. Apr 2011)', places: 'Ottumwa, IA → Miami, FL → Cedar Rapids / Atkins, IA',
+        parents: ['thomas-kendall', 'florence-knox'], spouse: 'betty-turner',
         tags: [],
-        bio: 'Father of Judy Kay (Kendall) McVay-Edgerly (1947–2023); married Betty Turner.',
-        sources: ['Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)']
+        bio: 'Son of Thomas Kendall and Florence Knox of Des Moines and Ottumwa, Wapello County, Iowa; brother of Helen L. (Kendall) McDaniel (1924–2020), Tommy W. Kendall, Rosella Brouhard, and Doris Christian. Married Betty Turner; father of Judy Kay (Kendall) McVay-Edgerly, Patrick Rand "Pat" Kendall (1955–2017), Connie Pfiffner, Jane Caster, Mike Kendall, and Terry Kendall. Predeceased his grandson Matthew Caster (Apr 2011) and sister Helen (Jun 2020).',
+        sources: ['Reece Funeral Home Obituary of Helen L. McDaniel (Jun 2020)', 'Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)', 'Legacy Obituary of Patrick Rand Kendall (Apr 2017)']
       },
       {
-        id: 'betty-turner', name: 'Betty Turner', gen: 1, branch: 'Root',
-        dates: 'Deceased', places: 'Ottumwa / Iowa',
+        id: 'betty-turner', name: 'Betty Turner', gen: 1, branch: 'Kendall-Knox',
+        dates: 'Deceased (bef. Apr 2011)', places: 'Ottumwa, IA → Miami, FL → Cedar Rapids / Atkins, IA',
         parents: [], spouse: 'donald-kendall',
         tags: [],
-        bio: 'Mother of Judy Kay (Kendall) McVay-Edgerly (1947–2023); married Donald Kendall. Also connected via Judy\'s brother Raymond (Kathy) Morrison of Arizona.',
+        bio: 'Mother of Judy Kay (Kendall) McVay-Edgerly (1947–2023), Patrick Rand "Pat" Kendall (1955–2017), Connie Pfiffner, Jane Caster, Mike Kendall, and Terry Kendall with husband Donald Kendall; also mother/stepmother connected to Steve Genovese (Des Moines) and Raymond (wife Kathy) Morrison (Arizona). Predeceased grandson Matthew Caster by April 2011.',
+        sources: ['Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)', 'Legacy Obituary of Patrick Rand Kendall (Apr 2017)', 'Powell Funeral Home Obituary of Matthew William Caster (Apr 2011)']
+      },
+      {
+        id: 'thomas-kendall', name: 'Thomas Kendall', gen: 2, branch: 'Kendall-Knox',
+        dates: 'Late 19th–20th Century', places: 'Des Moines → Ottumwa, Wapello Co., Iowa',
+        parents: [], spouse: 'florence-knox',
+        tags: [],
+        bio: 'Paternal grandfather of Judy Kay (Kendall) McVay-Edgerly. Married Florence Knox; lived in Des Moines (where daughter Helen was born Oct 28, 1924) and Ottumwa, Wapello County, Iowa. Father of Donald Kendall, Helen L. (Kendall) McDaniel (1924–2020), Tommy W. Kendall, Rosella (Kendall) Brouhard, and Doris (Kendall) Christian.',
+        sources: ['Reece Funeral Home Obituary of Helen L. McDaniel (Jun 2020)', 'Reece Funeral Home Obituary of Donna M. Kendall (Jun 2018)']
+      },
+      {
+        id: 'florence-knox', name: 'Florence Knox', gen: 2, branch: 'Kendall-Knox',
+        dates: 'Late 19th–20th Century', places: 'Des Moines → Ottumwa, Wapello Co., Iowa',
+        parents: [], spouse: 'thomas-kendall',
+        tags: [],
+        bio: 'Paternal grandmother of Judy Kay (Kendall) McVay-Edgerly. Married Thomas Kendall; mother of Donald Kendall, Helen L. (Kendall) McDaniel (1924–2020), Tommy W. Kendall, Rosella Brouhard, and Doris Christian.',
+        sources: ['Reece Funeral Home Obituary of Helen L. McDaniel (Jun 2020)']
+      },
+      {
+        id: 'helen-kendall-mcdaniel', name: 'Helen L. (Kendall) McDaniel', gen: 1, branch: 'Kendall-Knox',
+        dates: 'Oct 28, 1924 – Jun 17, 2020', places: 'b. Des Moines, IA → Ottumwa, IA (Shaul Cemetery)',
+        parents: ['thomas-kendall', 'florence-knox'],
+        tags: ['Descendant'],
+        bio: 'Daughter of Thomas Kendall and Florence Knox; sister of Donald Kendall (Judy\'s father), Tommy W. Kendall, Rosella Brouhard, and Doris Christian. Married Rayford "Nute" McDaniel on Nov 10, 1950 in Ottumwa; lived to age 95 and is buried at Shaul Cemetery in Ottumwa.',
+        sources: ['Reece Funeral Home Obituary of Helen L. McDaniel (Jun 2020)']
+      },
+      {
+        id: 'tommy-kendall', name: 'Tommy W. Kendall', gen: 1, branch: 'Kendall-Knox',
+        dates: 'Living as of Jun 2020 · Wife: Donna M. Leon (d. 2018)', places: 'Ottumwa / Atkins / Cedar Rapids / Drakesville, Iowa',
+        parents: ['thomas-kendall', 'florence-knox'],
+        tags: ['Descendant'],
+        bio: 'Son of Thomas Kendall and Florence Knox; brother of Donald Kendall (Judy\'s father). Married Donna M. Leon on Sep 2, 1956; lived in Ottumwa, Atkins, Cedar Rapids, Keystone, and Drakesville, Iowa. Father of Pastor Mel Kendall (who officiated services for both Patrick Rand Kendall in 2017 and Matthew Caster in 2011) and Kelly Kendall.',
+        sources: ['Reece Funeral Home Obituary of Helen L. McDaniel (Jun 2020)', 'Reece Funeral Home Obituary of Donna M. Kendall (Jun 2018)']
+      },
+      {
+        id: 'rosella-kendall-brouhard', name: 'Rosella (Kendall) Brouhard', gen: 1, branch: 'Kendall-Knox',
+        dates: 'Living as of Jun 2020', places: 'Ottumwa, IA → Greenville, South Carolina',
+        parents: ['thomas-kendall', 'florence-knox'],
+        tags: ['Descendant'],
+        bio: 'Daughter of Thomas Kendall and Florence Knox; sister of Donald Kendall, Helen McDaniel, Tommy W. Kendall, and Doris Christian.',
+        sources: ['Reece Funeral Home Obituary of Helen L. McDaniel (Jun 2020)']
+      },
+      {
+        id: 'doris-kendall-christian', name: 'Doris (Kendall) Christian', gen: 1, branch: 'Kendall-Knox',
+        dates: 'Deceased (2008)', places: 'Iowa',
+        parents: ['thomas-kendall', 'florence-knox'],
+        tags: ['Descendant'],
+        bio: 'Daughter of Thomas Kendall and Florence Knox; sister of Donald Kendall, Helen McDaniel, Tommy W. Kendall, and Rosella Brouhard.',
+        sources: ['Reece Funeral Home Obituary of Helen L. McDaniel (Jun 2020)']
+      },
+      {
+        id: 'patrick-kendall', name: 'Patrick Rand "Pat" Kendall', gen: 0, branch: 'Kendall-Knox',
+        dates: 'Apr 25, 1955 – Apr 4, 2017', places: 'b. Miami, FL → Atkins, Benton Co., Iowa',
+        parents: ['donald-kendall', 'betty-turner'],
+        tags: ['Descendant'],
+        bio: 'Brother of Judy Kay (Kendall) McVay-Edgerly; born in Miami, Florida to Donald Kendall and Betty Turner. Served in the U.S. Army (1975–1979) and worked as a tool and die maker in the Cedar Rapids / Atkins area. Father of Kacy (husband Ryan) Muldoon and Katy (husband Dustin) Gustafson.',
+        sources: ['Legacy Obituary of Patrick Rand Kendall (Apr 2017)', 'Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)']
+      },
+      {
+        id: 'kacy-muldoon', name: 'Kacy (Kendall) Muldoon', gen: -1, branch: 'Kendall-Knox',
+        dates: 'Living · Husband: Ryan Muldoon', places: 'Minnetonka, Minnesota',
+        parents: ['patrick-kendall'],
+        tags: ['Descendant'],
+        bio: 'Daughter of Patrick Rand "Pat" Kendall; niece of Judy Kay (Kendall) McVay-Edgerly; wife of Ryan Muldoon.',
+        sources: ['Legacy Obituary of Patrick Rand Kendall (Apr 2017)']
+      },
+      {
+        id: 'katy-gustafson', name: 'Katy (Kendall) Gustafson', gen: -1, branch: 'Kendall-Knox',
+        dates: 'Living · Husband: Dustin Gustafson', places: 'Waverly, Minnesota',
+        parents: ['patrick-kendall'],
+        tags: ['Descendant'],
+        bio: 'Daughter of Patrick Rand "Pat" Kendall; niece of Judy Kay (Kendall) McVay-Edgerly; wife of Dustin Gustafson.',
+        sources: ['Legacy Obituary of Patrick Rand Kendall (Apr 2017)']
+      },
+      {
+        id: 'connie-pfiffner', name: 'Connie (Kendall) Pfiffner', gen: 0, branch: 'Kendall-Knox',
+        dates: 'Living · Husband: Dean Pfiffner', places: 'Atkins, Benton Co., Iowa',
+        parents: ['donald-kendall', 'betty-turner'],
+        tags: ['Descendant'],
+        bio: 'Sister of Judy Kay (Kendall) McVay-Edgerly; daughter of Donald Kendall and Betty Turner. Wife of Dean Pfiffner of Atkins, Iowa; mother of Shawn Pfiffner.',
+        sources: ['Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)', 'Cedar Memorial Obituary of Dennis A. Pfiffner (Jan 2015)', 'Cherokee Chronicle Times — Miles Scott Pfiffner Birth (Apr 2024)']
+      },
+      {
+        id: 'shawn-pfiffner', name: 'Shawn Pfiffner', gen: -1, branch: 'Kendall-Knox',
+        dates: 'Living · Wife: Tammy Pfiffner', places: 'Atkins, Benton Co., Iowa',
+        parents: ['connie-pfiffner'],
+        tags: ['Descendant'],
+        bio: 'Son of Dean and Connie (Kendall) Pfiffner; nephew of Judy Kay (Kendall) McVay-Edgerly. Husband of Tammy; father of Riley Pfiffner.',
+        sources: ['Cedar Memorial Obituary of Dennis A. Pfiffner (Jan 2015)', 'Cherokee Chronicle Times — Miles Scott Pfiffner Birth (Apr 2024)']
+      },
+      {
+        id: 'riley-pfiffner', name: 'Riley Pfiffner', gen: -2, branch: 'Kendall-Knox',
+        dates: 'Living · Wife: Amelia Pfiffner', places: 'St. Peter, Minnesota',
+        parents: ['shawn-pfiffner'],
+        tags: ['Descendant'],
+        bio: 'Son of Shawn and Tammy Pfiffner; grandson of Dean and Connie (Kendall) Pfiffner. Husband of Amelia; father of Miles Scott Pfiffner (b. 2024).',
+        sources: ['Cherokee Chronicle Times — Miles Scott Pfiffner Birth (Apr 2024)']
+      },
+      {
+        id: 'miles-pfiffner', name: 'Miles Scott Pfiffner', gen: -3, branch: 'Kendall-Knox',
+        dates: 'b. Apr 4, 2024', places: 'b. Mankato, MN → St. Peter, Minnesota',
+        parents: ['riley-pfiffner'],
+        tags: ['Descendant'],
+        bio: 'Son of Riley and Amelia Pfiffner; great-grandson of Dean and Connie (Kendall) Pfiffner — representing the youngest documented generation (Gen -3) on the Kendall maternal line.',
+        sources: ['Cherokee Chronicle Times — Miles Scott Pfiffner Birth (Apr 2024)']
+      },
+      {
+        id: 'jane-caster', name: 'Jane (Kendall) Caster', gen: 0, branch: 'Kendall-Knox',
+        dates: 'Living · Husband: Samuel Caster', places: 'North English, Iowa Co., Iowa',
+        parents: ['donald-kendall', 'betty-turner'],
+        tags: ['Descendant'],
+        bio: 'Sister of Judy Kay (Kendall) McVay-Edgerly; daughter of Donald Kendall and Betty Turner. Wife of Samuel Caster of North English, Iowa; mother of Matthew (d. 2011), Mark, Luke, Melissa Luers, Jessica, and John Caster.',
+        sources: ['Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)', 'Powell Funeral Home Obituary of Matthew William Caster (Apr 2011)']
+      },
+      {
+        id: 'matthew-caster', name: 'Matthew William Caster', gen: -1, branch: 'Kendall-Knox',
+        dates: 'Deceased (Apr 10, 2011)', places: 'North English, Iowa',
+        parents: ['jane-caster'],
+        tags: ['Descendant'],
+        bio: 'Late son of Samuel and Jane (Kendall) Caster; nephew of Judy Kay (Kendall) McVay-Edgerly. Funeral service officiated by cousin Pastor Mel Kendall.',
+        sources: ['Powell Funeral Home Obituary of Matthew William Caster (Apr 2011)']
+      },
+      {
+        id: 'mark-caster', name: 'Mark Caster', gen: -1, branch: 'Kendall-Knox',
+        dates: 'Living · Wife: Lindsey (Shriver)', places: 'Marengo, Iowa',
+        parents: ['jane-caster'],
+        tags: ['Descendant'],
+        bio: 'Son of Samuel and Jane (Kendall) Caster; nephew of Judy Kay (Kendall) McVay-Edgerly.',
+        sources: ['Powell Funeral Home Obituary of Matthew William Caster (Apr 2011)']
+      },
+      {
+        id: 'luke-caster', name: 'Luke Caster', gen: -1, branch: 'Kendall-Knox',
+        dates: 'Living · Wife: Jena', places: 'Hendersonville, Tennessee',
+        parents: ['jane-caster'],
+        tags: ['Descendant'],
+        bio: 'Son of Samuel and Jane (Kendall) Caster; nephew of Judy Kay (Kendall) McVay-Edgerly.',
+        sources: ['Powell Funeral Home Obituary of Matthew William Caster (Apr 2011)']
+      },
+      {
+        id: 'melissa-luers', name: 'Melissa (Caster) Luers', gen: -1, branch: 'Kendall-Knox',
+        dates: 'Living · Husband: Will Luers', places: 'Keota, Iowa',
+        parents: ['jane-caster'],
+        tags: ['Descendant'],
+        bio: 'Daughter of Samuel and Jane (Kendall) Caster; niece of Judy Kay (Kendall) McVay-Edgerly.',
+        sources: ['Powell Funeral Home Obituary of Matthew William Caster (Apr 2011)']
+      },
+      {
+        id: 'jessica-caster', name: 'Jessica Caster', gen: -1, branch: 'Kendall-Knox',
+        dates: 'Living', places: 'North English, Iowa',
+        parents: ['jane-caster'],
+        tags: ['Descendant'],
+        bio: 'Daughter of Samuel and Jane (Kendall) Caster; niece of Judy Kay (Kendall) McVay-Edgerly.',
+        sources: ['Powell Funeral Home Obituary of Matthew William Caster (Apr 2011)']
+      },
+      {
+        id: 'john-caster', name: 'John Caster', gen: -1, branch: 'Kendall-Knox',
+        dates: 'Living', places: 'Albia, Iowa',
+        parents: ['jane-caster'],
+        tags: ['Descendant'],
+        bio: 'Son of Samuel and Jane (Kendall) Caster; nephew of Judy Kay (Kendall) McVay-Edgerly.',
+        sources: ['Powell Funeral Home Obituary of Matthew William Caster (Apr 2011)']
+      },
+      {
+        id: 'mike-kendall', name: 'Mike Kendall', gen: 0, branch: 'Kendall-Knox',
+        dates: 'Living · Wife: Debi', places: 'Robins / Hiawatha, Iowa',
+        parents: ['donald-kendall', 'betty-turner'],
+        tags: ['Descendant'],
+        bio: 'Brother of Judy Kay (Kendall) McVay-Edgerly; son of Donald Kendall and Betty Turner; husband of Debi.',
+        sources: ['Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)', 'Legacy Obituary of Patrick Rand Kendall (Apr 2017)']
+      },
+      {
+        id: 'terry-kendall', name: 'Terry Kendall', gen: 0, branch: 'Kendall-Knox',
+        dates: 'Deceased (bef. Apr 2017)', places: 'Iowa',
+        parents: ['donald-kendall', 'betty-turner'],
+        tags: ['Descendant'],
+        bio: 'Late brother of Judy Kay (Kendall) McVay-Edgerly and Patrick Rand Kendall; preceded both in death.',
+        sources: ['Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)', 'Legacy Obituary of Patrick Rand Kendall (Apr 2017)']
+      },
+      {
+        id: 'steve-genovese', name: 'Steve Genovese', gen: 0, branch: 'Kendall-Knox',
+        dates: 'Living · Wife: Rosanne', places: 'Des Moines, Iowa',
+        parents: ['betty-turner'],
+        tags: ['Descendant'],
+        bio: 'Brother (half-/step-brother) of Judy Kay (Kendall) McVay-Edgerly and Patrick Rand Kendall; husband of Rosanne of Des Moines, Iowa.',
+        sources: ['Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)', 'Legacy Obituary of Patrick Rand Kendall (Apr 2017)']
+      },
+      {
+        id: 'raymond-morrison', name: 'Raymond Morrison', gen: 0, branch: 'Kendall-Knox',
+        dates: 'Living · Wife: Kathy', places: 'Arizona',
+        parents: ['betty-turner'],
+        tags: ['Descendant'],
+        bio: 'Brother (half-/step-brother) of Judy Kay (Kendall) McVay-Edgerly; husband of Kathy of Arizona.',
         sources: ['Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)']
       },
 
@@ -2090,10 +2332,26 @@
       {
         id: 'joanna-davis', name: 'Joanna Davis', gen: 9, branch: 'Hutchins',
         dates: 'abt. 1625 – 1688', places: 'Haverhill, MA',
-        parents: [], spouse: 'george-corliss',
-        tags: [],
-        bio: 'Married George Corliss in Haverhill, MA on Oct 26, 1645; mother of 8 children including Joanna (Corliss) Hutchins.',
-        sources: ['WikiTree Davis-1089']
+        parents: ['thomas-davis', 'christian-bellsire'], spouse: 'george-corliss',
+        tags: ['Great Migration'],
+        bio: 'Daughter of Thomas Davis and Christian Bellsire of Gloucestershire/Wiltshire and Haverhill, MA; married George Corliss in Haverhill on Oct 26, 1645; mother of 8 children including Joanna (Corliss) Hutchins.',
+        sources: ['WikiTree Davis-1089', 'WikiTree Davis-1090']
+      },
+      {
+        id: 'thomas-davis', name: 'Thomas Davis', gen: 10, branch: 'Hutchins',
+        dates: 'abt. 1603 – Jul 27, 1683', places: 'Chipping Sodbury, Gloucestershire / Marlborough, Wiltshire → Haverhill, MA',
+        parents: [], spouse: 'christian-bellsire',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Puritan Great Migration immigrant who settled in Newbury and Haverhill, Massachusetts; married Christian Bellsire Nov 14, 1622 at Chipping Sodbury, Gloucestershire. Father of Joanna (Davis) Corliss.',
+        sources: ['WikiTree Davis-1090']
+      },
+      {
+        id: 'christian-bellsire', name: 'Christian Bellsire (Bellshire)', gen: 10, branch: 'Hutchins',
+        dates: '1607 – 1668', places: 'Chipping Sodbury, Gloucestershire, England → Haverhill, MA',
+        parents: [], spouse: 'thomas-davis',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Married Thomas Davis Nov 14, 1622 at Chipping Sodbury, Gloucestershire; emigrated to Haverhill, Massachusetts; mother of Joanna (Davis) Corliss.',
+        sources: ['WikiTree Davis-1090']
       },
       {
         id: 'nathaniel-merrill-1634', name: 'Nathaniel Merrill', gen: 9, branch: 'Hutchins',
@@ -2121,11 +2379,27 @@
       },
       {
         id: 'anne-batt', name: 'Anne Batt', gen: 9, branch: 'Hutchins',
-        dates: 'abt. 1633 – 1716', places: 'Newbury, Essex Co., MA',
-        parents: [], spouse: 'john-webster-jr',
-        tags: [],
-        bio: 'Married John Webster Jr. on Jun 13, 1653 in Newbury, MA.',
-        sources: ['WikiTree Batt-8']
+        dates: 'abt. 1633 – 1716', places: 'Devizes, Wiltshire, England → Newbury, Essex Co., MA',
+        parents: ['nicholas-batt', 'lucy-batt'], spouse: 'john-webster-jr',
+        tags: ['Great Migration'],
+        bio: 'Daughter of Newbury pioneer Nicholas Batt (linen weaver of Devizes, Wiltshire) and wife Lucy; married John Webster Jr. on Jun 13, 1653 in Newbury, MA.',
+        sources: ['WikiTree Batt-8', 'WikiTree Batt-9']
+      },
+      {
+        id: 'nicholas-batt', name: 'Nicholas Batt', gen: 10, branch: 'Hutchins',
+        dates: 'Nov 9, 1612 – Dec 6, 1677', places: 'Devizes, Wiltshire, England → Newbury, Essex Co., MA',
+        parents: [], spouse: 'lucy-batt',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Linen weaver of Devizes, Wiltshire; sailed from Southampton on April 5, 1635 aboard the James of London and settled in Newbury, Massachusetts (Freeman 1670). Father of Anne (Batt) Webster.',
+        sources: ['WikiTree Batt-9']
+      },
+      {
+        id: 'lucy-batt', name: 'Lucy [—] Batt', gen: 10, branch: 'Hutchins',
+        dates: 'd. Jan 26, 1678/79', places: 'England → Newbury, Essex Co., MA',
+        parents: [], spouse: 'nicholas-batt',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Wife of Nicholas Batt; sailed to New England on the James in 1635 and settled in Newbury, Massachusetts; mother of Anne (Batt) Webster.',
+        sources: ['WikiTree Batt-9']
       },
       {
         id: 'francis-griswold', name: 'Lt. Francis Griswold', gen: 9, branch: 'Griswold-Abell',
@@ -2299,11 +2573,19 @@
       },
       {
         id: 'mary-shatswell', name: 'Mary Shatswell', gen: 10, branch: 'Hutchins',
-        dates: 'abt. 1606 – Apr 28, 1694', places: 'Ipswich, Suffolk, England → Newbury, MA',
-        parents: [], spouse: 'john-webster-sr',
+        dates: 'abt. 1606 – Apr 28, 1694', places: 'Sibbertoft, Northamptonshire, England → Newbury, MA',
+        parents: ['judith-shatswell'], spouse: 'john-webster-sr',
         tags: ['Great Migration'],
-        bio: 'Daughter of John and Judith Shatswell of Ipswich, Suffolk; married (1) John Webster Sr., (2) John Emery in 1650.',
-        sources: ['WikiTree Batt-8', 'Emery Family Register']
+        bio: 'Daughter of Judith Shatswell of Sibbertoft, Northamptonshire, England (proven via 1627 Chancery Court suit naming siblings John, Theophilus, Margaret, and Sibyl); married (1) John Webster Sr., (2) John Emery in 1650.',
+        sources: ['WikiTree Shatswell-1', 'WikiTree Shatswell-4', 'WikiTree Batt-8']
+      },
+      {
+        id: 'judith-shatswell', name: 'Judith [—] Shatswell', gen: 11, branch: 'Hutchins',
+        dates: 'd. abt. 1612/13', places: 'Sibbertoft, Northamptonshire, England',
+        parents: [],
+        tags: [],
+        bio: 'Proven mother of Mary (Shatswell) Webster-Emery and her siblings John, Theophilus, Margaret, and Sibyl Shatswell through a 1627 English Chancery Court suit in Northamptonshire.',
+        sources: ['WikiTree Shatswell-4', 'WikiTree Shatswell-5']
       },
       {
         id: 'edward-griswold', name: 'Edward Griswold', gen: 10, branch: 'Griswold-Abell',
@@ -2332,10 +2614,58 @@
       {
         id: 'margaret-barrett', name: 'Margaret Barrett (Baret)', gen: 10, branch: 'Griswold-Abell',
         dates: 'Sep 29, 1595 – abt. Mar 14, 1666', places: 'Norwich, Norfolk, England → Roxbury, MA & Windsor, CT',
-        parents: [], spouse: 'simon-huntington',
+        parents: ['christopher-barrett', 'elizabeth-clarke'], spouse: 'simon-huntington',
         tags: ['Great Migration'],
-        bio: 'Widowed at sea during the 1633 Great Migration voyage; brought her children safely to Massachusetts and Connecticut.',
-        sources: ['WikiTree Huntington-1781']
+        bio: 'Daughter of Christopher Barrett (Sheriff and 1634 Mayor of Norwich, Norfolk) and Elizabeth Clarke. Widowed at sea during the 1633 Great Migration voyage; brought her children safely to Massachusetts and Connecticut.',
+        sources: ['WikiTree Barrett-334', 'WikiTree Barrett-982', 'WikiTree Huntington-1781']
+      },
+      {
+        id: 'christopher-barrett', name: 'Christopher Barrett (Baret) Sr., Mayor of Norwich', gen: 11, branch: 'Griswold-Abell',
+        dates: '1562 – bef. Aug 22, 1649', places: 'Norwich, Norfolk, England',
+        parents: ['william-barrett-westhall', 'margaret-pettishall'], spouse: 'elizabeth-clarke',
+        tags: [],
+        bio: 'Prominent civic leader of Norwich, Norfolk: Sheriff of Norwich (1615), Mayor of Norwich (1634), and Deputy Mayor (1647). Father of Puritan Great Migration pioneer Margaret (Barrett) Huntington.',
+        sources: ['WikiTree Barrett-982', 'Visitation of Norfolk (1664)']
+      },
+      {
+        id: 'elizabeth-clarke', name: 'Elizabeth Clarke', gen: 11, branch: 'Griswold-Abell',
+        dates: 'abt. 1564 – Feb 13, 1660', places: 'Hemingstone, Lincolnshire → Norwich, Norfolk, England',
+        parents: ['allen-clarke'], spouse: 'christopher-barrett',
+        tags: [],
+        bio: 'Daughter of Allen Clarke of Lincolnshire; wife of Norwich Mayor Christopher Barrett Sr. and mother of Margaret (Barrett) Huntington.',
+        sources: ['WikiTree Clarke-2100', 'WikiTree Barrett-982']
+      },
+      {
+        id: 'william-barrett-westhall', name: 'William Barrett (Baret) of Westhall', gen: 12, branch: 'Griswold-Abell',
+        dates: 'Will Apr 11, 1566', places: 'Westhall, Suffolk, England',
+        parents: [], spouse: 'margaret-pettishall',
+        tags: [],
+        bio: 'Gentleman of Westhall, Suffolk, recorded in the Visitations of Suffolk (1561) and Norfolk (1664); married Margaret (Pettishall) Wingfield in 1560; father of Norwich Mayor Christopher Barrett Sr.',
+        sources: ['WikiTree Barrett-982', 'Visitation of Suffolk (1561)']
+      },
+      {
+        id: 'margaret-pettishall', name: 'Margaret Pettishall (Wingfield)', gen: 12, branch: 'Griswold-Abell',
+        dates: 'b. abt. 1515', places: 'Norwich, Norfolk, England',
+        parents: ['thomas-pettishall'], spouse: 'william-barrett-westhall',
+        tags: [],
+        bio: 'Daughter of Thomas Pettishall of Norwich; widow of William Wingfield; married William Barrett of Westhall in 1560 and became mother of Norwich Mayor Christopher Barrett Sr.',
+        sources: ['WikiTree Wingfield-150', 'Visitation of Norfolk (1664)']
+      },
+      {
+        id: 'allen-clarke', name: 'Allen Clarke', gen: 12, branch: 'Griswold-Abell',
+        dates: '16th Century', places: 'Hemingstone, Lincolnshire, England',
+        parents: [],
+        tags: [],
+        bio: 'Father of Elizabeth (Clarke) Barrett of Norwich, recorded in the 1664 Visitation of Norfolk.',
+        sources: ['WikiTree Clarke-2100', 'Visitation of Norfolk (1664)']
+      },
+      {
+        id: 'thomas-pettishall', name: 'Thomas Pettishall', gen: 13, branch: 'Griswold-Abell',
+        dates: 'Early 16th Century', places: 'Norwich, Norfolk, England',
+        parents: [],
+        tags: [],
+        bio: 'Citizen of Norwich, Norfolk; father of Margaret (Pettishall) Wingfield-Barrett per the 1664 Visitation of Norfolk.',
+        sources: ['WikiTree Wingfield-150', 'Visitation of Norfolk (1664)']
       },
       {
         id: 'william-rockwell', name: 'William Rockwell', gen: 10, branch: 'Griswold-Abell',
@@ -2844,26 +3174,98 @@
       {
         id: 'arthur-perry-jr', name: 'Arthur Perry Jr.', gen: 8, branch: 'Hyde-Hurlbut',
         dates: 'Jul 27, 1651 – bef. 1709', places: 'Boston, MA → Stratford, Connecticut',
-        parents: [], spouse: 'anna-judson',
+        parents: ['arthur-perry-sr', 'elizabeth-crowell'], spouse: 'anna-judson',
         tags: [],
-        bio: 'Settled in Stratford, Fairfield County, Connecticut; married Anna Judson; father of Deborah (Perry) Hyde.',
-        sources: ['WikiTree Perry-6859', 'Jacobus, Families of Old Fairfield Vol. 1, pp. 277, 475']
+        bio: 'Son of Boston Town Drummer Arthur Perry Sr. and Elizabeth Crowell; settled in Stratford, Fairfield County, Connecticut; married Anna Judson; father of Deborah (Perry) Hyde.',
+        sources: ['WikiTree Perry-2916', 'WikiTree Perry-6859', 'Jacobus, Families of Old Fairfield Vol. 1, pp. 277, 475']
+      },
+      {
+        id: 'arthur-perry-sr', name: 'Arthur Perry Sr.', gen: 9, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1611 – Oct 9, 1652', places: 'England → Boston, Massachusetts',
+        parents: [], spouse: 'elizabeth-crowell',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Puritan Great Migration settler of Boston, Massachusetts; tailor, official Town Drummer of Boston (1638), Freeman (1640), and member of the Ancient & Honorable Artillery Company. Married Elizabeth Crowell; father of Arthur Perry Jr.',
+        sources: ['WikiTree Perry-4523', 'Great Migration Directory']
+      },
+      {
+        id: 'elizabeth-crowell', name: 'Elizabeth Crowell (Crow)', gen: 9, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1617 – Feb 22, 1697', places: 'England → Boston, Massachusetts',
+        parents: ['john-crowell', 'elishua-crowell'], spouse: 'arthur-perry-sr',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Daughter of Great Migration settlers John and Elishua Crowell; married Arthur Perry Sr. in Boston, Massachusetts; mother of Arthur Perry Jr.',
+        sources: ['WikiTree Crowell-856', 'WikiTree Perry-4523']
+      },
+      {
+        id: 'john-crowell', name: 'John Crowell (Crow)', gen: 10, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1590 – aft. Mar 2, 1652', places: 'England → Charlestown & Yarmouth, Massachusetts',
+        parents: [], spouse: 'elishua-crowell',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Puritan Great Migration colonist who settled at Charlestown and Yarmouth, Plymouth Colony; husband of Elishua and father of Elizabeth (Crowell) Perry.',
+        sources: ['WikiTree Crowell-164']
+      },
+      {
+        id: 'elishua-crowell', name: 'Elishua [—] Crowell', gen: 10, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1595 – 1688', places: 'England → Charlestown & Yarmouth, Massachusetts',
+        parents: [], spouse: 'john-crowell',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Sailed to New England aboard the Elizabeth Bonaventure during the Puritan Great Migration; wife of John Crowell and mother of Elizabeth (Crowell) Perry.',
+        sources: ['WikiTree UNKNOWN-290097', 'WikiTree Crowell-164']
       },
       {
         id: 'anna-judson', name: 'Anna Judson', gen: 8, branch: 'Hyde-Hurlbut',
         dates: 'abt. 1656 – Deceased', places: 'Stratford, Fairfield Co., Connecticut',
-        parents: [], spouse: 'arthur-perry-jr',
+        parents: ['joshua-judson', 'ann-tuttle'], spouse: 'arthur-perry-jr',
         tags: [],
-        bio: 'Wife of Arthur Perry Jr. and mother of Deborah (Perry) Hyde (1697–1754) of Stratford and Huntington, Connecticut.',
-        sources: ['WikiTree Perry-6859', 'Orcutt, History of Old Town of Stratford Vol. 2, p. 976']
+        bio: 'Daughter of Joshua Judson and Ann Tuttle of Stratford, Connecticut; wife of Arthur Perry Jr. and mother of Deborah (Perry) Hyde (1697–1754) of Stratford and Huntington, Connecticut.',
+        sources: ['WikiTree Judson-77', 'WikiTree Perry-6859', 'Orcutt, History of Old Town of Stratford Vol. 2, p. 976']
+      },
+      {
+        id: 'joshua-judson', name: 'Joshua Judson', gen: 9, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1630 – abt. 1661', places: 'Yorkshire, England → Stratford, Connecticut',
+        parents: ['william-judson', 'grace-judson'], spouse: 'ann-tuttle',
+        tags: ['Great Migration'],
+        bio: 'Early Stratford, Connecticut settler; married Ann Tuttle and fathered Anna (Judson) Perry. Traditionally placed as a son of Puritan immigrant William Judson of Concord and Stratford (scholarly note: Jacobus & WikiTree observe Joshua was not named in William\'s 1661 will).',
+        sources: ['WikiTree Judson-41', 'Jacobus, Families of Old Fairfield Vol. 1']
+      },
+      {
+        id: 'ann-tuttle', name: 'Ann (Hannah) Tuttle', gen: 9, branch: 'Hyde-Hurlbut',
+        dates: '17th Century', places: 'Stratford, Fairfield Co., Connecticut',
+        parents: [], spouse: 'joshua-judson',
+        tags: [],
+        bio: 'Wife of Joshua Judson of Stratford, CT and mother of Anna (Judson) Perry; after Joshua\'s death, remarried John Hurd Jr. on Dec 10, 1662.',
+        sources: ['WikiTree Judson-41']
+      },
+      {
+        id: 'william-judson', name: 'William Judson', gen: 10, branch: 'Hyde-Hurlbut',
+        dates: '1592 – Jul 29, 1662', places: 'Kirby Moorside, Yorkshire → Concord, MA → Stratford & New Haven, CT',
+        parents: [], spouse: 'grace-judson',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Puritan Great Migration emigrant (1634) from Yorkshire to Concord, MA, then an original settler of Stratford and New Haven, CT; part-owner of the East Haven iron works.',
+        sources: ['WikiTree Judson-4']
+      },
+      {
+        id: 'grace-judson', name: 'Grace [—] Judson', gen: 10, branch: 'Hyde-Hurlbut',
+        dates: 'd. Sep 29, 1659', places: 'Yorkshire, England → New Haven, Connecticut',
+        parents: [], spouse: 'william-judson',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'First wife of Great Migration pioneer William Judson; emigrated from Yorkshire to Massachusetts and Connecticut.',
+        sources: ['WikiTree Judson-4']
       },
       {
         id: 'thomas-birchard', name: 'Thomas Birchard (Byrcharde)', gen: 11, branch: 'Griswold-Abell',
         dates: 'bapt. Oct 12, 1595 – 1683/84', places: 'Fairstead, Essex, England → Hartford, Saybrook, Martha\'s Vineyard & Norwich, CT',
-        parents: [], spouse: 'mary-robinson',
+        parents: ['william-birchard'], spouse: 'mary-robinson',
         tags: ['Immigrant', 'Great Migration'],
-        bio: 'Sailed from London on the ship Truelove (Sep 19, 1635) with wife Mary and 6 children. Original Hartford settler, Deputy to the Connecticut General Court from Saybrook (1650–51), Town Clerk of Edgartown (Martha\'s Vineyard), and died in Norwich, CT (will proved Sep 16, 1684).',
+        bio: 'Son of William Birchard of Fairstead, Essex; sailed from London on the ship Truelove (Sep 19, 1635) with wife Mary and 6 children. Original Hartford settler, Deputy to the Connecticut General Court from Saybrook (1650–51), Town Clerk of Edgartown (Martha\'s Vineyard), and died in Norwich, CT (will proved Sep 16, 1684).',
         sources: ['WikiTree Byrcharde-3', 'WikiTree Birchard-5', 'Great Migration Begins']
+      },
+      {
+        id: 'william-birchard', name: 'William Birchard (Byrcharde)', gen: 12, branch: 'Griswold-Abell',
+        dates: '16th Century', places: 'Fairstead, Essex, England',
+        parents: [],
+        tags: [],
+        bio: 'Father of Puritan Great Migration immigrant Thomas Byrcharde (baptized Oct 12, 1595 at St. Mary the Virgin, Fairstead, Essex, England).',
+        sources: ['WikiTree Byrcharde-3']
       },
       {
         id: 'mary-robinson', name: 'Mary Robinson', gen: 11, branch: 'Griswold-Abell',
@@ -3851,6 +4253,7 @@
     // State
     let selectedId = 'robert-franklin-mcallister';
     let expandedNodes = new Set([
+      'judy-kendall', 'donald-kendall',
       'robert-franklin-mcallister', 'eleanor-senft',
       'perley-mcallister', 'reuben-senft', 'helen-bixby',
       'john-mcallister', 'orissa-hutchins', 'adeline-walther', 'gordon-bixby', 'ida-johnson',
@@ -3869,8 +4272,8 @@
 
     function formatSourceLinks(src) {
       let out = src;
-      // Linkify WikiTree IDs (e.g. WikiTree Abell-9, Bliss-1, Kirkpatrick-1022)
-      out = out.replace(/\b([A-Z][a-z]+-\d+)\b/g, (m) =>
+      // Linkify WikiTree IDs (e.g. WikiTree Abell-9, Bliss-1, UNKNOWN-290097)
+      out = out.replace(/\b([A-Z][A-Za-z]+-\d+)\b/g, (m) =>
         `<a href="https://www.wikitree.com/wiki/${m}" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
       );
       // Linkify FamilySearch PIDs (e.g. L694-T2S, KLJR-GF6)
@@ -3881,12 +4284,51 @@
       out = out.replace(/personID=3412/g,
         `<a href="https://www.legis.iowa.gov/legislators/legislator?ga=30&personID=3412" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">Iowa Legislature #3412</a>`
       );
-      // Linkify Brosh Chapel & Cedar Memorial verified obituaries
+      // Linkify specific funeral home & newspaper obituaries
       out = out.replace(/Brosh Chapel Obituary[^<]*/g, (m) =>
         `<a href="https://www.broshchapel.com/obituaries/robert-mcallister" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
       );
-      out = out.replace(/Cedar Memorial Obituary[^<]*/g, (m) =>
+      out = out.replace(/Cedar Memorial Obituary of Dennis A\. Pfiffner[^<]*/g, (m) =>
+        `<a href="https://www.cedarmemorial.com/Obituary/2015/Jan/dennis-a-pfiffner/" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Cedar Memorial Obituary(?! of Dennis)[^<]*/g, (m) =>
         `<a href="https://www.cedarmemorial.com/Obituary/2023/Apr/Judy-K-McVay-Edgerly/" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Reece Funeral Home Obituary of Helen L\. McDaniel[^<]*/g, (m) =>
+        `<a href="https://www.rfh-ia.com/obituaries/Helen-McDaniel?obId=15091277" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Reece Funeral Home Obituary of Donna M\. Kendall[^<]*/g, (m) =>
+        `<a href="https://www.rfh-ia.com/obituaries/Donna-Kendall?obId=3151134" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Legacy Obituary of Patrick Rand Kendall[^<]*/g, (m) =>
+        `<a href="https://www.legacy.com/funeral-homes/obituaries/name/patrick-kendall-obituary?pid=185004342&amp;v=batesville" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Powell Funeral Home Obituary of Matthew William Caster[^<]*/g, (m) =>
+        `<a href="https://www.powellfuneralhomes.com/obituaries/Matthew-William-Caster?obId=49853887" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Vinton Today Obituary of Catherine Koeppen[^<]*/g, (m) =>
+        `<a href="https://www.vintontoday.com/articles/Obituaries/article1044593.html" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Cherokee Chronicle Times — Miles Scott Pfiffner Birth[^<]*/g, (m) =>
+        `<a href="http://www.chronicletimes.com/stories/miles-scott-pfiffner,98815" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Tractor Supply 2023 FFA Future Leaders Scholarship/g, (m) =>
+        `<a href="https://corporate.tractorsupply.com/newsroom/news-releases/news-releases-details/2023/Tractor-Supply-Announces-Inaugural-Class-of-FFA-Future-Leaders-Scholarship-Recipients/default.aspx" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Florida FFA 2024 American Degree Candidates/g, (m) =>
+        `<a href="https://flaffa.org/florida-ffa-announces-american-ffa-degree-candidates-2/" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/NCSA Recruiting — Colt Koeppen/g, (m) =>
+        `<a href="https://www.ncsasports.org/football-recruiting/iowa/vinton/vinton-shellsburg-high-school/colt-koeppen2" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Athletic\.net — Colt Koeppen \(Pella\)/g, (m) =>
+        `<a href="https://www.athletic.net/TrackAndField/meet/625309/results/m/1/200m" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Athletic\.net — Cael Koeppen \(Pella\)/g, (m) =>
+        `<a href="https://www.athletic.net/athlete/31359677/track-and-field/all" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Perfect Game — Clay Koeppen/g, (m) =>
+        `<a href="https://www.perfectgame.org/Players/Playerprofile.aspx?ID=1566285" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
       );
       // Linkify Cedar Rapids Gazette & IAGenWeb Linn County primary records for Prusek / McAllister
       out = out.replace(/Cedar Rapids Gazette \(Aug 10, 1932[^)]*\)/g, (m) =>
@@ -4082,6 +4524,32 @@
       `;
     }
 
+    function renderDescendantCard(cid, depth = 0) {
+      const cp = PEOPLE_MAP[cid];
+      if (!cp) return '';
+      const kids = PEOPLE.filter(x => x.parents && x.parents.includes(cid));
+      const kidsHtml = kids.length
+        ? `<div class="mt-1.5 pt-1.5 border-t border-dashed border-[var(--border)] flex flex-wrap items-center gap-1">
+            <span class="text-[10px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)] mr-0.5">${kids.length === 1 ? 'Child:' : 'Kids:'}</span>
+            ${kids.map(k => {
+              const grandkids = PEOPLE.filter(x => x.parents && x.parents.includes(k.id));
+              const gkHtml = grandkids.length
+                ? ` <span class="text-[10px] opacity-75">(${grandkids.map(g => {
+                    const ggk = PEOPLE.filter(x => x.parents && x.parents.includes(g.id));
+                    return g.name.split(' ')[0] + (ggk.length ? ' → ' + ggk.map(gg => gg.name.split(' ')[0]).join(', ') : '');
+                  }).join(', ')})</span>`
+                : '';
+              return `<button type="button" onclick="event.stopPropagation(); selectPerson('${k.id}', true)" class="px-2 py-0.5 rounded-full text-[11px] font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)] hover:border-[var(--primary)] cursor-pointer transition ${selectedId === k.id ? 'ring-2 ring-[var(--primary)]' : ''}">${k.name}${gkHtml}</button>`;
+            }).join('')}
+          </div>`
+        : '';
+      return `<div onclick="selectPerson('${cid}', true)" class="node-card bg-[var(--background)] border border-[var(--border)] rounded-lg p-2 cursor-pointer ${selectedId === cid ? 'node-selected' : ''}">
+        <div class="text-xs font-semibold text-[var(--foreground)]">${cp.name}</div>
+        <div class="text-[11px] text-[var(--muted-foreground)]">${cp.dates} · ${cp.places}</div>
+        ${kidsHtml}
+      </div>`;
+    }
+
     function renderPedigree() {
       const q = document.getElementById('treeSearch').value;
       const b = document.getElementById('branchFilter').value;
@@ -4090,7 +4558,7 @@
           <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 space-y-2.5">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="text-xs font-semibold uppercase tracking-wide text-[var(--primary)]">Robert George McAllister (1946–2026) &amp; His Children (Next Generation)</div>
-              <span class="text-xs text-[var(--muted-foreground)]">Click any family member to inspect details</span>
+              <span class="text-xs text-[var(--muted-foreground)]">Click any family member or child badge to inspect</span>
             </div>
             <div class="space-y-2">
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -4106,31 +4574,36 @@
               <div class="tree-branch-line ml-3 sm:ml-5 pl-3 sm:pl-4 space-y-1.5">
                 <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Children &amp; Stepchildren of Robert George McAllister</div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-                  ${['jeff-mcallister','stacy-mcallister','rob-mcallister','jason-mcallister','doug-mcallister','jennifer-mcallister','michael-mcallister','timothy-mcallister','amy-stepchild','david-stepchild'].map(cid => {
-                    const cp = PEOPLE_MAP[cid];
-                    if (!cp) return '';
-                    return `<div onclick="selectPerson('${cid}', true)" class="node-card bg-[var(--background)] border border-[var(--border)] rounded-lg p-2 cursor-pointer ${selectedId === cid ? 'node-selected' : ''}">
-                      <div class="text-xs font-semibold text-[var(--foreground)]">${cp.name}</div>
-                      <div class="text-[11px] text-[var(--muted-foreground)]">${cp.dates} · ${cp.places}</div>
-                    </div>`;
-                  }).join('')}
+                  ${['jeff-mcallister','stacy-mcallister','rob-mcallister','jason-mcallister','doug-mcallister','jennifer-mcallister','michael-mcallister','timothy-mcallister','amy-stepchild','david-stepchild'].map(cid => renderDescendantCard(cid)).join('')}
                 </div>
               </div>
-              <div class="pt-1 space-y-1.5">
-                <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)] mb-1">Kendall / Morrison Maternal Side — Judy Kay (Kendall) McVay-Edgerly</div>
+              <div class="pt-1.5 space-y-2 border-t border-[var(--border)]">
+                <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Mom's Side — Judy Kay (Kendall) McVay-Edgerly · Kendall / Knox / Turner Line</div>
                 ${renderTreeNode('judy-kendall', 0, q, b, new Set())}
-                <div class="tree-branch-line ml-3 sm:ml-5 pl-3 sm:pl-4 space-y-1.5">
-                  <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Additional Children of Judy Kendall (with Jeff, Stacy, Rob, Jason &amp; Timothy above)</div>
+                <div class="tree-branch-line ml-3 sm:ml-5 pl-3 sm:pl-4 space-y-2">
+                  <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Additional Children &amp; Grandchildren of Judy Kendall (with Jeff, Stacy, Rob, Jason &amp; Timothy above)</div>
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-                    ${['chelsea-koeppen','ashley-heeren'].map(cid => {
-                      const cp = PEOPLE_MAP[cid];
-                      if (!cp) return '';
-                      return `<div onclick="selectPerson('${cid}', true)" class="node-card bg-[var(--background)] border border-[var(--border)] rounded-lg p-2 cursor-pointer ${selectedId === cid ? 'node-selected' : ''}">
-                        <div class="text-xs font-semibold text-[var(--foreground)]">${cp.name}</div>
-                        <div class="text-[11px] text-[var(--muted-foreground)]">${cp.dates} · ${cp.places}</div>
-                      </div>`;
-                    }).join('')}
+                    ${['chelsea-koeppen','ashley-heeren'].map(cid => renderDescendantCard(cid)).join('')}
                   </div>
+                  <details class="bg-[var(--background)]/60 border border-[var(--border)] rounded-lg p-2.5">
+                    <summary class="text-xs font-semibold text-[var(--foreground)] cursor-pointer select-none">
+                      Judy Kendall's Siblings, Nieces, Nephews &amp; Donald Kendall's Siblings (22 Extended Kendall–Knox Relatives)
+                    </summary>
+                    <div class="mt-2.5 space-y-3">
+                      <div class="space-y-1.5">
+                        <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Judy's Siblings &amp; Their Families (Gen 0 → Gen -3)</div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                          ${['patrick-kendall','connie-pfiffner','jane-caster','mike-kendall','terry-kendall','steve-genovese','raymond-morrison'].map(cid => renderDescendantCard(cid)).join('')}
+                        </div>
+                      </div>
+                      <div class="space-y-1.5">
+                        <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Donald Kendall's Siblings — Children of Thomas Kendall &amp; Florence Knox (Gen 1)</div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                          ${['helen-kendall-mcdaniel','tommy-kendall','rosella-kendall-brouhard','doris-kendall-christian'].map(cid => renderDescendantCard(cid)).join('')}
+                        </div>
+                      </div>
+                    </div>
+                  </details>
                 </div>
               </div>
             </div>
@@ -4150,7 +4623,7 @@
     }
 
     // Directory
-    const ALL_TAGS = ['All', 'Original Tree', 'Correction', 'Royal Ancestry', 'Magna Carta', 'Tudor / Peerage', 'Great Migration', 'Revolutionary War', 'Civil War', 'John Wayne Kin', 'Presidential Kin', 'Immigrant'];
+    const ALL_TAGS = ['All', 'Descendant', 'Original Tree', 'Correction', 'Royal Ancestry', 'Magna Carta', 'Tudor / Peerage', 'Great Migration', 'Revolutionary War', 'Civil War', 'John Wayne Kin', 'Presidential Kin', 'Immigrant'];
 
     function renderTagFilters() {
       document.getElementById('tagFilters').innerHTML = ALL_TAGS.map(tag => {
