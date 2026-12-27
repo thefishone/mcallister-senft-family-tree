@@ -287,13 +287,13 @@ Following peer-reviewed trails documented in Douglas Richardson's *Royal Ancestr
   - **Sister**: **Donna McAllister**
   - **Significant Other**: **Betty**
   - **Children**:
-    - **Jeff McAllister** (m. **Denise**, Swisher, IA)
+    - **Jeff McAllister** (wife: **Denise**, Swisher, IA)
     - **Stacy McAllister** (Cedar Rapids, IA)
-    - **Robert "Rob" McAllister** (m. **Jen**, Cedar Rapids, IA)
-    - **Doug McAllister** (m. **Hope**)
-    - **Jennifer** (m. **Jim**)
-    - **Michael McAllister** (m. **Jamie**)
+    - **Robert "Rob" McAllister** (wife: **Jen**, Cedar Rapids, IA)
+    - **Doug McAllister** (wife: **Hope**)
+    - **Jennifer** (husband: **Jim**)
+    - **Michael McAllister** (wife: **Jamie**)
     - **Timothy McAllister** *(deceased — preceded parents in death)*
-  - **Stepchildren**: **Amy** (m. **John**) and **David** (m. **Jody**)
+  - **Stepchildren**: **Amy** (husband: **John**) and **David** (wife: **Jody**)
   - **Mother of Jeff, Stacy, Rob & Timothy**: **Judy Kay (Kendall) McVay-Edgerly** (`Nov 9, 1947`, Ottumwa, IA – `Apr 22, 2023`, Cedar Rapids, IA; daughter of **Donald & Betty [Turner] Kendall**; sister of Connie Pfiffner, Jane Caster, Mike Kendall, Steve Genovese, **Raymond [Kathy] Morrison** of AZ, and late brothers Terry & Pat Kendall).
   - *Sources*: Brosh Chapel Obituary (Feb 8, 2026, `https://www.broshchapel.com/obituaries/robert-mcallister`); Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 22, 2023, `https://www.cedarmemorial.com/Obituary/2023/Apr/Judy-K-McVay-Edgerly/`); Family Confirmation (Dec 2026).
