@@ -278,3 +278,22 @@ Following peer-reviewed trails documented in Douglas Richardson's *Royal Ancestr
    - **Birchard**: `Thomas Birchard` (bapt. 1595, Fairstead, Essex – 1683/84, Norwich, CT; *Truelove* 1635) & `Mary Robinson` (dau. of `Rev. Henry Robinson` & `Elizabeth Orvice`).
    - **Capen & Purchase**: `Bernard Capen` (1562–1638, Dorchester founder 1633) & `Joan Purchase` (dau. of `Oliver Purchase`).
    - **Fairfield / Stratford CT**: `John Hyde` (1668–1744) & `Rachel Rumsey` (`Humphrey Hyde`, `Robert Rumsey Sr.`), and `Arthur Perry Jr.` (1651–bef. 1709) & `Anna Judson`.
+
+---
+
+## Robert George McAllister (1946–2026) & Descendants
+
+- **Robert George McAllister** (`Sep 12, 1946 – Feb 8, 2026`, Cedar Rapids, IA; attended Shellsburg High School; truck driver; enjoyed attending his grandchildren's events, country western dancing, watching the Iowa Hawkeyes, and taking Sunday drives any day of the week; Celebration of Life held Feb 13, 2026 at Wild Hogs Saloon in Walford; private family inurnment at Palo Cemetery).
+  - **Sister**: **Donna McAllister**
+  - **Significant Other**: **Betty**
+  - **Children**:
+    - **Jeff McAllister** (m. **Denise**, Swisher, IA)
+    - **Stacy McAllister** (Cedar Rapids, IA)
+    - **Robert "Rob" McAllister** (m. **Jen**, Cedar Rapids, IA)
+    - **Doug McAllister** (m. **Hope**)
+    - **Jennifer** (m. **Jim**)
+    - **Michael McAllister** (m. **Jamie**)
+    - **Timothy McAllister** *(deceased — preceded parents in death)*
+  - **Stepchildren**: **Amy** (m. **John**) and **David** (m. **Jody**)
+  - **Mother of Jeff, Stacy, Rob & Timothy**: **Judy Kay (Kendall) McVay-Edgerly** (`Nov 9, 1947`, Ottumwa, IA – `Apr 22, 2023`, Cedar Rapids, IA; daughter of **Donald & Betty [Turner] Kendall**; sister of Connie Pfiffner, Jane Caster, Mike Kendall, Steve Genovese, **Raymond [Kathy] Morrison** of AZ, and late brothers Terry & Pat Kendall).
+  - *Sources*: Brosh Chapel Obituary (Feb 8, 2026, `https://www.broshchapel.com/obituaries/robert-mcallister`); Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 22, 2023, `https://www.cedarmemorial.com/Obituary/2023/Apr/Judy-K-McVay-Edgerly/`); Family Confirmation (Dec 2026).
