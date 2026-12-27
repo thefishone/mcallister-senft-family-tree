@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>McAllister – Senft Complete Family Hub (39 Generations · 748–2026)</title>
-  <meta name="description" content="Interactive 39-generation McAllister – Senft family tree (c. 748–2026): 346 verified individuals, verified Half 9th Cousin connection to John Wayne (Marion Robert Morrison), and Magna Carta trail." />
-  <meta property="og:title" content="McAllister – Senft Complete Family Hub (39 Generations · 346 People)" />
-  <meta property="og:description" content="Explore 346 verified family members &amp; ancestors spanning 1,275 years (39 generations back to Charlemagne) — including verified Half 9th Cousin kinship to John Wayne (Marion Robert Morrison), 4 U.S. Presidents, 5 Magna Carta Surety Barons (1215), and expanded Kendall–Knox maternal lines." />
+  <meta name="description" content="Interactive 39-generation McAllister – Senft family tree (c. 748–2026): 349 verified individuals, verified Half 9th Cousin connection to John Wayne (Marion Robert Morrison), and Magna Carta trail." />
+  <meta property="og:title" content="McAllister – Senft Complete Family Hub (39 Generations · 349 People)" />
+  <meta property="og:description" content="Explore 349 verified family members &amp; ancestors spanning 1,275 years (39 generations back to Charlemagne) — including verified Half 9th Cousin kinship to John Wayne (Marion Robert Morrison), 4 U.S. Presidents, 5 Magna Carta Surety Barons (1215), and expanded Kendall–Knox maternal lines." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23244d78'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='18' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com"></script>
@@ -1275,7 +1275,7 @@
     </div>
 
     <footer class="no-print text-center text-xs text-[var(--muted-foreground)] pt-4 pb-6 border-t border-[var(--border)] flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5">
-      <span>McAllister – Senft Complete Family Hub &middot; 346 Verified Individuals across 39 Generations (c. 748 &ndash; 2026)</span>
+      <span>McAllister – Senft Complete Family Hub &middot; 349 Verified Individuals across 39 Generations (c. 748 &ndash; 2026)</span>
       <span>&middot;</span>
       <button type="button" onclick="openStoryBook('mcallister', 0)" class="font-semibold underline text-[var(--link)] hover:opacity-80 cursor-pointer">Book I: McAllister &amp; John Wayne Story</button>
       <span>&middot;</span>
@@ -1318,8 +1318,32 @@
         dates: 'Living · Wife: Denise', places: 'Swisher, Iowa',
         parents: ['robert-george-mcallister', 'judy-kendall'],
         tags: ['Descendant'],
-        bio: 'Son of Robert George McAllister and Judy Kay (Kendall) McVay-Edgerly; husband of Denise.',
-        sources: ['Brosh Chapel Obituary of Robert George McAllister (Feb 2026)', 'Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)']
+        bio: 'Son of Robert George McAllister and Judy Kay (Kendall) McVay-Edgerly; husband of Denise (Cech) McAllister of Swisher, Iowa. Family includes Colby McAllister, Blake Stallman, and Jaden Stallman.',
+        sources: ['Brosh Chapel Obituary of Robert George McAllister (Feb 2026)', 'Cedar Memorial Obituary of Judy K. McVay-Edgerly (Apr 2023)', 'Family Confirmation (Dec 2026)']
+      },
+      {
+        id: 'colby-mcallister', name: 'Colby McAllister', gen: -2, branch: 'Root',
+        dates: 'Living', places: 'Swisher, Iowa',
+        parents: ['jeff-mcallister'],
+        tags: ['Descendant'],
+        bio: 'Son of Jeff and Denise McAllister of Swisher, Iowa; grandson of Robert George McAllister and Judy Kay (Kendall) McVay-Edgerly. Cedar Rapids Prairie baseball player and Probationary Firefighter with the Jefferson Monroe Fire Department (joined 2025).',
+        sources: ['Family Confirmation (Dec 2026)', 'Jefferson Monroe Fire Department Roster — Colby McAllister', 'Perfect Game — Colby McAllister (Swisher, IA)']
+      },
+      {
+        id: 'blake-stallman', name: 'Blake Stallman', gen: -2, branch: 'Root',
+        dates: 'Living', places: 'Swisher / Cedar Rapids, Iowa',
+        parents: ['jeff-mcallister'],
+        tags: ['Descendant'],
+        bio: 'Son of Denise McAllister and stepson of Jeff McAllister of Swisher, Iowa; Cedar Rapids Prairie baseball alum.',
+        sources: ['Family Confirmation (Dec 2026)', 'Perfect Game — Blake Stallman (Prairie)']
+      },
+      {
+        id: 'jaden-stallman', name: 'Jaden Stallman', gen: -2, branch: 'Root',
+        dates: 'Living', places: 'Swisher / Cedar Rapids, Iowa',
+        parents: ['jeff-mcallister'],
+        tags: ['Descendant'],
+        bio: 'Child of Denise McAllister and stepchild of Jeff McAllister of Swisher, Iowa.',
+        sources: ['Family Confirmation (Dec 2026)']
       },
       {
         id: 'stacy-mcallister', name: 'Stacy McAllister', gen: -1, branch: 'Root',
@@ -4329,6 +4353,15 @@
       );
       out = out.replace(/Perfect Game — Clay Koeppen/g, (m) =>
         `<a href="https://www.perfectgame.org/Players/Playerprofile.aspx?ID=1566285" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Jefferson Monroe Fire Department Roster — Colby McAllister/g, (m) =>
+        `<a href="https://www.jmfd.org/volunteers" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Perfect Game — Colby McAllister \(Swisher, IA\)/g, (m) =>
+        `<a href="https://www.perfectgame.org/Events/Tournaments/Teams/Default.aspx?team=458618" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      out = out.replace(/Perfect Game — Blake Stallman \(Prairie\)/g, (m) =>
+        `<a href="https://www.perfectgame.org/Events/Tournaments/Teams/Default.aspx?team=18005" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
       );
       // Linkify Cedar Rapids Gazette & IAGenWeb Linn County primary records for Prusek / McAllister
       out = out.replace(/Cedar Rapids Gazette \(Aug 10, 1932[^)]*\)/g, (m) =>
