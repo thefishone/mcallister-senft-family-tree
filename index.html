@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>McAllister – Senft Expanded Family Tree Explorer (23 Generations)</title>
-  <meta name="description" content="Interactive 23-generation McAllister – Senft family tree (1155–2026): 166 verified individuals, verified Half 9th Cousin connection to John Wayne (Marion Robert Morrison), and Magna Carta trail." />
+  <title>McAllister – Senft Complete Family Hub (39 Generations · 748–2026)</title>
+  <meta name="description" content="Interactive 23-generation McAllister – Senft family tree (1155–2026): 280 verified individuals, verified Half 9th Cousin connection to John Wayne (Marion Robert Morrison), and Magna Carta trail." />
   <meta property="og:title" content="McAllister – Senft Expanded Family Tree (23 Generations + John Wayne Kinship)" />
-  <meta property="og:description" content="Explore 166 verified ancestors spanning 870 years — including verified Half 9th Cousin kinship to John Wayne (Marion Robert Morrison), 3 U.S. Presidents, and Magna Carta Surety Baron Saher de Quincy (1215)." />
+  <meta property="og:description" content="Explore 280 verified ancestors spanning 1,275 years (39 generations back to Charlemagne) — including verified Half 9th Cousin kinship to John Wayne (Marion Robert Morrison), 3 U.S. Presidents, and Magna Carta Surety Baron Saher de Quincy (1215)." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23244d78'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='18' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com"></script>
@@ -153,17 +153,21 @@
         <div class="space-y-1 min-w-0">
           <div class="flex flex-wrap items-center gap-2">
             <span class="pill-primary text-xs font-medium px-2.5 py-0.5 rounded-full">Verified Multi-Generation Pedigree</span>
-            <span class="pill-warning text-xs font-medium px-2.5 py-0.5 rounded-full">Magna Carta Trail (1215)</span>
+            <span class="pill-chart-5 text-xs font-medium px-2.5 py-0.5 rounded-full">Royal Line to Charlemagne (748)</span>
+            <span class="pill-warning text-xs font-medium px-2.5 py-0.5 rounded-full">5 Magna Carta Sureties (1215)</span>
             <span class="pill-chart-4 text-xs font-medium px-2.5 py-0.5 rounded-full">John Wayne (Morrison) Kin</span>
           </div>
           <h1 class="text-xl sm:text-2xl font-bold tracking-tight">McAllister – Senft Expanded Family Tree</h1>
           <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
-            Expanded from 14 people (3 generations) to <strong id="totalCountText" class="text-[var(--foreground)]">95+</strong> verified individuals spanning up to <strong class="text-[var(--foreground)]">23 generations</strong> (1155 – 2026) across Iowa, Colonial New England, New Jersey, Ireland, Scotland, Germany, Bohemia, and England.
+            Expanded from 14 people (3 generations) to <strong id="totalCountText" class="text-[var(--foreground)]">95+</strong> verified individuals spanning up to <strong class="text-[var(--foreground)]">39 generations</strong> (c. 748 – 2026 — back to Charlemagne, Alfred the Great, Rollo &amp; 5 Magna Carta Sureties) across Iowa, Colonial New England, New Jersey, Ireland, Scotland, Germany, Bohemia, and England.
           </p>
         </div>
         <div class="flex flex-wrap gap-2 shrink-0">
-          <button id="btnMagnaCarta" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition cursor-pointer">
-            Trace Magna Carta Path
+          <button id="btnRoyalPath" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition cursor-pointer">
+            Trace to Charlemagne (39 Gen)
+          </button>
+          <button id="btnMagnaCarta" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)] hover:border-[var(--primary)] transition cursor-pointer">
+            Magna Carta Path
           </button>
           <button id="btnJohnWayne" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)] hover:border-[var(--primary)] transition cursor-pointer">
             John Wayne Kinship
@@ -189,13 +193,13 @@
         </div>
         <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg p-3">
           <div class="text-xs text-[var(--muted-foreground)]">Deepest Line</div>
-          <div class="text-xl font-bold tabular-nums mt-0.5">23 Gen</div>
-          <div class="text-xs text-[var(--muted-foreground)]">Back to c. 1155 (England)</div>
+          <div class="text-xl font-bold tabular-nums mt-0.5">39 Gen</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Back to c. 748 (Charlemagne)</div>
         </div>
         <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg p-3">
           <div class="text-xs text-[var(--muted-foreground)]">Famous Kin</div>
-          <div class="text-xl font-bold tabular-nums mt-0.5">John Wayne + 3</div>
-          <div class="text-xs text-[var(--muted-foreground)]">Half 9th Cousin + 3 U.S. Pres.</div>
+          <div class="text-xl font-bold tabular-nums mt-0.5">John Wayne + 4</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Half 9th Cousin + 4 U.S. Pres.</div>
         </div>
         <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg p-3">
           <div class="text-xs text-[var(--muted-foreground)]">Screenshot Fixes</div>
@@ -208,7 +212,7 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 border-t border-[var(--border)]">
         <button type="button" onclick="openStoryBook('mcallister', 0)" class="text-left group flex flex-col sm:flex-row sm:items-center justify-between gap-2 sm:gap-3 rounded-lg bg-[var(--background)] border border-[var(--border)] hover:border-[var(--primary)] px-3.5 py-2.5 transition cursor-pointer">
           <div class="min-w-0 space-y-0.5">
-            <div class="text-[11px] font-bold uppercase tracking-wider text-[var(--primary)]">&#10022; Storybook I &middot; McAllister &amp; John Wayne (1155&ndash;2026)</div>
+            <div class="text-[11px] font-bold uppercase tracking-wider text-[var(--primary)]">&#10022; Storybook I &middot; McAllister, Royal Line &amp; John Wayne (748&ndash;2026)</div>
             <div class="text-sm font-bold text-[var(--foreground)] group-hover:text-[var(--primary)] transition leading-snug">Magna Carta, Libby Prison, and the Duke</div>
             <div class="text-xs text-[var(--muted-foreground)] leading-snug">Saher de Quincy, Sir George Cotton, John Wayne kinship &amp; Hon. John McAllister</div>
           </div>
@@ -231,7 +235,7 @@
       <button data-tab="stories" class="tab-btn px-3.5 py-2.5 text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer transition">&#10022; Family Stories</button>
       <button data-tab="wayne" class="tab-btn px-3.5 py-2.5 text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer transition">John Wayne (Morrison)</button>
       <button data-tab="directory" class="tab-btn px-3.5 py-2.5 text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer transition">Search Directory</button>
-      <button data-tab="timeline" class="tab-btn px-3.5 py-2.5 text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer transition">870-Year Migration</button>
+      <button data-tab="timeline" class="tab-btn px-3.5 py-2.5 text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer transition">1,275-Year Migration</button>
       <button data-tab="audit" class="tab-btn px-3.5 py-2.5 text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer transition">Fixes &amp; Brick Walls</button>
     </nav>
 
@@ -331,7 +335,7 @@
         <section id="tab-timeline" class="tab-panel hidden space-y-3">
           <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4">
             <div>
-              <h2 class="text-base font-semibold">870 Years of Family Migration &amp; History (1155 – 2026)</h2>
+              <h2 class="text-base font-semibold">1,275 Years of Family Migration &amp; History (748 – 2026)</h2>
               <p class="text-xs text-[var(--muted-foreground)] mt-0.5">How eight separate European and Colonial American lines converged in Benton &amp; Linn Counties, Iowa.</p>
             </div>
             <div id="timelineList" class="space-y-4 border-l-2 border-[var(--border)] pl-4 ml-1.5"></div>
@@ -411,7 +415,7 @@
     <section class="relative overflow-hidden rounded-2xl bg-[var(--card)] border border-[var(--border)] p-6 sm:p-10">
       <div class="flex flex-wrap items-center gap-2 mb-4">
         <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-[var(--primary)]/15 text-[var(--primary)] border border-[var(--primary)]/25">
-          870 Years &middot; Runnymede, Colonial New England &amp; Palo, Iowa
+          1,275 Years &middot; Charlemagne, Runnymede, Colonial New England &amp; Palo, Iowa
         </span>
         <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-[var(--background)] text-[var(--muted-foreground)] border border-[var(--border)]">
           The Paternal Line of Robert Franklin McAllister
@@ -429,8 +433,8 @@
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6 pt-6 border-t border-[var(--border)]">
         <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3">
           <div class="text-xs text-[var(--muted-foreground)] font-medium">Span of Story</div>
-          <div class="text-base font-bold serif-display mt-0.5">1155 &ndash; 2026</div>
-          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">23 verified generations</div>
+          <div class="text-base font-bold serif-display mt-0.5">748 &ndash; 2026</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">39 verified generations</div>
         </div>
         <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3">
           <div class="text-xs text-[var(--muted-foreground)] font-medium">Old-World Roots</div>
@@ -440,7 +444,7 @@
         <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3">
           <div class="text-xs text-[var(--muted-foreground)] font-medium">Verified Kinship</div>
           <div class="text-base font-bold serif-display mt-0.5">John Wayne + 3</div>
-          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Half 9th Cousin + 3 U.S. Pres.</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Half 9th Cousin + 4 U.S. Pres.</div>
         </div>
         <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3">
           <div class="text-xs text-[var(--muted-foreground)] font-medium">Historical Standard</div>
@@ -540,6 +544,11 @@
         <p class="drop-cap">Every line in genealogy eventually hits fog&mdash;unless one of your colonial ancestors happens to be a verified <strong>Magna Carta Gateway Ancestor</strong>. Through great-grandmother <strong>Orissa Effigene Hutchins</strong> (1846&ndash;1937), the McAllister tree climbs straight back through Norwich, Connecticut founders <strong>Elizabeth &ldquo;Betsey&rdquo; Griswold</strong> and <strong>Elizabeth Abell</strong> to <strong>Robert Abell</strong> (c. 1605&ndash;1663), a Puritan settler of Rehoboth, Plymouth Colony whose mother, <strong>Frances Cotton</strong>, belonged to one of Tudor England&rsquo;s most prominent court families.</p>
         <p>Frances Cotton&rsquo;s grandfather, <strong>Sir George Cotton</strong> (c. 1495&ndash;1545), served inside the inner circle of <strong>King Henry VIII</strong> as Esquire of the Body, guarded the households of the future Queens <strong>Mary I</strong> and <strong>Elizabeth I</strong>, became <strong>Vice-Chamberlain to the future King Edward VI</strong>, was knighted in 1542, and was granted the great Cheshire estate of <strong>Combermere Abbey</strong> after the Dissolution of the Monasteries. Behind Sir George&rsquo;s mother, <strong>Cecily Mainwaring</strong>, stood <strong>Sir John Sutton, K.G., 1st Baron Dudley</strong> (Knight of the Garter and veteran of the Hundred Years&rsquo; War and Wars of the Roses), the medieval <strong>Barons Berkeley</strong> of Berkeley Castle, and&mdash;at Generation 23&mdash;<strong>Saher de Quincy, 1st Earl of Winchester</strong> (c. 1155&ndash;1219), one of the twenty-five Magna Carta Surety Barons elected at Runnymede in June 1215 to hold King John to the rule of law before dying on the Fifth Crusade at Damietta, Egypt.</p>
       </div>
+      <div class="rounded-xl bg-[var(--background)] border-l-4 border-[var(--chart-5)] p-4 sm:p-5 space-y-2">
+        <div class="text-xs font-bold uppercase tracking-wider text-[var(--chart-5)]">Expanded Verified Royal &amp; Magna Carta Discovery (39 Generations &middot; 748&ndash;2026)</div>
+        <p class="text-sm text-[var(--foreground)] leading-relaxed m-0">Tracing <strong>Frances Cotton&rsquo;s</strong> mother, <strong>Mary Mainwaring</strong> (via Sir Henry Vernon, John Talbot 2nd Earl of Shrewsbury, the Earls of Ormond, and Humphrey de Bohun &amp; Princess Elizabeth of Rhuddlan), unlocks a direct peer-reviewed descent from <strong>King Edward I &amp; Queen Eleanor of Castile</strong>, <strong>St. Ferdinand III of Castile</strong>, <strong>King John</strong> (who sealed Magna Carta), <strong>King Henry II &amp; Eleanor of Aquitaine</strong>, <strong>William the Conqueror</strong> (1066), <strong>Rollo the Viking</strong> (911), <strong>King Malcolm III &amp; St. Margaret of Scotland</strong>, <strong>King Alfred the Great</strong> (849&ndash;899), <strong>Hugh Capet</strong>, and at Generation 39, <strong>Charlemagne</strong> (c. 748&ndash;814)&mdash;plus <strong>five Magna Carta Surety Barons</strong> (Saher de Quincy, Henry de Bohun, John de Lacy, Gilbert de Clare, and Richard de Clare) and a shared Sutton-Dudley cousin line with <strong>George Washington</strong>!</p>
+      </div>
+
 
       <!-- INTERACTIVE 870-YEAR LINEAGE ERA EXPLORER -->
       <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-5 space-y-4">
@@ -1264,7 +1273,7 @@
     </div>
 
     <footer class="no-print text-center text-xs text-[var(--muted-foreground)] pt-4 pb-6 border-t border-[var(--border)] flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5">
-      <span>McAllister – Senft Complete Family Hub &middot; 166 Verified Individuals across 23 Generations (c. 1155 &ndash; 2026)</span>
+      <span>McAllister – Senft Complete Family Hub &middot; 280 Verified Individuals across 39 Generations (c. 748 &ndash; 2026)</span>
       <span>&middot;</span>
       <button type="button" onclick="openStoryBook('mcallister', 0)" class="font-semibold underline text-[var(--link)] hover:opacity-80 cursor-pointer">Book I: McAllister &amp; John Wayne Story</button>
       <span>&middot;</span>
@@ -1763,7 +1772,7 @@
       {
         id: 'daniel-hyde', name: 'Capt. Daniel Hyde', gen: 7, branch: 'Hyde-Hurlbut',
         dates: 'Mar 31, 1700 – 1771', places: 'Fairfield / Stratford, Fairfield Co., CT',
-        parents: [], spouse: 'deborah-perry',
+        parents: ['john-hyde-fairfield', 'rachel-rumsey'], spouse: 'deborah-perry',
         tags: [],
         bio: 'Baptized Apr 5, 1700 in Fairfield, CT; married Deborah Perry Oct 29, 1724 in Fairfield. Father of Nehemiah Hyde (1725–1808).',
         sources: ['WikiTree Hyde-2050', 'Jacobus, Families of Old Fairfield Vol. 1']
@@ -1771,7 +1780,7 @@
       {
         id: 'deborah-perry', name: 'Deborah Perry', gen: 7, branch: 'Hyde-Hurlbut',
         dates: 'Mar 29, 1697 – Feb 17, 1754', places: 'Stratford / Huntington (Shelton), Fairfield Co., CT',
-        parents: [], spouse: 'daniel-hyde',
+        parents: ['arthur-perry-jr', 'anna-judson'], spouse: 'daniel-hyde',
         tags: [],
         bio: 'Born in Stratford, CT; married Capt. Daniel Hyde Oct 29, 1724. Buried Huntington Burial Grounds, Shelton, CT.',
         sources: ['WikiTree Perry-6859', 'Orcutt, History of Old Stratford Vol. 2']
@@ -2209,7 +2218,7 @@
       {
         id: 'susanna-capen', name: 'Susanna Capen', gen: 10, branch: 'Griswold-Abell',
         dates: 'abt. Apr 11, 1602 – Nov 13, 1666', places: 'Dorchester, Dorset, England → Windsor, CT',
-        parents: [], spouse: 'william-rockwell',
+        parents: ['bernard-capen', 'joan-purchase'], spouse: 'william-rockwell',
         tags: ['Great Migration'],
         bio: 'Married William Rockwell in Dorchester, Dorset, England; sailed to New England in 1630.',
         sources: ['WikiTree Huntington-426']
@@ -2273,7 +2282,7 @@
       {
         id: 'elizabeth-birchard', name: 'Elizabeth Birchard', gen: 10, branch: 'Griswold-Abell',
         dates: '1621 – Feb 28, 1699', places: 'England → Saybrook & Norwich, CT',
-        parents: [], spouse: 'thomas-bliss-jr',
+        parents: ['thomas-birchard', 'mary-robinson'], spouse: 'thomas-bliss-jr',
         tags: [],
         bio: 'Wife of Norwich founder Thomas Bliss Jr.',
         sources: ['WikiTree Bliss-2']
@@ -2419,7 +2428,7 @@
       {
         id: 'george-abell', name: 'George Abell, Gent.', gen: 11, branch: 'Griswold-Abell',
         dates: 'abt. 1561 – Sep 1630', places: 'Stapenhill, Derbyshire & Hemington, Leicestershire, England',
-        parents: [], spouse: 'frances-cotton',
+        parents: ['robert-abell-stapenhill'], spouse: 'frances-cotton',
         tags: ['Tudor / Peerage'],
         bio: 'Son of Robert Abell of Stapenhill, Derbyshire. Educated at Brasenose College, Oxford (1578) and admitted to the Inner Temple (1581). Married Frances Cotton May 1, 1599 at Wrenbury, Cheshire.',
         sources: ['WikiTree Abell-4', 'UK National Archives PROB 11/159/158']
@@ -2587,7 +2596,7 @@
       {
         id: 'elizabeth-vernon', name: 'Elizabeth Vernon', gen: 15, branch: 'Griswold-Abell',
         dates: 'abt. 1480 – Mar 29, 1563', places: 'Haddon Hall, Derbyshire → Moreton Corbet, Shropshire',
-        parents: [], spouse: 'robert-corbet',
+        parents: ['henry-vernon', 'anne-talbot'], spouse: 'robert-corbet',
         tags: ['Tudor / Peerage'],
         bio: 'Daughter of Sir Henry Vernon of Haddon Hall and Anne Talbot (daughter of John Talbot, 2nd Earl of Shrewsbury & Elizabeth Butler — opening a secondary noble descent from the Earls of Ormond and Plantagenet royalty).',
         sources: ['WikiTree Vernon-10', 'WikiTree Cotton-12']
@@ -2597,7 +2606,7 @@
       {
         id: 'john-sutton-kg', name: 'Sir John Sutton, K.G., 1st Baron Dudley', gen: 16, branch: 'Griswold-Abell',
         dates: 'Dec 25, 1400 – 1487', places: 'Barton-under-Needwood / Stafford, Staffordshire, England',
-        parents: [], spouse: 'elizabeth-berkeley',
+        parents: ['john-sutton-v', 'constance-blount'], spouse: 'elizabeth-berkeley',
         tags: ['Tudor / Peerage'],
         bio: 'Knight of the Garter, 1st Baron Dudley, Lord Lieutenant of Ireland; soldier and diplomat during the Hundred Years\' War and Wars of the Roses. Married Elizabeth de Berkeley after Mar 1420.',
         sources: ['WikiTree Sutton-26']
@@ -2645,7 +2654,7 @@
       {
         id: 'margery-de-quincy', name: 'Margery de Quincy', gen: 21, branch: 'Griswold-Abell',
         dates: 'c. 1218 – bef. Mar 12, 1280/81', places: 'England',
-        parents: ['roger-de-quincy'],
+        parents: ['roger-de-quincy', 'helen-of-galloway'],
         tags: ['Magna Carta', 'Tudor / Peerage'],
         bio: 'Eldest daughter and co-heiress of Roger de Quincy, 2nd Earl of Winchester; married William de Ferrers, 5th Earl of Derby.',
         sources: ['WikiTree Cotton-12']
@@ -2653,7 +2662,7 @@
       {
         id: 'roger-de-quincy', name: 'Roger de Quincy, 2nd Earl of Winchester', gen: 22, branch: 'Griswold-Abell',
         dates: 'c. 1195 – Apr 25, 1264', places: 'Winchester / Groby, Leicestershire, England',
-        parents: ['saher-de-quincy'],
+        parents: ['saher-de-quincy', 'margaret-de-beaumont'],
         tags: ['Magna Carta', 'Tudor / Peerage'],
         bio: '2nd Earl of Winchester and Constable of Scotland (in right of his wife Helen of Galloway). Son of Magna Carta Surety Baron Saher de Quincy.',
         sources: ['WikiTree Cotton-12', 'Douglas Richardson, Magna Carta Ancestry']
@@ -2661,15 +2670,963 @@
       {
         id: 'saher-de-quincy', name: 'Saher de Quincy, 1st Earl of Winchester', gen: 23, branch: 'Griswold-Abell',
         dates: 'c. 1155 – Nov 3, 1219', places: 'England → Died at Damietta, Egypt (Fifth Crusade)',
-        parents: [],
+        parents: ['robert-de-quincy', 'orabilis-of-leuchars'],
         tags: ['Magna Carta', 'Tudor / Peerage'],
         bio: 'Magna Carta Surety Baron (1215) — one of the 25 barons elected at Runnymede to guarantee King John\'s adherence to Magna Carta. Created 1st Earl of Winchester (1207); died in Egypt during the Fifth Crusade in 1219.',
         sources: ['WikiTree Cotton-12', 'Douglas Richardson, Magna Carta Ancestry Vol. I, pp. 1–2 (ABELL)']
+      },
+
+      // =========================================================================
+      // EXPANDED COLONIAL NEW ENGLAND FOUNDERS (BIRCHARD, CAPEN, HYDE, PERRY)
+      // =========================================================================
+      {
+        id: 'john-hyde-fairfield', name: 'John Hyde', gen: 8, branch: 'Hyde-Hurlbut',
+        dates: 'May 1, 1668 – Nov 6, 1744', places: 'Fairfield, Connecticut Colony',
+        parents: ['humphrey-hyde'], spouse: 'rachel-rumsey',
+        tags: ['Great Migration'],
+        bio: 'Father of Capt. Daniel Hyde (1700–1771) of Greenfield Hill, Fairfield, Connecticut. Married Rachel Rumsey.',
+        sources: ['WikiTree Hyde-2050', 'Jacobus, Families of Old Fairfield Vol. 1']
+      },
+      {
+        id: 'rachel-rumsey', name: 'Rachel Rumsey', gen: 8, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1671 – Jun 14, 1738', places: 'Fairfield, Connecticut Colony',
+        parents: ['robert-rumsey-sr'], spouse: 'john-hyde-fairfield',
+        tags: [],
+        bio: 'Daughter of Robert Rumsey Sr. of Fairfield, Connecticut; married John Hyde and mother of Capt. Daniel Hyde.',
+        sources: ['WikiTree Hyde-2050', 'WikiTree Hyde-2449', 'Jacobus, Families of Old Fairfield Vol. 1']
+      },
+      {
+        id: 'humphrey-hyde', name: 'Humphrey Hyde', gen: 9, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1620 – bef. Nov 1684', places: 'England → Fairfield, Connecticut',
+        parents: [],
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Early colonial settler of Windsor and Fairfield, Connecticut; father of John Hyde (1668–1744).',
+        sources: ['Jacobus, Families of Old Fairfield Vol. 1', 'WikiTree Hyde-2050']
+      },
+      {
+        id: 'robert-rumsey-sr', name: 'Robert Rumsey Sr.', gen: 9, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1640 – 1712', places: 'Fairfield, Connecticut Colony',
+        parents: [],
+        tags: ['Immigrant'],
+        bio: 'Early settler of Fairfield, Connecticut; father of Rachel (Rumsey) Hyde.',
+        sources: ['WikiTree Hyde-2449', 'Jacobus, Families of Old Fairfield Vol. 1']
+      },
+      {
+        id: 'arthur-perry-jr', name: 'Arthur Perry Jr.', gen: 8, branch: 'Hyde-Hurlbut',
+        dates: 'Jul 27, 1651 – bef. 1709', places: 'Boston, MA → Stratford, Connecticut',
+        parents: [], spouse: 'anna-judson',
+        tags: [],
+        bio: 'Settled in Stratford, Fairfield County, Connecticut; married Anna Judson; father of Deborah (Perry) Hyde.',
+        sources: ['WikiTree Perry-6859', 'Jacobus, Families of Old Fairfield Vol. 1, pp. 277, 475']
+      },
+      {
+        id: 'anna-judson', name: 'Anna Judson', gen: 8, branch: 'Hyde-Hurlbut',
+        dates: 'abt. 1656 – Deceased', places: 'Stratford, Fairfield Co., Connecticut',
+        parents: [], spouse: 'arthur-perry-jr',
+        tags: [],
+        bio: 'Wife of Arthur Perry Jr. and mother of Deborah (Perry) Hyde (1697–1754) of Stratford and Huntington, Connecticut.',
+        sources: ['WikiTree Perry-6859', 'Orcutt, History of Old Town of Stratford Vol. 2, p. 976']
+      },
+      {
+        id: 'thomas-birchard', name: 'Thomas Birchard (Byrcharde)', gen: 11, branch: 'Griswold-Abell',
+        dates: 'bapt. Oct 12, 1595 – 1683/84', places: 'Fairstead, Essex, England → Hartford, Saybrook, Martha\'s Vineyard & Norwich, CT',
+        parents: [], spouse: 'mary-robinson',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Sailed from London on the ship Truelove (Sep 19, 1635) with wife Mary and 6 children. Original Hartford settler, Deputy to the Connecticut General Court from Saybrook (1650–51), Town Clerk of Edgartown (Martha\'s Vineyard), and died in Norwich, CT (will proved Sep 16, 1684).',
+        sources: ['WikiTree Byrcharde-3', 'WikiTree Birchard-5', 'Great Migration Begins']
+      },
+      {
+        id: 'mary-robinson', name: 'Mary Robinson', gen: 11, branch: 'Griswold-Abell',
+        dates: 'abt. 1597 – Mar 1655', places: 'Essex, England → Saybrook / Martha\'s Vineyard',
+        parents: ['henry-robinson', 'elizabeth-orvice'], spouse: 'thomas-birchard',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Daughter of Rev. Henry Robinson and Elizabeth Orvice; married Thomas Birchard Oct 23, 1620 at Fairstead, Essex, and sailed on the Truelove in 1635.',
+        sources: ['WikiTree Byrcharde-3', 'WikiTree Birchard-5']
+      },
+      {
+        id: 'henry-robinson', name: 'Rev. Henry Robinson', gen: 12, branch: 'Griswold-Abell',
+        dates: '16th–17th Century', places: 'Essex, England',
+        parents: [], spouse: 'elizabeth-orvice',
+        tags: [],
+        bio: 'English clergyman; father of Mary (Robinson) Birchard who sailed to New England on the Truelove in 1635.',
+        sources: ['WikiTree Byrcharde-3']
+      },
+      {
+        id: 'elizabeth-orvice', name: 'Elizabeth Orvice', gen: 12, branch: 'Griswold-Abell',
+        dates: '16th–17th Century', places: 'Essex, England',
+        parents: [], spouse: 'henry-robinson',
+        tags: [],
+        bio: 'Wife of Rev. Henry Robinson and mother of Great Migration immigrant Mary (Robinson) Birchard.',
+        sources: ['WikiTree Byrcharde-3']
+      },
+      {
+        id: 'bernard-capen', name: 'Bernard Capen', gen: 11, branch: 'Griswold-Abell',
+        dates: 'abt. 1562 – Nov 8, 1638', places: 'Dorchester, Dorset, England → Dorchester, Massachusetts',
+        parents: [], spouse: 'joan-purchase',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Shoemaker of Holy Trinity parish, Dorchester, Dorset who sailed from Weymouth to Boston in July 1633 (three years after his daughter Susanna and son-in-law William Rockwell sailed on the Mary & John). Early founder of Dorchester, MA; buried in North Dorchester Cemetery.',
+        sources: ['WikiTree Capen-106', 'Great Migration Begins, pp. 309']
+      },
+      {
+        id: 'joan-purchase', name: 'Joan Purchase', gen: 11, branch: 'Griswold-Abell',
+        dates: 'abt. 1578 – Mar 25/26, 1653', places: 'Dorchester, Dorset, England → Dorchester, Massachusetts',
+        parents: ['oliver-purchase'], spouse: 'bernard-capen',
+        tags: ['Immigrant', 'Great Migration'],
+        bio: 'Daughter of Oliver Purchase per the Capen Family Bible; married Bernard Capen May 31, 1596; sailed to New England in 1633 and joined Second Church of Dorchester.',
+        sources: ['WikiTree Purchase-19', 'NEHGR Vol. 2, p. 80 (Capen Family Record)']
+      },
+      {
+        id: 'oliver-purchase', name: 'Oliver Purchase', gen: 12, branch: 'Griswold-Abell',
+        dates: 'abt. 1552 – 1633', places: 'Dorchester, Dorset, England',
+        parents: [],
+        tags: [],
+        bio: 'Named in the Capen Family Bible as father of Joan (Purchase) Capen (abt. 1578–1653) and Aquila Purchase.',
+        sources: ['WikiTree Purchase-19', 'WikiTree Capen-432']
+      },
+      {
+        id: 'robert-abell-stapenhill', name: 'Robert Abell of Stapenhill', gen: 12, branch: 'Griswold-Abell',
+        dates: 'abt. 1530 – bef. 1588', places: 'Stapenhill, Derbyshire, England',
+        parents: [],
+        tags: ['Tudor / Peerage'],
+        bio: 'Father of George Abell, Gent. (Oxford & Inner Temple) and grandfather of Magna Carta Gateway Ancestor Robert Abell of Rehoboth, MA.',
+        sources: ['WikiTree Abell-9', 'Richardson, Magna Carta Ancestry Vol. I, p. 1']
+      },
+
+      // =========================================================================
+      // SUTTON / BLOUNT / STAFFORD / CLARE LINE (MAGNA CARTA SURETIES #3, #4, #5 + GEORGE WASHINGTON KIN!)
+      // =========================================================================
+      {
+        id: 'john-sutton-v', name: 'Sir John Sutton V of Dudley Castle', gen: 17, branch: 'Griswold-Abell',
+        dates: 'abt. 1380 – Aug 29, 1406', places: 'Coleshill, Warwickshire → Dudley Castle, Staffordshire',
+        parents: ['john-sutton-iv', 'alice-le-despenser'], spouse: 'constance-blount',
+        tags: ['Tudor / Peerage', 'Magna Carta'],
+        bio: 'Lord of Dudley Castle, Sedgley, Kingswinford, and Himley. Father of Sir John Sutton, K.G., 1st Baron Dudley.',
+        sources: ['WikiTree Sutton-420', 'Richardson, Royal Ancestry Vol. V, p. 102']
+      },
+      {
+        id: 'constance-blount', name: 'Constance Blount', gen: 17, branch: 'Griswold-Abell',
+        dates: 'abt. 1380 – aft. 1432', places: 'Barton Blount, Derbyshire → Staffordshire',
+        parents: ['walter-blount', 'sancha-de-ayala'], spouse: 'john-sutton-v',
+        tags: ['Tudor / Peerage'],
+        bio: 'Daughter of Sir Walter Blount and Sancha de Ayala of Toledo, Castile; married Sir John Sutton V and brought Castilian noble blood into the Sutton-Dudley line.',
+        sources: ['WikiTree Sutton-420', 'Richardson, Royal Ancestry Vol. V']
+      },
+      {
+        id: 'john-sutton-iv', name: 'Sir John Sutton IV of Dudley Castle', gen: 18, branch: 'Griswold-Abell',
+        dates: 'Dec 6, 1361 – Mar 10, 1396', places: 'Dudley Castle, Staffordshire, England',
+        parents: ['john-sutton-iii', 'katherine-de-stafford'], spouse: 'alice-le-despenser',
+        tags: ['Tudor / Peerage', 'Magna Carta'],
+        bio: 'Baron of Dudley Castle; son of Sir John Sutton III and Katherine de Stafford.',
+        sources: ['WikiTree Sutton-420', 'Richardson, Royal Ancestry Vol. V']
+      },
+      {
+        id: 'alice-le-despenser', name: 'Alice le Despenser', gen: 18, branch: 'Griswold-Abell',
+        dates: '14th Century – 1392', places: 'England',
+        parents: [], spouse: 'john-sutton-iv',
+        tags: ['Tudor / Peerage'],
+        bio: 'Wife of Sir John Sutton IV of Dudley Castle.',
+        sources: ['WikiTree Sutton-420', 'Douglas Richardson (2008)']
+      },
+      {
+        id: 'walter-blount', name: 'Sir Walter Blount (Battle of Shrewsbury)', gen: 18, branch: 'Griswold-Abell',
+        dates: 'abt. 1348 – Jul 21, 1403', places: 'Barton Blount, Derbyshire → Slain at Battle of Shrewsbury',
+        parents: [], spouse: 'sancha-de-ayala',
+        tags: ['Tudor / Peerage'],
+        bio: 'Standard-bearer and loyal knight of King Henry IV; slain at the Battle of Shrewsbury (July 21, 1403) wearing the King\'s surcoat as a decoy—a heroic moment immortalized in Shakespeare\'s Henry IV, Part 1.',
+        sources: ['WikiTree Sutton-420', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'sancha-de-ayala', name: 'Sancha de Ayala', gen: 18, branch: 'Griswold-Abell',
+        dates: 'abt. 1360 – 1418', places: 'Toledo, Castile (Spain) → England',
+        parents: [], spouse: 'walter-blount',
+        tags: ['Tudor / Peerage'],
+        bio: 'Daughter of Diego Gómez de Toledo (Alcalde of Toledo) and Inés de Ayala; came to England in the household of Constance of Castile (wife of John of Gaunt) and married Sir Walter Blount.',
+        sources: ['WikiTree Sutton-420', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'john-sutton-iii', name: 'Sir John Sutton III of Dudley', gen: 19, branch: 'Griswold-Abell',
+        dates: 'abt. 1339 – abt. 1370', places: 'Dudley, Staffordshire, England',
+        parents: [], spouse: 'katherine-de-stafford',
+        tags: ['Tudor / Peerage', 'Magna Carta', 'Presidential Kin'],
+        bio: 'Married Katherine de Stafford on Christmas Day 1357. Through this Sutton–Dudley line (via Margaret Sutton → Butler → Lawrence Washington), your tree shares direct noble ancestry with 1st U.S. President George Washington!',
+        sources: ['WikiTree Sutton-420', 'WikiTree Audley-130', 'Richardson, Royal Ancestry Vol. V']
+      },
+      {
+        id: 'katherine-de-stafford', name: 'Katherine de Stafford', gen: 19, branch: 'Griswold-Abell',
+        dates: 'abt. 1340 – Dec 1361', places: 'Staffordshire, England',
+        parents: ['ralph-de-stafford', 'margaret-de-audley'], spouse: 'john-sutton-iii',
+        tags: ['Tudor / Peerage', 'Magna Carta', 'Presidential Kin'],
+        bio: 'Youngest daughter of Founding Knight of the Garter Ralph de Stafford, 1st Earl of Stafford, and Margaret de Audley; married Sir John Sutton III on Dec 25, 1357.',
+        sources: ['WikiTree Audley-130', 'Richardson, Royal Ancestry Vol. V, p. 11 STAFFORD']
+      },
+      {
+        id: 'ralph-de-stafford', name: 'Ralph de Stafford, K.G., 1st Earl of Stafford', gen: 20, branch: 'Griswold-Abell',
+        dates: 'Sep 24, 1301 – Aug 31, 1372', places: 'Staffordshire → Buried Tonbridge Priory, Kent',
+        parents: [], spouse: 'margaret-de-audley',
+        tags: ['Tudor / Peerage', 'Magna Carta'],
+        bio: 'One of the original 26 Founding Knights of the Order of the Garter (1348), veteran of the Battle of Crécy (1346), and Seneschal of Aquitaine.',
+        sources: ['WikiTree Audley-130', 'Richardson, Royal Ancestry Vol. V']
+      },
+      {
+        id: 'margaret-de-audley', name: 'Margaret de Audley, Baroness Audley', gen: 20, branch: 'Griswold-Abell',
+        dates: 'abt. 1322 – Sep 7, 1349', places: 'Staffordshire / Kent (died during the Black Death)',
+        parents: ['hugh-de-audley', 'margaret-de-clare'], spouse: 'ralph-de-stafford',
+        tags: ['Tudor / Peerage', 'Magna Carta', 'Royal Ancestry'],
+        bio: 'Sole heiress of Hugh de Audley, Earl of Gloucester, and Margaret de Clare (granddaughter of King Edward I). Verified WikiTree Magna Carta trail connecting to Sureties John de Lacy, Gilbert de Clare, and Richard de Clare.',
+        sources: ['WikiTree Audley-130', 'Richardson, Royal Ancestry Vol. V']
+      },
+      {
+        id: 'hugh-de-audley', name: 'Hugh de Audley, 1st Earl of Gloucester', gen: 21, branch: 'Griswold-Abell',
+        dates: 'abt. 1291 – Nov 10, 1347', places: 'Staffordshire → Buried Tonbridge Priory, Kent',
+        parents: [], spouse: 'margaret-de-clare',
+        tags: ['Tudor / Peerage', 'Magna Carta'],
+        bio: 'Captured at Boroughbridge (1322), escaped Nottingham Castle (1325), later created Earl of Gloucester by King Edward III (1337).',
+        sources: ['WikiTree Audley-130', 'Complete Peerage Vol. I']
+      },
+      {
+        id: 'margaret-de-clare', name: 'Margaret de Clare, Countess of Gloucester', gen: 21, branch: 'Griswold-Abell',
+        dates: 'abt. 1293 – Apr 9, 1342', places: 'England → Buried Tonbridge Priory, Kent',
+        parents: ['gilbert-de-clare-7th', 'joan-of-acre'], spouse: 'hugh-de-audley',
+        tags: ['Tudor / Peerage', 'Magna Carta', 'Royal Ancestry'],
+        bio: 'Granddaughter of King Edward I of England and Queen Eleanor of Castile; co-heiress of the vast Clare estates after her brother fell at Bannockburn.',
+        sources: ['WikiTree Audley-130', 'Richardson, Magna Carta Ancestry']
+      },
+      {
+        id: 'gilbert-de-clare-7th', name: 'Gilbert de Clare, 7th Earl of Gloucester ("The Red Earl")', gen: 22, branch: 'Griswold-Abell',
+        dates: 'Sep 2, 1243 – Dec 7, 1295', places: 'Christchurch, Hampshire → Monmouth Castle, Wales',
+        parents: ['richard-de-clare-6th', 'maud-de-lacy'], spouse: 'joan-of-acre',
+        tags: ['Tudor / Peerage', 'Magna Carta'],
+        bio: 'Known as "The Red Earl", the most powerful English nobleman of his generation; married King Edward I\'s daughter Princess Joan of Acre at Westminster Abbey (1290).',
+        sources: ['WikiTree Audley-130', 'Richardson, Magna Carta Ancestry']
+      },
+      {
+        id: 'joan-of-acre', name: 'Princess Joan of Acre (Joan Plantagenet)', gen: 22, branch: 'Griswold-Abell',
+        dates: '1272 – Apr 23, 1307', places: 'Born at Acre (Ninth Crusade) → Clare, Suffolk, England',
+        parents: ['king-edward-i', 'eleanor-of-castile'], spouse: 'gilbert-de-clare-7th',
+        tags: ['Royal Ancestry'],
+        bio: 'Daughter of King Edward I of England and Queen Eleanor of Castile, born in the Holy Land during the Ninth Crusade at Acre.',
+        sources: ['Richardson, Royal Ancestry', 'Complete Peerage']
+      },
+      {
+        id: 'richard-de-clare-6th', name: 'Richard de Clare, 6th Earl of Gloucester', gen: 23, branch: 'Griswold-Abell',
+        dates: 'Aug 4, 1222 – Jul 15, 1262', places: 'England → Buried Tewkesbury Abbey',
+        parents: ['gilbert-de-clare-surety', 'isabel-marshal'], spouse: 'maud-de-lacy',
+        tags: ['Tudor / Peerage', 'Magna Carta'],
+        bio: 'Son of Magna Carta Surety Gilbert de Clare and Isabel Marshal (daughter of William Marshal); married Maud de Lacy, daughter of Magna Carta Surety John de Lacy.',
+        sources: ['Richardson, Magna Carta Ancestry', 'WikiTree Audley-130']
+      },
+      {
+        id: 'maud-de-lacy', name: 'Maud de Lacy, Countess of Gloucester', gen: 23, branch: 'Griswold-Abell',
+        dates: 'abt. 1223 – bef. Mar 10, 1289', places: 'England',
+        parents: ['john-de-lacy-surety'], spouse: 'richard-de-clare-6th',
+        tags: ['Tudor / Peerage', 'Magna Carta'],
+        bio: 'Daughter of Magna Carta Surety Baron John de Lacy, 2nd Earl of Lincoln, and Margaret de Quincy.',
+        sources: ['Richardson, Magna Carta Ancestry', 'WikiTree Audley-130']
+      },
+      {
+        id: 'john-de-lacy-surety', name: 'John de Lacy, 2nd Earl of Lincoln (Magna Carta Surety)', gen: 24, branch: 'Griswold-Abell',
+        dates: 'abt. 1192 – Jul 22, 1240', places: 'Pontefract, Yorkshire → Stanlaw Abbey',
+        parents: [],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Magna Carta Surety Baron #3 (1215) in your verified tree! Constable of Chester, Crusader at Damietta (Fifth Crusade), and Earl of Lincoln.',
+        sources: ['Richardson, Magna Carta Ancestry', 'WikiTree Audley-130']
+      },
+      {
+        id: 'gilbert-de-clare-surety', name: 'Gilbert de Clare, 5th Earl of Gloucester (Magna Carta Surety)', gen: 24, branch: 'Griswold-Abell',
+        dates: 'abt. 1180 – Oct 25, 1230', places: 'Hertford → Penrose, Brittany → Buried Tewkesbury Abbey',
+        parents: ['richard-de-clare-surety'], spouse: 'isabel-marshal',
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Magna Carta Surety Baron #4 (1215) in your verified tree — serving at Runnymede alongside his own father, Richard de Clare!',
+        sources: ['Richardson, Magna Carta Ancestry', 'WikiTree Audley-130']
+      },
+      {
+        id: 'isabel-marshal', name: 'Isabel Marshal', gen: 24, branch: 'Griswold-Abell',
+        dates: 'Oct 9, 1200 – Jan 17, 1240', places: 'Pembroke Castle, Wales → Berkhamsted, England',
+        parents: ['william-marshal'], spouse: 'gilbert-de-clare-surety',
+        tags: ['Tudor / Peerage', 'Magna Carta'],
+        bio: 'Daughter of William Marshal, 1st Earl of Pembroke ("The Greatest Knight"). Later married Richard, Earl of Cornwall (son of King John).',
+        sources: ['Richardson, Magna Carta Ancestry', 'Complete Peerage']
+      },
+      {
+        id: 'richard-de-clare-surety', name: 'Richard de Clare, 4th Earl of Hertford (Magna Carta Surety)', gen: 25, branch: 'Griswold-Abell',
+        dates: 'abt. 1153 – Nov 1217', places: 'Tonbridge, Kent → Buried Tonbridge Priory',
+        parents: [],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Magna Carta Surety Baron #5 (1215) in your verified tree! Leader of the baronial opposition to King John at Runnymede alongside his son Gilbert.',
+        sources: ['Richardson, Magna Carta Ancestry', 'WikiTree Audley-130']
+      },
+      {
+        id: 'william-marshal', name: 'William Marshal, 1st Earl of Pembroke ("The Greatest Knight")', gen: 25, branch: 'Griswold-Abell',
+        dates: 'abt. 1146 – May 14, 1219', places: 'England → Buried Temple Church, London',
+        parents: [],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Celebrated by Archbishop Stephen Langton as "the best knight that ever lived." Served five English kings, helped negotiate Magna Carta at Runnymede (1215), and served as Regent of England for young King Henry III.',
+        sources: ['Richardson, Royal Ancestry', 'Complete Peerage']
+      },
+
+      // =========================================================================
+      // QUINCY / BEAUMONT / GALLOWAY / VERMANDOIS EXPANSION (GEN 22–28)
+      // =========================================================================
+      {
+        id: 'helen-of-galloway', name: 'Helen of Galloway, Countess of Winchester', gen: 22, branch: 'Griswold-Abell',
+        dates: 'abt. 1207 – Nov 21, 1245', places: 'Galloway, Scotland → Brackley, England',
+        parents: ['alan-of-galloway'], spouse: 'roger-de-quincy',
+        tags: ['Tudor / Peerage', 'Magna Carta'],
+        bio: 'Eldest daughter and co-heiress of Alan, Lord of Galloway (Constable of Scotland) by his 1st wife (a daughter of Roger de Lacy); 1st wife of Roger de Quincy, 2nd Earl of Winchester.',
+        sources: ['Richardson, Royal Ancestry Vol. IV, p. 446', 'FMG Medieval Lands']
+      },
+      {
+        id: 'alan-of-galloway', name: 'Alan, Lord of Galloway (Constable of Scotland)', gen: 23, branch: 'Griswold-Abell',
+        dates: 'abt. 1175 – 1234', places: 'Galloway, Scotland → Buried Dundrennan Abbey',
+        parents: [],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Last independent ruler of Galloway, Lord High Constable of Scotland, and explicitly named in the preamble of Magna Carta (1215) as a noble counselor to King John.',
+        sources: ['Richardson, Royal Ancestry Vol. IV', 'FMG Medieval Lands']
+      },
+      {
+        id: 'margaret-de-beaumont', name: 'Margaret de Beaumont, Countess of Winchester', gen: 23, branch: 'Griswold-Abell',
+        dates: 'abt. 1154 – Jan 12, 1235', places: 'Groby, Leicestershire → Brackley, England',
+        parents: ['robert-de-beaumont-3rd', 'petronilla-de-grandmesnil'], spouse: 'saher-de-quincy',
+        tags: ['Tudor / Peerage', 'Magna Carta', 'Royal Ancestry'],
+        bio: 'Co-heiress of the great Earldom of Leicester; wife of Magna Carta Surety Baron Saher de Quincy and bridge to the Capetian Kings of France.',
+        sources: ['Richardson, Magna Carta Ancestry Vol. I', 'FMG Medieval Lands']
+      },
+      {
+        id: 'robert-de-quincy', name: 'Robert de Quincy, Justiciar of Lothian', gen: 24, branch: 'Griswold-Abell',
+        dates: 'abt. 1138 – 1197', places: 'Long Buckby, Northamptonshire → Scotland',
+        parents: [], spouse: 'orabilis-of-leuchars',
+        tags: ['Tudor / Peerage'],
+        bio: 'Companion of King Richard the Lionheart on the Third Crusade and Justiciar of Lothian in Scotland; father of Magna Carta Surety Saher de Quincy.',
+        sources: ['Richardson, Royal Ancestry', 'FMG Medieval Lands']
+      },
+      {
+        id: 'orabilis-of-leuchars', name: 'Orabilis of Leuchars', gen: 24, branch: 'Griswold-Abell',
+        dates: 'abt. 1135 – bef. Jun 1203', places: 'Leuchars, Fife, Scotland',
+        parents: [], spouse: 'robert-de-quincy',
+        tags: ['Tudor / Peerage'],
+        bio: 'Scottish heiress of Leuchars in Fife; mother of Magna Carta Surety Baron Saher de Quincy.',
+        sources: ['Richardson, Royal Ancestry', 'FMG Medieval Lands']
+      },
+      {
+        id: 'robert-de-beaumont-3rd', name: 'Robert de Beaumont, 3rd Earl of Leicester', gen: 24, branch: 'Griswold-Abell',
+        dates: 'bef. 1135 – Aug 1190', places: 'Leicestershire → Died on Third Crusade at Durazzo',
+        parents: ['robert-de-beaumont-2nd', 'amice-de-gael'], spouse: 'petronilla-de-grandmesnil',
+        tags: ['Tudor / Peerage'],
+        bio: 'Carried one of the swords of state at King Richard I\'s coronation (1189) and died returning from the Third Crusade.',
+        sources: ['Complete Peerage Vol. VII', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'petronilla-de-grandmesnil', name: 'Petronilla de Grandmesnil', gen: 24, branch: 'Griswold-Abell',
+        dates: 'abt. 1140 – Apr 1, 1212', places: 'Normandy → Leicester Abbey, England',
+        parents: [], spouse: 'robert-de-beaumont-3rd',
+        tags: ['Tudor / Peerage'],
+        bio: 'Great-granddaughter of Hugh de Grandmesnil (Companion of William the Conqueror); Countess of Leicester.',
+        sources: ['Complete Peerage Vol. VII', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'robert-de-beaumont-2nd', name: 'Robert de Beaumont, 2nd Earl of Leicester', gen: 25, branch: 'Griswold-Abell',
+        dates: '1104 – Apr 5, 1168', places: 'England → Leicester Abbey',
+        parents: ['robert-de-beaumont-1st', 'elizabeth-de-vermandois'], spouse: 'amice-de-gael',
+        tags: ['Tudor / Peerage'],
+        bio: 'Chief Justiciar of England under King Henry II (1155–1168); founder of Leicester Abbey.',
+        sources: ['Complete Peerage Vol. VII', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'amice-de-gael', name: 'Amice de Gael', gen: 25, branch: 'Griswold-Abell',
+        dates: 'abt. 1108 – aft. 1168', places: 'Brittany, France → England',
+        parents: [], spouse: 'robert-de-beaumont-2nd',
+        tags: ['Tudor / Peerage'],
+        bio: 'Daughter of Ralph de Gael, Lord of Gael and Montfort; married Robert de Beaumont, 2nd Earl of Leicester (1120).',
+        sources: ['Complete Peerage Vol. VII']
+      },
+      {
+        id: 'robert-de-beaumont-1st', name: 'Robert de Beaumont, 1st Earl of Leicester', gen: 26, branch: 'Griswold-Abell',
+        dates: 'abt. 1049 – Jun 5, 1118', places: 'Normandy → England (Battle of Hastings, 1066)',
+        parents: [], spouse: 'elizabeth-de-vermandois',
+        tags: ['Tudor / Peerage'],
+        bio: 'One of the proven Companions of William the Conqueror at the Battle of Hastings (Oct 14, 1066), leading an infantry charge on the Norman right flank; later Count of Meulan and 1st Earl of Leicester.',
+        sources: ['Complete Peerage Vol. VII', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'elizabeth-de-vermandois', name: 'Elizabeth (Isabel) de Vermandois', gen: 26, branch: 'Griswold-Abell',
+        dates: 'abt. 1085 – Feb 13, 1131', places: 'France → England',
+        parents: ['hugh-of-vermandois'], spouse: 'robert-de-beaumont-1st',
+        tags: ['Royal Ancestry'],
+        bio: 'Granddaughter of King Henry I of France and Anne of Kiev; married 1st Robert de Beaumont, 1st Earl of Leicester, and 2nd William de Warenne, 2nd Earl of Surrey.',
+        sources: ['Richardson, Royal Ancestry', 'Complete Peerage']
+      },
+      {
+        id: 'hugh-of-vermandois', name: 'Hugh the Great, Count of Vermandois', gen: 27, branch: 'Griswold-Abell',
+        dates: '1057 – Oct 18, 1101', places: 'France → Died at Tarsus (Crusade of 1101)',
+        parents: ['henry-i-france', 'anne-of-kiev'],
+        tags: ['Royal Ancestry'],
+        bio: 'Younger son of King Henry I of France and Anne of Kiev; one of the principal French leaders of the First Crusade (1096–1099).',
+        sources: ['Richardson, Royal Ancestry', 'FMG Medieval Lands']
+      },
+      {
+        id: 'henry-i-france', name: 'King Henry I of France', gen: 28, branch: 'Griswold-Abell',
+        dates: 'May 4, 1008 – Aug 4, 1060', places: 'Reims → Vitry-aux-Loges, France (Buried Saint-Denis)',
+        parents: ['robert-ii-france'], spouse: 'anne-of-kiev',
+        tags: ['Royal Ancestry'],
+        bio: 'King of the Franks (r. 1031–1060), son of King Robert II and grandson of Hugh Capet.',
+        sources: ['Richardson, Royal Ancestry', 'FMG Medieval Lands']
+      },
+      {
+        id: 'anne-of-kiev', name: 'Anne of Kiev, Queen of France', gen: 28, branch: 'Griswold-Abell',
+        dates: 'abt. 1030 – abt. 1075', places: 'Kiev (Kievan Rus\') → France',
+        parents: [], spouse: 'henry-i-france',
+        tags: ['Royal Ancestry'],
+        bio: 'Daughter of Yaroslav the Wise, Grand Prince of Kiev, and Ingegerd of Sweden; Queen Consort and Regent of France.',
+        sources: ['Richardson, Royal Ancestry', 'FMG Medieval Lands']
+      },
+
+      // =========================================================================
+      // VERIFIED ROYAL DESCENT: VERNON → TALBOT → BUTLER → BOHUN → PLANTAGENET
+      // → CASTILE → WILLIAM THE CONQUEROR → ALFRED THE GREAT → ROLLO → CHARLEMAGNE (GEN 16–39!)
+      // =========================================================================
+      {
+        id: 'henry-vernon', name: 'Sir Henry Vernon of Haddon Hall', gen: 16, branch: 'Griswold-Abell',
+        dates: '1445 – Apr 13, 1515', places: 'Haddon Hall, Derbyshire & Tong, Shropshire, England',
+        parents: [], spouse: 'anne-talbot',
+        tags: ['Tudor / Peerage', 'Royal Ancestry'],
+        bio: 'Governor and Treasurer to Arthur, Prince of Wales (eldest son of King Henry VII) and Lord of Haddon Hall; married Lady Anne Talbot.',
+        sources: ['WikiTree Cotton-12', 'Richardson, Royal Ancestry Vol. I']
+      },
+      {
+        id: 'anne-talbot', name: 'Lady Anne Talbot', gen: 16, branch: 'Griswold-Abell',
+        dates: 'abt. 1445 – May 17, 1494', places: 'Shropshire → Tong, England',
+        parents: ['john-talbot-2nd', 'elizabeth-butler'], spouse: 'henry-vernon',
+        tags: ['Tudor / Peerage', 'Royal Ancestry'],
+        bio: 'Daughter of John Talbot, 2nd Earl of Shrewsbury, and Elizabeth Butler; wife of Sir Henry Vernon of Haddon Hall.',
+        sources: ['WikiTree Cotton-12', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'john-talbot-2nd', name: 'John Talbot, K.G., 2nd Earl of Shrewsbury', gen: 17, branch: 'Griswold-Abell',
+        dates: 'abt. 1413 – Jul 10, 1460', places: 'England → Slain at Battle of Northampton (Wars of the Roses)',
+        parents: [], spouse: 'elizabeth-butler',
+        tags: ['Tudor / Peerage'],
+        bio: 'Knight of the Garter, Lord Chancellor of Ireland, and Lord High Treasurer of England; son of the famed 1st Earl of Shrewsbury ("Old Talbot"); killed fighting for King Henry VI at Northampton.',
+        sources: ['WikiTree Cotton-12', 'Complete Peerage Vol. XI']
+      },
+      {
+        id: 'elizabeth-butler', name: 'Elizabeth Butler, Countess of Shrewsbury', gen: 17, branch: 'Griswold-Abell',
+        dates: 'abt. 1420 – Sep 8, 1473', places: 'Ireland → England',
+        parents: ['james-butler-4th', 'joan-de-beauchamp'], spouse: 'john-talbot-2nd',
+        tags: ['Tudor / Peerage', 'Royal Ancestry'],
+        bio: 'Daughter of James Butler, 4th Earl of Ormond ("The White Earl"), and Joan de Beauchamp.',
+        sources: ['WikiTree Cotton-12', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'james-butler-4th', name: 'James Butler, 4th Earl of Ormond ("The White Earl")', gen: 18, branch: 'Griswold-Abell',
+        dates: '1392 – Aug 23, 1452', places: 'Ireland → Ardee, Co. Louth',
+        parents: ['james-butler-3rd', 'anne-de-welles'], spouse: 'joan-de-beauchamp',
+        tags: ['Tudor / Peerage', 'Royal Ancestry'],
+        bio: 'Lord Lieutenant of Ireland, scholar, and patron of Gaelic and English learning; known as "The White Earl."',
+        sources: ['WikiTree Cotton-12', 'Complete Peerage Vol. X']
+      },
+      {
+        id: 'joan-de-beauchamp', name: 'Joan de Beauchamp', gen: 18, branch: 'Griswold-Abell',
+        dates: '1396 – Aug 3, 1430', places: 'Abergavenny, Wales → Buried London',
+        parents: [], spouse: 'james-butler-4th',
+        tags: ['Tudor / Peerage'],
+        bio: 'Daughter of William de Beauchamp, 1st Baron Bergavenny, and Joan FitzAlan; Countess of Ormond.',
+        sources: ['WikiTree Cotton-12', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'james-butler-3rd', name: 'James Butler, 3rd Earl of Ormond', gen: 19, branch: 'Griswold-Abell',
+        dates: 'abt. 1361 – Sep 6, 1405', places: 'Gowran, Co. Kilkenny, Ireland',
+        parents: ['james-butler-2nd', 'elizabeth-darcy'], spouse: 'anne-de-welles',
+        tags: ['Tudor / Peerage', 'Royal Ancestry'],
+        bio: 'Purchased Kilkenny Castle (1391), making it the seat of the Butler Earls of Ormond for over 500 years.',
+        sources: ['WikiTree Cotton-12', 'Complete Peerage Vol. X']
+      },
+      {
+        id: 'anne-de-welles', name: 'Anne de Welles', gen: 19, branch: 'Griswold-Abell',
+        dates: 'abt. 1360 – 1397', places: 'Lincolnshire → Ireland',
+        parents: [], spouse: 'james-butler-3rd',
+        tags: ['Tudor / Peerage'],
+        bio: 'Daughter of John de Welles, 4th Baron Welles, and Maud de Ros; Countess of Ormond.',
+        sources: ['WikiTree Cotton-12', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'james-butler-2nd', name: 'James Butler, 2nd Earl of Ormond ("The Noble Earl")', gen: 20, branch: 'Griswold-Abell',
+        dates: 'Oct 4, 1331 – Oct 18, 1382', places: 'Kilkenny → Knocktopher, Ireland',
+        parents: ['james-butler-1st', 'eleanor-de-bohun'], spouse: 'elizabeth-darcy',
+        tags: ['Tudor / Peerage', 'Royal Ancestry'],
+        bio: 'Known as "The Noble Earl" because his mother Eleanor de Bohun was a granddaughter of King Edward I; served as Justiciar of Ireland.',
+        sources: ['WikiTree Cotton-12', 'Complete Peerage Vol. X']
+      },
+      {
+        id: 'elizabeth-darcy', name: 'Elizabeth Darcy', gen: 20, branch: 'Griswold-Abell',
+        dates: 'abt. 1332 – Mar 24, 1390', places: 'England → Ireland',
+        parents: [], spouse: 'james-butler-2nd',
+        tags: ['Tudor / Peerage'],
+        bio: 'Daughter of Sir John Darcy, 1st Baron Darcy de Knayth (Justiciar of Ireland), and Joan de Burgh.',
+        sources: ['WikiTree Cotton-12', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'james-butler-1st', name: 'James Butler, 1st Earl of Ormond', gen: 21, branch: 'Griswold-Abell',
+        dates: 'abt. 1305 – Jan 6, 1338', places: 'Ireland → Buried Gowran, Co. Kilkenny',
+        parents: [], spouse: 'eleanor-de-bohun',
+        tags: ['Tudor / Peerage'],
+        bio: 'Created 1st Earl of Ormond by King Edward III in 1328 upon marrying the King\'s first cousin, Lady Eleanor de Bohun.',
+        sources: ['WikiTree Cotton-12', 'WikiTree Bohun-3']
+      },
+      {
+        id: 'eleanor-de-bohun', name: 'Lady Eleanor de Bohun', gen: 21, branch: 'Griswold-Abell',
+        dates: 'Oct 17, 1304 – Oct 7, 1363', places: 'Knaresborough, Yorkshire → Ireland & England',
+        parents: ['humphrey-de-bohun-4th', 'elizabeth-plantagenet'], spouse: 'james-butler-1st',
+        tags: ['Royal Ancestry', 'Magna Carta'],
+        bio: 'Granddaughter of King Edward I of England and Queen Eleanor of Castile, and direct descendant of Magna Carta Surety Baron Henry de Bohun.',
+        sources: ['WikiTree Cotton-12', 'WikiTree Bohun-3']
+      },
+      {
+        id: 'humphrey-de-bohun-4th', name: 'Humphrey de Bohun, 4th Earl of Hereford', gen: 22, branch: 'Griswold-Abell',
+        dates: 'abt. 1276 – Mar 16, 1322', places: 'England → Slain at Battle of Boroughbridge',
+        parents: ['humphrey-de-bohun-3rd', 'maud-de-fiennes'], spouse: 'elizabeth-plantagenet',
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Lord High Constable of England; captured at Bannockburn (1314) and exchanged for Robert the Bruce\'s queen, Elizabeth de Burgh. Married Princess Elizabeth of Rhuddlan at Westminster Abbey (1302).',
+        sources: ['WikiTree Bohun-3', 'Richardson, Magna Carta Ancestry Vol. I']
+      },
+      {
+        id: 'elizabeth-plantagenet', name: 'Princess Elizabeth of Rhuddlan (Elizabeth Plantagenet)', gen: 22, branch: 'Griswold-Abell',
+        dates: 'Aug 7, 1282 – May 5, 1316', places: 'Rhuddlan Castle, Wales → Quendon, Essex (Buried Walden Abbey)',
+        parents: ['king-edward-i', 'eleanor-of-castile'], spouse: 'humphrey-de-bohun-4th',
+        tags: ['Royal Ancestry'],
+        bio: 'Youngest surviving daughter of King Edward I of England and Queen Eleanor of Castile; married 1st Count John I of Holland and 2nd Humphrey de Bohun, 4th Earl of Hereford.',
+        sources: ['WikiTree Cotton-12', 'WikiTree Bohun-3', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'humphrey-de-bohun-3rd', name: 'Humphrey de Bohun, 3rd Earl of Hereford', gen: 23, branch: 'Griswold-Abell',
+        dates: 'abt. 1248 – Dec 31, 1298', places: 'Pleshey, Essex, England (Buried Walden Abbey)',
+        parents: ['humphrey-de-bohun-sir'], spouse: 'maud-de-fiennes',
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Constable of England who joined Roger Bigod in 1297 to force King Edward I to reconfirm Magna Carta (the Confirmatio Cartarum).',
+        sources: ['WikiTree Bohun-4', 'Richardson, Magna Carta Ancestry']
+      },
+      {
+        id: 'maud-de-fiennes', name: 'Maud de Fiennes', gen: 23, branch: 'Griswold-Abell',
+        dates: 'abt. 1254 – Nov 6, 1298', places: 'France → Walden Abbey, Essex',
+        parents: [], spouse: 'humphrey-de-bohun-3rd',
+        tags: ['Tudor / Peerage'],
+        bio: 'Daughter of Enguerrand II de Fiennes; married Humphrey de Bohun, 3rd Earl of Hereford in 1275.',
+        sources: ['WikiTree Bohun-4']
+      },
+      {
+        id: 'humphrey-de-bohun-sir', name: 'Sir Humphrey de Bohun (d. 1265)', gen: 24, branch: 'Griswold-Abell',
+        dates: 'abt. 1228 – Aug 27, 1265', places: 'England → Died of wounds from Battle of Evesham',
+        parents: ['humphrey-de-bohun-2nd'],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Son of the 2nd Earl of Hereford; fought alongside Simon de Montfort at the Battle of Evesham (1265) and died in captivity at Beeston Castle.',
+        sources: ['WikiTree Bohun-4', 'Richardson, Magna Carta Ancestry']
+      },
+      {
+        id: 'humphrey-de-bohun-2nd', name: 'Humphrey de Bohun, 2nd Earl of Hereford', gen: 25, branch: 'Griswold-Abell',
+        dates: 'bef. 1217 – Sep 24, 1275', places: 'England → Buried Llanthony Priory',
+        parents: ['henry-de-bohun-surety'],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Constable of England and 1st Earl of Essex; son of Magna Carta Surety Baron Henry de Bohun.',
+        sources: ['Richardson, Magna Carta Ancestry', 'WikiTree Bohun-4']
+      },
+      {
+        id: 'henry-de-bohun-surety', name: 'Henry de Bohun, 1st Earl of Hereford (Magna Carta Surety)', gen: 26, branch: 'Griswold-Abell',
+        dates: '1176 – Jun 1, 1220', places: 'England → Died on Fifth Crusade en route to Holy Land',
+        parents: [],
+        tags: ['Magna Carta', 'Tudor / Peerage'],
+        bio: 'Magna Carta Surety Baron #2 (1215) in your verified tree! Hereditary Constable of England; elected one of the 25 Surety Barons at Runnymede alongside Saher de Quincy.',
+        sources: ['WikiTree Bohun-3', 'Richardson, Magna Carta Ancestry Vol. I, p. 245']
+      },
+
+      // MONARCHS OF ENGLAND, CASTILE, SCOTLAND, NORMANDY, WESSEX & FRANKS (GEN 23–39)
+      {
+        id: 'king-edward-i', name: 'King Edward I of England ("Longshanks")', gen: 23, branch: 'Griswold-Abell',
+        dates: 'Jun 17, 1239 – Jul 7, 1307', places: 'Westminster → Burgh by Sands (Buried Westminster Abbey)',
+        parents: ['king-henry-iii', 'eleanor-of-provence'], spouse: 'eleanor-of-castile',
+        tags: ['Royal Ancestry'],
+        bio: 'King of England (r. 1272–1307), reformer of English common law ("the English Justinian"), Crusader, and father of both Princess Elizabeth of Rhuddlan and Princess Joan of Acre (making you his descendant twice over!).',
+        sources: ['WikiTree Cotton-12', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'eleanor-of-castile', name: 'Queen Eleanor of Castile', gen: 23, branch: 'Griswold-Abell',
+        dates: '1241 – Nov 28, 1290', places: 'Castile (Spain) → Harby, Nottinghamshire (Buried Westminster Abbey)',
+        parents: ['ferdinand-iii-castile', 'jeanne-de-dammartin'], spouse: 'king-edward-i',
+        tags: ['Royal Ancestry'],
+        bio: 'Beloved first queen of King Edward I, who erected the twelve monumental Eleanor Crosses along the route of her funeral procession to Westminster Abbey.',
+        sources: ['WikiTree Cotton-12', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'ferdinand-iii-castile', name: 'King Ferdinand III ("The Saint") of Castile & León', gen: 24, branch: 'Griswold-Abell',
+        dates: '1199 – May 30, 1252', places: 'Zamora → Seville, Spain (Buried Seville Cathedral)',
+        parents: [], spouse: 'jeanne-de-dammartin',
+        tags: ['Royal Ancestry'],
+        bio: 'Permanently united the crowns of Castile and León (1230), reconquered Córdoba and Seville, and was canonized as Saint Ferdinand by Pope Clement X in 1671.',
+        sources: ['WikiTree Cotton-12', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'jeanne-de-dammartin', name: 'Jeanne de Dammartin, Queen of Castile', gen: 24, branch: 'Griswold-Abell',
+        dates: 'abt. 1220 – Mar 16, 1279', places: 'Ponthieu, France → Spain → Abbeville',
+        parents: [], spouse: 'ferdinand-iii-castile',
+        tags: ['Royal Ancestry'],
+        bio: 'Countess of Ponthieu and Queen Consort of Castile & León; mother of Queen Eleanor of Castile.',
+        sources: ['WikiTree Cotton-12', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'king-henry-iii', name: 'King Henry III of England', gen: 24, branch: 'Griswold-Abell',
+        dates: 'Oct 1, 1207 – Nov 16, 1272', places: 'Winchester Castle → Westminster Abbey',
+        parents: ['king-john', 'isabella-of-angouleme'], spouse: 'eleanor-of-provence',
+        tags: ['Royal Ancestry'],
+        bio: 'King of England for 56 years (r. 1216–1272); rebuilt Westminster Abbey in Gothic style and reissued Magna Carta.',
+        sources: ['Richardson, Royal Ancestry', 'Complete Peerage']
+      },
+      {
+        id: 'eleanor-of-provence', name: 'Queen Eleanor of Provence', gen: 24, branch: 'Griswold-Abell',
+        dates: 'abt. 1223 – Jun 24, 1291', places: 'Aix-en-Provence, France → Amesbury Abbey, England',
+        parents: [], spouse: 'king-henry-iii',
+        tags: ['Royal Ancestry'],
+        bio: 'Daughter of Ramon Berenguer IV, Count of Provence, and Beatrice of Savoy; Queen Consort of England.',
+        sources: ['Richardson, Royal Ancestry']
+      },
+      {
+        id: 'king-john', name: 'King John of England (Magna Carta, 1215)', gen: 25, branch: 'Griswold-Abell',
+        dates: 'Dec 24, 1166 – Oct 19, 1216', places: 'Beaumont Palace, Oxford → Newark (Buried Worcester Cathedral)',
+        parents: ['king-henry-ii', 'eleanor-of-aquitaine'], spouse: 'isabella-of-angouleme',
+        tags: ['Royal Ancestry', 'Magna Carta'],
+        bio: 'King of England (r. 1199–1216) who affixed the Great Seal to Magna Carta at Runnymede on June 15, 1215 — meaning your family tree descends from BOTH King John AND five of the Magna Carta Surety Barons who compelled him to sign it!',
+        sources: ['Richardson, Royal Ancestry', 'Oxford Dictionary of National Biography']
+      },
+      {
+        id: 'isabella-of-angouleme', name: 'Queen Isabella of Angoulême', gen: 25, branch: 'Griswold-Abell',
+        dates: 'abt. 1188 – Jun 4, 1246', places: 'Angoulême → Fontevraud Abbey, France',
+        parents: [], spouse: 'king-john',
+        tags: ['Royal Ancestry'],
+        bio: 'Countess of Angoulême and Queen Consort of England; mother of King Henry III.',
+        sources: ['Richardson, Royal Ancestry']
+      },
+      {
+        id: 'king-henry-ii', name: 'King Henry II of England', gen: 26, branch: 'Griswold-Abell',
+        dates: 'Mar 5, 1133 – Jul 6, 1189', places: 'Le Mans → Chinon (Buried Fontevraud Abbey)',
+        parents: ['geoffrey-plantagenet', 'empress-matilda'], spouse: 'eleanor-of-aquitaine',
+        tags: ['Royal Ancestry'],
+        bio: 'Founder of the Plantagenet dynasty, ruler of the Angevin Empire stretching from Scotland to the Pyrenees, and architect of English jury trial & common law.',
+        sources: ['Richardson, Royal Ancestry']
+      },
+      {
+        id: 'eleanor-of-aquitaine', name: 'Eleanor of Aquitaine, Queen of France & England', gen: 26, branch: 'Griswold-Abell',
+        dates: 'abt. 1122 – Apr 1, 1204', places: 'Aquitaine, France → Fontevraud Abbey',
+        parents: [], spouse: 'king-henry-ii',
+        tags: ['Royal Ancestry'],
+        bio: 'Duchess of Aquitaine in her own right, Crusader, Queen of France (by King Louis VII), Queen of England (by King Henry II), and mother of Kings Richard the Lionheart and John.',
+        sources: ['Richardson, Royal Ancestry']
+      },
+      {
+        id: 'geoffrey-plantagenet', name: 'Geoffrey V Plantagenet, Count of Anjou', gen: 27, branch: 'Griswold-Abell',
+        dates: 'Aug 24, 1113 – Sep 7, 1151', places: 'Anjou, France → Le Mans Cathedral',
+        parents: [], spouse: 'empress-matilda',
+        tags: ['Royal Ancestry'],
+        bio: 'Duke of Normandy and Count of Anjou; his nickname "Plantagenet" (from the yellow broom sprig he wore in his cap) gave England\'s greatest medieval royal dynasty its name.',
+        sources: ['Richardson, Royal Ancestry']
+      },
+      {
+        id: 'empress-matilda', name: 'Empress Matilda ("Lady of the English")', gen: 27, branch: 'Griswold-Abell',
+        dates: 'Feb 7, 1102 – Sep 10, 1167', places: 'Sutton Courtenay, England → Rouen, Normandy',
+        parents: ['king-henry-i', 'matilda-of-scotland'], spouse: 'geoffrey-plantagenet',
+        tags: ['Royal Ancestry'],
+        bio: 'Holy Roman Empress (by 1st marriage to Emperor Henry V) and rightful heir to the English throne; fought the civil war known as The Anarchy to secure the crown for her son King Henry II.',
+        sources: ['Richardson, Royal Ancestry']
+      },
+      {
+        id: 'king-henry-i', name: 'King Henry I of England ("Beauclerc")', gen: 28, branch: 'Griswold-Abell',
+        dates: 'abt. 1068 – Dec 1, 1135', places: 'Selby, Yorkshire → Normandy (Buried Reading Abbey)',
+        parents: ['william-the-conqueror', 'matilda-of-flanders'], spouse: 'matilda-of-scotland',
+        tags: ['Royal Ancestry'],
+        bio: 'Youngest son of William the Conqueror; issued the Charter of Liberties (1100), direct precursor to Magna Carta, and united Norman and Anglo-Saxon royal lines by marrying Matilda of Scotland.',
+        sources: ['WikiTree Normandie-32', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'matilda-of-scotland', name: 'Queen Matilda (Edith) of Scotland', gen: 28, branch: 'Griswold-Abell',
+        dates: 'abt. 1080 – May 1, 1118', places: 'Dunfermline, Scotland → Westminster Abbey, London',
+        parents: ['king-malcolm-iii', 'st-margaret-scotland'], spouse: 'king-henry-i',
+        tags: ['Royal Ancestry'],
+        bio: 'Born Edith of Scotland, daughter of King Malcolm III and St. Margaret; remembered as "Matilda the Good Queen" and bridge linking the Norman kings directly back to Alfred the Great.',
+        sources: ['Richardson, Royal Ancestry', 'FMG Medieval Lands']
+      },
+      {
+        id: 'william-the-conqueror', name: 'William the Conqueror (King William I of England)', gen: 29, branch: 'Griswold-Abell',
+        dates: 'abt. 1028 – Sep 9, 1087', places: 'Falaise, Normandy → Rouen (Buried Caen, Normandy)',
+        parents: ['robert-i-normandy'], spouse: 'matilda-of-flanders',
+        tags: ['Royal Ancestry'],
+        bio: 'Duke of Normandy who crossed the English Channel, won the Battle of Hastings (Oct 14, 1066), was crowned King of England at Westminster Abbey on Christmas Day 1066, and commissioned the Domesday Book (1086).',
+        sources: ['WikiTree Normandie-32', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'matilda-of-flanders', name: 'Queen Matilda of Flanders', gen: 29, branch: 'Griswold-Abell',
+        dates: 'abt. 1031 – Nov 2, 1083', places: 'Flanders → Caen, Normandy',
+        parents: ['baldwin-v-flanders', 'adela-of-france'], spouse: 'william-the-conqueror',
+        tags: ['Royal Ancestry'],
+        bio: 'Queen Consort of England and Regent of Normandy; direct verified descendant of both Charlemagne (via Flanders) and King Alfred the Great (via Ælfthryth of Wessex) and Hugh Capet (via Adela of France).',
+        sources: ['WikiTree Normandie-32', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'king-malcolm-iii', name: 'King Malcolm III ("Canmore") of Scotland', gen: 29, branch: 'Griswold-Abell',
+        dates: 'abt. 1031 – Nov 13, 1093', places: 'Scotland → Slain at Battle of Alnwick',
+        parents: [], spouse: 'st-margaret-scotland',
+        tags: ['Royal Ancestry'],
+        bio: 'King of Scots (r. 1058–1093), son of King Duncan I; overthrew Macbeth and founded the Canmore royal house of Scotland.',
+        sources: ['Richardson, Royal Ancestry', 'FMG Medieval Lands']
+      },
+      {
+        id: 'st-margaret-scotland', name: 'St. Margaret of Scotland (Margaret of Wessex)', gen: 29, branch: 'Griswold-Abell',
+        dates: 'abt. 1045 – Nov 16, 1093', places: 'Hungary (in exile) → Edinburgh Castle, Scotland',
+        parents: ['edward-the-exile'], spouse: 'king-malcolm-iii',
+        tags: ['Royal Ancestry'],
+        bio: 'Anglo-Saxon princess who fled the Norman Conquest to Scotland, married King Malcolm III, reformed the Scottish Church, and was canonized as a Saint in 1250.',
+        sources: ['Richardson, Royal Ancestry', 'FMG Medieval Lands']
+      },
+
+      // NORMAN DUKES TO ROLLO THE VIKING (GEN 30–34)
+      {
+        id: 'robert-i-normandy', name: 'Robert I ("The Magnificent"), Duke of Normandy', gen: 30, branch: 'Griswold-Abell',
+        dates: 'abt. 1000 – Jul 3, 1035', places: 'Normandy → Died at Nicaea returning from Jerusalem',
+        parents: ['richard-ii-normandy'],
+        tags: ['Royal Ancestry'],
+        bio: '6th Duke of Normandy; father of William the Conqueror by Herleva of Falaise.',
+        sources: ['WikiTree Normandie-32', 'FMG Medieval Lands']
+      },
+      {
+        id: 'richard-ii-normandy', name: 'Richard II ("The Good"), Duke of Normandy', gen: 31, branch: 'Griswold-Abell',
+        dates: 'abt. 963 – Aug 28, 1026', places: 'Normandy → Fécamp Abbey',
+        parents: ['richard-i-normandy'],
+        tags: ['Royal Ancestry'],
+        bio: 'Duke of Normandy (r. 996–1026); grandfather of William the Conqueror.',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'richard-i-normandy', name: 'Richard I ("The Fearless"), Duke of Normandy', gen: 32, branch: 'Griswold-Abell',
+        dates: 'Aug 28, 933 – Nov 20, 996', places: 'Fécamp, Normandy',
+        parents: ['william-longsword'],
+        tags: ['Royal Ancestry'],
+        bio: 'Duke of Normandy (r. 942–996); consolidated Norman power and married Gunnora.',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'william-longsword', name: 'William I Longsword, Duke of Normandy', gen: 33, branch: 'Griswold-Abell',
+        dates: 'abt. 893 – Dec 17, 942', places: 'Normandy (assassinated on the Somme)',
+        parents: ['rollo-the-viking'],
+        tags: ['Royal Ancestry'],
+        bio: 'Second ruler of Normandy; son of Viking chieftain Rollo and Poppa of Bayeux.',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'rollo-the-viking', name: 'Rollo (Hrólfr), 1st Ruler of Normandy (Viking Founder)', gen: 34, branch: 'Griswold-Abell',
+        dates: 'abt. 860 – abt. 930', places: 'Scandinavia → Rouen, Normandy (Buried Rouen Cathedral)',
+        parents: [],
+        tags: ['Royal Ancestry'],
+        bio: 'Norse Viking chieftain who negotiated the Treaty of Saint-Clair-sur-Epte (911) with King Charles the Simple, founding the Duchy of Normandy and the Norman dynasty of England.',
+        sources: ['FMG Medieval Lands', 'Oxford Dictionary of National Biography']
+      },
+
+      // ANGLO-SAXON KINGS OF WESSEX TO ALFRED THE GREAT (GEN 30–36)
+      {
+        id: 'edward-the-exile', name: 'Edward the Exile (Edward Ætheling)', gen: 30, branch: 'Griswold-Abell',
+        dates: '1016 – Feb 1057', places: 'England → Hungary → London',
+        parents: ['edmund-ironside'],
+        tags: ['Royal Ancestry'],
+        bio: 'Son of King Edmund Ironside; raised in exile in Kiev and Hungary during Cnut\'s reign, recalled to England as heir to Edward the Confessor in 1057; father of St. Margaret of Scotland.',
+        sources: ['FMG Medieval Lands', 'Anglo-Saxon Chronicle']
+      },
+      {
+        id: 'edmund-ironside', name: 'King Edmund II ("Ironside") of England', gen: 31, branch: 'Griswold-Abell',
+        dates: 'abt. 990 – Nov 30, 1016', places: 'England → Buried Glastonbury Abbey',
+        parents: ['aethelred-unready'],
+        tags: ['Royal Ancestry'],
+        bio: 'King of the English (1016); earned the epithet "Ironside" for his fierce military resistance against the Danish invasion of Cnut the Great.',
+        sources: ['FMG Medieval Lands', 'Anglo-Saxon Chronicle']
+      },
+      {
+        id: 'aethelred-unready', name: 'King Æthelred II ("The Unready") of England', gen: 32, branch: 'Griswold-Abell',
+        dates: 'abt. 966 – Apr 23, 1016', places: 'England → Buried Old St. Paul\'s Cathedral, London',
+        parents: ['king-edgar-peaceful'],
+        tags: ['Royal Ancestry'],
+        bio: 'King of the English (r. 978–1013, 1014–1016); father of both King Edmund Ironside and St. Edward the Confessor.',
+        sources: ['FMG Medieval Lands', 'Anglo-Saxon Chronicle']
+      },
+      {
+        id: 'king-edgar-peaceful', name: 'King Edgar ("The Peaceful") of England', gen: 33, branch: 'Griswold-Abell',
+        dates: 'abt. 943 – Jul 8, 975', places: 'England → Buried Glastonbury Abbey',
+        parents: ['king-edmund-i'],
+        tags: ['Royal Ancestry'],
+        bio: 'King of all England (r. 959–975); crowned at Bath in 973 in the ceremony that still forms the basis of the British coronation service.',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'king-edmund-i', name: 'King Edmund I of England', gen: 34, branch: 'Griswold-Abell',
+        dates: '921 – May 26, 946', places: 'England → Buried Glastonbury Abbey',
+        parents: ['edward-the-elder'],
+        tags: ['Royal Ancestry'],
+        bio: 'King of the English (r. 939–946); fought alongside his brother Æthelstan at the Battle of Brunanburh (937) and recovered the Five Boroughs of the Danelaw.',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'edward-the-elder', name: 'King Edward the Elder', gen: 35, branch: 'Griswold-Abell',
+        dates: 'abt. 874 – Jul 17, 924', places: 'Wessex → Buried New Minster, Winchester',
+        parents: ['alfred-the-great'],
+        tags: ['Royal Ancestry'],
+        bio: 'King of the Anglo-Saxons (r. 899–924); son of Alfred the Great who expanded English rule over Mercia and East Anglia.',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'alfred-the-great', name: 'King Alfred the Great of Wessex & the Anglo-Saxons', gen: 36, branch: 'Griswold-Abell',
+        dates: '849 – Oct 26, 899', places: 'Wantage, Berkshire → Winchester, England',
+        parents: [],
+        tags: ['Royal Ancestry'],
+        bio: 'The only English monarch styled "the Great." Defended England against the Viking Great Heathen Army (Victory at Edington, 878), founded the Royal Navy, codified English law, and championed universal literacy and education.',
+        sources: ['FMG Medieval Lands', 'Anglo-Saxon Chronicle', 'Asser\'s Life of King Alfred']
+      },
+
+      // FLANDERS, CAPETIAN & CAROLINGIAN KINGS TO CHARLEMAGNE (GEN 30–39!)
+      {
+        id: 'baldwin-v-flanders', name: 'Baldwin V, Count of Flanders', gen: 30, branch: 'Griswold-Abell',
+        dates: 'abt. 1012 – Sep 1, 1067', places: 'Flanders → Lille, France',
+        parents: ['baldwin-iv-flanders'], spouse: 'adela-of-france',
+        tags: ['Royal Ancestry'],
+        bio: 'Regent of France (1060–1067) and father of Queen Matilda of Flanders (wife of William the Conqueror).',
+        sources: ['Richardson, Royal Ancestry', 'FMG Medieval Lands']
+      },
+      {
+        id: 'adela-of-france', name: 'Adela of France, Countess of Flanders', gen: 30, branch: 'Griswold-Abell',
+        dates: '1009 – Jan 8, 1079', places: 'France → Messines Abbey, Flanders',
+        parents: ['robert-ii-france'], spouse: 'baldwin-v-flanders',
+        tags: ['Royal Ancestry'],
+        bio: 'Daughter of King Robert II of France and granddaughter of Hugh Capet; mother of Queen Matilda of Flanders.',
+        sources: ['Richardson, Royal Ancestry', 'FMG Medieval Lands']
+      },
+      {
+        id: 'robert-ii-france', name: 'King Robert II ("The Pious") of France', gen: 31, branch: 'Griswold-Abell',
+        dates: 'Mar 27, 972 – Jul 20, 1031', places: 'Orléans → Melun, France (Buried Saint-Denis)',
+        parents: ['hugh-capet'],
+        tags: ['Royal Ancestry'],
+        bio: 'Second Capetian King of the Franks (r. 996–1031); father of both King Henry I of France and Adela of France.',
+        sources: ['Richardson, Royal Ancestry', 'FMG Medieval Lands']
+      },
+      {
+        id: 'hugh-capet', name: 'Hugh Capet, King of France', gen: 32, branch: 'Griswold-Abell',
+        dates: 'abt. 941 – Oct 24, 996', places: 'France → Buried Basilica of Saint-Denis',
+        parents: [],
+        tags: ['Royal Ancestry'],
+        bio: 'Elected King of the Franks in 987, founding the Capetian Dynasty that ruled France continuously for over 800 years.',
+        sources: ['Richardson, Royal Ancestry', 'FMG Medieval Lands']
+      },
+      {
+        id: 'baldwin-iv-flanders', name: 'Baldwin IV ("The Bearded"), Count of Flanders', gen: 31, branch: 'Griswold-Abell',
+        dates: 'abt. 980 – May 30, 1035', places: 'Flanders',
+        parents: ['arnulf-ii-flanders'],
+        tags: ['Royal Ancestry'],
+        bio: 'Count of Flanders (r. 987–1035); expanded Flemish power across the Scheldt.',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'arnulf-ii-flanders', name: 'Arnulf II, Count of Flanders', gen: 32, branch: 'Griswold-Abell',
+        dates: 'abt. 960 – Mar 30, 987', places: 'Flanders → Ghent',
+        parents: ['baldwin-iii-flanders'],
+        tags: ['Royal Ancestry'],
+        bio: 'Count of Flanders (r. 965–987); married Rozala of Italy.',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'baldwin-iii-flanders', name: 'Baldwin III, Count of Flanders', gen: 33, branch: 'Griswold-Abell',
+        dates: 'abt. 940 – Jan 1, 962', places: 'Flanders → Saint-Bertin Abbey',
+        parents: ['arnulf-i-flanders'],
+        tags: ['Royal Ancestry'],
+        bio: 'Co-ruler of Flanders who established the famous weaving and fulling cloth industries of Ghent.',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'arnulf-i-flanders', name: 'Arnulf I ("The Great"), Count of Flanders', gen: 34, branch: 'Griswold-Abell',
+        dates: 'abt. 890 – Mar 27, 964', places: 'Flanders → Ghent',
+        parents: ['baldwin-ii-flanders', 'aelfthryth-wessex'],
+        tags: ['Royal Ancestry'],
+        bio: 'Son of Baldwin II of Flanders and Ælfthryth of Wessex (youngest daughter of Alfred the Great); married Adele of Vermandois.',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'baldwin-ii-flanders', name: 'Baldwin II ("The Bald"), Count of Flanders', gen: 35, branch: 'Griswold-Abell',
+        dates: 'abt. 865 – Sep 10, 918', places: 'Flanders → Ghent',
+        parents: ['baldwin-i-flanders', 'judith-of-flanders'], spouse: 'aelfthryth-wessex',
+        tags: ['Royal Ancestry'],
+        bio: 'Son of Baldwin I "Iron Arm" and Carolingian Princess Judith; married King Alfred the Great\'s daughter Ælfthryth, uniting the bloodlines of Charlemagne and Alfred the Great!',
+        sources: ['FMG Medieval Lands', 'Richardson, Royal Ancestry']
+      },
+      {
+        id: 'aelfthryth-wessex', name: 'Princess Ælfthryth of Wessex', gen: 35, branch: 'Griswold-Abell',
+        dates: 'abt. 877 – Jun 7, 929', places: 'Wessex, England → Ghent, Flanders',
+        parents: ['alfred-the-great'], spouse: 'baldwin-ii-flanders',
+        tags: ['Royal Ancestry'],
+        bio: 'Youngest daughter of King Alfred the Great; educated at court alongside her brother Edward the Elder before marrying Count Baldwin II of Flanders.',
+        sources: ['FMG Medieval Lands', 'Asser\'s Life of King Alfred']
+      },
+      {
+        id: 'baldwin-i-flanders', name: 'Baldwin I ("Iron Arm"), 1st Count of Flanders', gen: 36, branch: 'Griswold-Abell',
+        dates: 'abt. 830 – 879', places: 'Flanders → Saint-Bertin Abbey',
+        parents: [], spouse: 'judith-of-flanders',
+        tags: ['Royal Ancestry'],
+        bio: 'Founder of the County of Flanders; eloped with Carolingian Princess Judith (daughter of Emperor Charles the Bald) in 862 before reconciling with the Emperor.',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'judith-of-flanders', name: 'Princess Judith of West Francia', gen: 36, branch: 'Griswold-Abell',
+        dates: 'abt. 843 – abt. 870', places: 'West Francia → Wessex → Flanders',
+        parents: ['charles-the-bald'], spouse: 'baldwin-i-flanders',
+        tags: ['Royal Ancestry'],
+        bio: 'Eldest daughter of Emperor Charles the Bald; crowned Queen of Wessex (stepmother of Alfred the Great) before becoming the first Countess of Flanders.',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'charles-the-bald', name: 'Charles the Bald, Emperor & King of West Francia', gen: 37, branch: 'Griswold-Abell',
+        dates: 'Jun 13, 823 – Oct 6, 877', places: 'Frankfurt → Avrieux (Buried Saint-Denis)',
+        parents: ['louis-the-pious'],
+        tags: ['Royal Ancestry'],
+        bio: 'First King of West Francia (modern France, Treaty of Verdun 843) and Holy Roman Emperor (875–877); patron of the Carolingian Renaissance.',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'louis-the-pious', name: 'Louis the Pious, Holy Roman Emperor', gen: 38, branch: 'Griswold-Abell',
+        dates: '778 – Jun 20, 840', places: 'Chasseneuil, Aquitaine → Ingelheim (Buried Metz)',
+        parents: ['charlemagne', 'hildegard-vinzgau'],
+        tags: ['Royal Ancestry'],
+        bio: 'Sole surviving legitimate son of Charlemagne; King of the Franks and Holy Roman Emperor (r. 814–840).',
+        sources: ['FMG Medieval Lands']
+      },
+      {
+        id: 'charlemagne', name: 'Charlemagne (Charles the Great), First Holy Roman Emperor', gen: 39, branch: 'Griswold-Abell',
+        dates: 'abt. Apr 2, 748 – Jan 28, 814', places: 'Frankish Kingdom → Aachen Cathedral, Germany',
+        parents: [], spouse: 'hildegard-vinzgau',
+        tags: ['Royal Ancestry'],
+        bio: 'King of the Franks (768), King of the Lombards (774), and crowned first Holy Roman Emperor by Pope Leo III on Christmas Day 800. Known as the "Father of Europe" — verified Gen 39 ancestor of Robert Franklin McAllister via Robert Abell → Frances Cotton → Mary Mainwaring → Vernon → Talbot → Butler → Bohun → Plantagenet → Matilda of Flanders!',
+        sources: ['Richardson, Royal Ancestry', 'FMG Medieval Lands', 'WikiTree Cotton-12']
+      },
+      {
+        id: 'hildegard-vinzgau', name: 'Empress Hildegard of the Vinzgau', gen: 39, branch: 'Griswold-Abell',
+        dates: 'abt. 758 – Apr 30, 783', places: 'Swabia → Thionville (Buried St. Arnulf, Metz)',
+        parents: [], spouse: 'charlemagne',
+        tags: ['Royal Ancestry'],
+        bio: 'Beloved second wife of Charlemagne (married 771) and mother of Emperor Louis the Pious.',
+        sources: ['FMG Medieval Lands']
       }
     ];
 
     const PEOPLE_MAP = Object.fromEntries(PEOPLE.map(p => [p.id, p]));
 
+        const ROYAL_CHARLEMAGNE_PATH = new Set([
+      'robert-franklin-mcallister', 'perley-mcallister', 'orissa-hutchins', 'bradley-hutchins',
+      'elizabeth-griswold', 'elisha-griswold', 'elizabeth-abell', 'samuel-abell', 'caleb-abell',
+      'robert-abell', 'frances-cotton', 'mary-mainwaring', 'arthur-mainwaring', 'dorothy-corbet',
+      'elizabeth-vernon', 'anne-talbot', 'elizabeth-butler', 'james-butler-4th', 'james-butler-3rd',
+      'james-butler-2nd', 'eleanor-de-bohun', 'elizabeth-plantagenet', 'king-edward-i', 'king-henry-iii',
+      'king-john', 'king-henry-ii', 'empress-matilda', 'king-henry-i', 'matilda-of-flanders',
+      'baldwin-v-flanders', 'baldwin-iv-flanders', 'arnulf-ii-flanders', 'baldwin-iii-flanders',
+      'arnulf-i-flanders', 'baldwin-ii-flanders', 'judith-of-flanders', 'charles-the-bald',
+      'louis-the-pious', 'charlemagne'
+    ]);
     const MAGNA_CARTA_PATH = new Set([
       'robert-franklin-mcallister', 'perley-mcallister', 'orissa-hutchins', 'bradley-hutchins',
       'elizabeth-griswold', 'elisha-griswold', 'elizabeth-abell', 'samuel-abell', 'caleb-abell',
@@ -2679,6 +3636,18 @@
     ]);
 
     const TIMELINE_ERAS = [
+      {
+        era: 'c. 748 – 1066 · Carolingian Empire, Anglo-Saxon Wessex & Viking Normandy',
+        color: 'pill-chart-5',
+        summary: 'Through Frances Cotton and Mary Mainwaring (via Vernon → Talbot → Butler → Bohun → Plantagenet), the paternal line reaches back 39 verified generations to Charlemagne (crowned Holy Roman Emperor in 800), King Alfred the Great of Wessex (849–899), Viking chieftain Rollo (founder of Normandy, 911), Hugh Capet (King of France), King Malcolm III & St. Margaret of Scotland, and William the Conqueror (Battle of Hastings, 1066).',
+        highlightIds: ['charlemagne', 'alfred-the-great', 'rollo-the-viking', 'william-the-conqueror']
+      },
+      {
+        era: '1155 – 1307 · King John, 5 Magna Carta Surety Barons & Castile',
+        color: 'pill-warning',
+        summary: 'At Runnymede in June 1215, your verified tree stood on BOTH sides of history — descending directly from King John (who sealed Magna Carta), William Marshal ("The Greatest Knight"), AND five of the 25 Magna Carta Surety Barons (Saher de Quincy, Henry de Bohun, John de Lacy, Gilbert de Clare, and Richard de Clare), plus King Edward I, Queen Eleanor of Castile, and St. Ferdinand III of Castile.',
+        highlightIds: ['king-john', 'saher-de-quincy', 'henry-de-bohun-surety', 'king-edward-i']
+      },
       {
         era: '1155 – 1487 · Medieval England & Magna Carta',
         color: 'pill-warning',
@@ -2818,7 +3787,8 @@
 
       const tagsHtml = (p.tags || []).map(t => {
         let cls = 'pill-primary';
-        if (t === 'Magna Carta') cls = 'pill-warning';
+        if (t === 'Royal Ancestry') cls = 'pill-chart-5';
+        else if (t === 'Magna Carta') cls = 'pill-warning';
         else if (t === 'Correction') cls = 'pill-success';
         else if (t === 'Presidential Kin') cls = 'pill-chart-4';
         else if (t === 'Revolutionary War' || t === 'Civil War' || t === 'WWI Veteran') cls = 'pill-chart-1';
@@ -2899,21 +3869,27 @@
       return (p.parents || []).some(pid => subtreeMatches(pid, query, branch, visited));
     }
 
-    function renderTreeNode(id, depth = 0, query = '', branch = 'all') {
+    function renderTreeNode(id, depth = 0, query = '', branch = 'all', seenInTree = new Set()) {
       const p = PEOPLE_MAP[id];
       if (!p) return '';
       const hasFilter = query.trim() !== '' || branch !== 'all';
       if (hasFilter && !subtreeMatches(id, query, branch)) return '';
+      if (seenInTree.has(id)) {
+        const meta = getBranchMeta(p.branch);
+        return `<div><div onclick="selectPerson('${id}', true)" class="node-card bg-[var(--card)]/70 border border-dashed border-[var(--border)] rounded-lg px-2.5 py-1.5 cursor-pointer flex items-center gap-2 text-xs text-[var(--muted-foreground)] hover:border-[var(--primary)]"><span class="w-2 h-2 rounded-full ${meta.dot} shrink-0"></span><span class="font-mono">G${p.gen}</span><span class="font-semibold text-[var(--foreground)]">${p.name}</span><span class="italic">(shared royal/medieval branch — already expanded above)</span></div></div>`;
+      }
+      seenInTree.add(id);
 
       const meta = getBranchMeta(p.branch);
       const hasParents = p.parents && p.parents.length > 0;
       const isExpanded = hasFilter ? true : expandedNodes.has(id);
       const isSelected = selectedId === id;
-      const isHighlight = (highlightMode === 'magna' && MAGNA_CARTA_PATH.has(id)) || (highlightMode === 'orig' && p.orig);
+      const isHighlight = (highlightMode === 'magna' && MAGNA_CARTA_PATH.has(id)) || (highlightMode === 'royal' && ROYAL_CHARLEMAGNE_PATH.has(id)) || (highlightMode === 'orig' && p.orig);
       const directMatch = hasFilter && matchesTreeFilter(p, query, branch);
 
       const badgeHtml = [];
-      if (MAGNA_CARTA_PATH.has(id) && p.gen >= 10) badgeHtml.push(`<span class="pill-warning text-xs px-1.5 py-0.5 rounded font-medium">Magna Carta</span>`);
+      if ((p.tags || []).includes('Royal Ancestry')) badgeHtml.push(`<span class="pill-chart-5 text-xs px-1.5 py-0.5 rounded font-medium">Royal</span>`);
+      if ((MAGNA_CARTA_PATH.has(id) && p.gen >= 10) || (p.tags || []).includes('Magna Carta')) badgeHtml.push(`<span class="pill-warning text-xs px-1.5 py-0.5 rounded font-medium">Magna Carta</span>`);
       if ((p.tags || []).includes('Presidential Kin')) badgeHtml.push(`<span class="pill-chart-4 text-xs px-1.5 py-0.5 rounded font-medium">Presidential Kin</span>`);
       if ((p.tags || []).includes('Revolutionary War')) badgeHtml.push(`<span class="pill-chart-1 text-xs px-1.5 py-0.5 rounded font-medium">Rev. War</span>`);
       if ((p.tags || []).includes('Civil War')) badgeHtml.push(`<span class="pill-chart-1 text-xs px-1.5 py-0.5 rounded font-medium">Civil War</span>`);
@@ -2921,7 +3897,7 @@
 
       const childrenBlock = (hasParents && isExpanded)
         ? `<div class="tree-branch-line ml-3 sm:ml-5 pl-3 sm:pl-4 mt-1.5 space-y-1.5">
-            ${p.parents.map(pid => renderTreeNode(pid, depth + 1, query, branch)).join('')}
+            ${p.parents.map(pid => renderTreeNode(pid, depth + 1, query, branch, seenInTree)).join('')}
           </div>`
         : '';
 
@@ -2958,16 +3934,16 @@
       const html = `
         <div class="space-y-3">
           <div>
-            <div class="text-xs font-semibold uppercase tracking-wide text-[var(--muted-foreground)] mb-1.5">Paternal Tree — Robert Franklin McAllister (reaches Gen 23 / 1155)</div>
-            ${renderTreeNode('robert-franklin-mcallister', 0, q, b) || '<div class="text-xs text-[var(--muted-foreground)] p-3 bg-[var(--card)] border border-[var(--border)] rounded-lg">No matching ancestors on paternal side.</div>'}
+            <div class="text-xs font-semibold uppercase tracking-wide text-[var(--muted-foreground)] mb-1.5">Paternal Tree — Robert Franklin McAllister (reaches Gen 39 / c. 748 Charlemagne)</div>
+            ${renderTreeNode('robert-franklin-mcallister', 0, q, b, new Set()) || '<div class="text-xs text-[var(--muted-foreground)] p-3 bg-[var(--card)] border border-[var(--border)] rounded-lg">No matching ancestors on paternal side.</div>'}
           </div>
           <div>
             <div class="text-xs font-semibold uppercase tracking-wide text-[var(--muted-foreground)] mb-1.5">Maternal Tree — Eleanor M. Senft (reaches Gen 9 / 1690 Scotland)</div>
-            ${renderTreeNode('eleanor-senft', 0, q, b) || '<div class="text-xs text-[var(--muted-foreground)] p-3 bg-[var(--card)] border border-[var(--border)] rounded-lg">No matching ancestors on maternal side.</div>'}
+            ${renderTreeNode('eleanor-senft', 0, q, b, new Set()) || '<div class="text-xs text-[var(--muted-foreground)] p-3 bg-[var(--card)] border border-[var(--border)] rounded-lg">No matching ancestors on maternal side.</div>'}
           </div>
           <div>
             <div class="text-xs font-semibold uppercase tracking-wide text-[var(--muted-foreground)] mb-1.5">Discovered Descendant (Gen 0)</div>
-            ${renderTreeNode('robert-george-mcallister', 0, q, b)}
+            ${renderTreeNode('robert-george-mcallister', 0, q, b, new Set())}
           </div>
         </div>
       `;
@@ -2975,7 +3951,7 @@
     }
 
     // Directory
-    const ALL_TAGS = ['All', 'Original Tree', 'Correction', 'Magna Carta', 'Tudor / Peerage', 'Great Migration', 'Revolutionary War', 'Civil War', 'John Wayne Kin', 'Presidential Kin', 'Immigrant'];
+    const ALL_TAGS = ['All', 'Original Tree', 'Correction', 'Royal Ancestry', 'Magna Carta', 'Tudor / Peerage', 'Great Migration', 'Revolutionary War', 'Civil War', 'John Wayne Kin', 'Presidential Kin', 'Immigrant'];
 
     function renderTagFilters() {
       document.getElementById('tagFilters').innerHTML = ALL_TAGS.map(tag => {
@@ -3097,6 +4073,18 @@
       highlightMode = highlightMode === 'orig' ? null : 'orig';
       expandedNodes = new Set(PEOPLE.filter(p => p.gen <= 3).map(p => p.id));
       renderPedigree();
+    });
+
+    document.getElementById('btnRoyalPath').addEventListener('click', () => {
+      activateMainTab('tree');
+      highlightMode = 'royal';
+      expandedNodes = new Set(ROYAL_CHARLEMAGNE_PATH);
+      document.getElementById('treeSearch').value = '';
+      document.getElementById('branchFilter').value = 'all';
+      selectPerson('charlemagne', false);
+      renderPedigree();
+      const nav = document.getElementById('mainNavTabs');
+      if (nav) nav.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
 
     document.getElementById('btnMagnaCarta').addEventListener('click', () => {
