@@ -206,19 +206,19 @@
 
       <!-- Illustrated Heirloom Storybooks Shelf (Opens Directly In-Page) -->
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 border-t border-[var(--border)]">
-        <button type="button" onclick="openStoryBook('mcallister', 0)" class="text-left group flex items-center justify-between gap-3 rounded-lg bg-[var(--background)] border border-[var(--border)] hover:border-[var(--primary)] px-3.5 py-2.5 transition cursor-pointer">
-          <div class="min-w-0">
-            <div class="text-[11px] font-bold uppercase tracking-wider text-[var(--primary)]">&#10022; Storybook I &middot; McAllister, Hutchins &amp; John Wayne (1155&ndash;2026)</div>
-            <div class="text-sm font-bold text-[var(--foreground)] group-hover:text-[var(--primary)] transition truncate">Magna Carta, Libby Prison, and the Duke</div>
-            <div class="text-xs text-[var(--muted-foreground)] truncate">Saher de Quincy, Sir George Cotton, John Wayne kinship &amp; Hon. John McAllister</div>
+        <button type="button" onclick="openStoryBook('mcallister', 0)" class="text-left group flex flex-col sm:flex-row sm:items-center justify-between gap-2 sm:gap-3 rounded-lg bg-[var(--background)] border border-[var(--border)] hover:border-[var(--primary)] px-3.5 py-2.5 transition cursor-pointer">
+          <div class="min-w-0 space-y-0.5">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-[var(--primary)]">&#10022; Storybook I &middot; McAllister &amp; John Wayne (1155&ndash;2026)</div>
+            <div class="text-sm font-bold text-[var(--foreground)] group-hover:text-[var(--primary)] transition leading-snug">Magna Carta, Libby Prison, and the Duke</div>
+            <div class="text-xs text-[var(--muted-foreground)] leading-snug">Saher de Quincy, Sir George Cotton, John Wayne kinship &amp; Hon. John McAllister</div>
           </div>
           <span class="text-xs font-semibold text-[var(--primary)] shrink-0">Read Here &rarr;</span>
         </button>
-        <button type="button" onclick="openStoryBook('senft', 0)" class="text-left group flex items-center justify-between gap-3 rounded-lg bg-[var(--background)] border border-[var(--border)] hover:border-[var(--chart-2)] px-3.5 py-2.5 transition cursor-pointer">
-          <div class="min-w-0">
+        <button type="button" onclick="openStoryBook('senft', 0)" class="text-left group flex flex-col sm:flex-row sm:items-center justify-between gap-2 sm:gap-3 rounded-lg bg-[var(--background)] border border-[var(--border)] hover:border-[var(--chart-2)] px-3.5 py-2.5 transition cursor-pointer">
+          <div class="min-w-0 space-y-0.5">
             <div class="text-[11px] font-bold uppercase tracking-wider text-[var(--chart-2)]">&#10022; Storybook II &middot; Senft, Bixby &amp; Kirkpatrick (1690&ndash;2026)</div>
-            <div class="text-sm font-bold text-[var(--foreground)] group-hover:text-[var(--chart-2)] transition truncate">Starving Crossings, Fifteen Children, and One Final Day</div>
-            <div class="text-xs text-[var(--muted-foreground)] truncate">Kirkpatrick walk, DAR Patriot, Saxony Walthers, 15 Senft kids &amp; Feb. 16, 1948</div>
+            <div class="text-sm font-bold text-[var(--foreground)] group-hover:text-[var(--chart-2)] transition leading-snug">Starving Crossings, Fifteen Children, and One Final Day</div>
+            <div class="text-xs text-[var(--muted-foreground)] leading-snug">Kirkpatrick walk, DAR Patriot, Saxony Walthers, 15 Senft kids &amp; Feb. 16, 1948</div>
           </div>
           <span class="text-xs font-semibold text-[var(--chart-2)] shrink-0">Read Here &rarr;</span>
         </button>
@@ -270,7 +270,7 @@
           </div>
 
           <!-- Pedigree Tree Container -->
-          <div id="pedigreeContainer" class="space-y-2.5"></div>
+          <div id="pedigreeContainer" class="space-y-2.5 overflow-x-auto pb-2"></div>
         </section>
 
         <!-- TAB 2: DIRECTORY -->
@@ -293,11 +293,11 @@
             <p class="text-xs leading-relaxed text-[var(--muted-foreground)]">
               <strong class="text-[var(--foreground)]">Robert Franklin McAllister (1917–1990)</strong> and Hollywood legend <strong class="text-[var(--foreground)]">John Wayne</strong> — born <strong class="text-[var(--foreground)]">Marion Robert Morrison</strong> in Winterset, Madison County, Iowa — are <strong class="text-[var(--foreground)]">Half 9th Cousins</strong> through their shared 8th great-grandfather, <strong class="text-[var(--foreground)]">Thomas Bliss Sr.</strong>, Original Founder of Hartford, Connecticut. Thomas Bliss Sr. married twice in Gloucester, England: his 1st wife <strong>Margaret Snowe</strong> was mother of your ancestor <strong>Thomas Bliss Jr.</strong> (Saybrook &amp; Norwich, CT), while his 2nd wife <strong>Margaret Hulings</strong> was mother of John Wayne's ancestor <strong>Mary (Bliss) Parsons</strong> — famously accused of witchcraft in Northampton, MA and acquitted by a Boston jury in 1674.
             </p>
-            <div class="overflow-x-auto pt-1">
-              <table class="w-full text-left border-collapse text-xs">
+            <div class="overflow-x-auto pt-1 -mx-1 px-1">
+              <table class="w-full min-w-[560px] text-left border-collapse text-xs">
                 <thead>
                   <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
-                    <th class="py-2 pr-3 font-medium">Step</th>
+                    <th class="py-2 pr-3 font-medium whitespace-nowrap">Step</th>
                     <th class="py-2 pr-3 font-medium">Your McAllister – Senft Line</th>
                     <th class="py-2 font-medium">John Wayne (Morrison) Line</th>
                   </tr>
@@ -367,7 +367,7 @@
         <!-- TAB 6: UNIFIED HEIRLOOM FAMILY STORIES (BOTH VOLUMES IN-PAGE) -->
         <section id="tab-stories" class="tab-panel hidden space-y-6 max-w-4xl mx-auto">
           <!-- Sticky Story Reader Control Bar -->
-          <div class="no-print sticky top-2 z-20 rounded-2xl bg-[var(--card)]/95 backdrop-blur border border-[var(--border)] shadow-sm overflow-hidden">
+          <div class="no-print md:sticky md:top-2 z-20 rounded-2xl bg-[var(--card)]/95 backdrop-blur border border-[var(--border)] shadow-sm overflow-hidden">
             <div class="h-1 w-full bg-[var(--background)]">
               <div id="story-read-progress" class="h-full bg-[var(--primary)] transition-all duration-150" style="width: 14%;"></div>
             </div>
@@ -559,7 +559,7 @@
         <summary class="font-semibold cursor-pointer text-[var(--foreground)] select-none">Archival Trail &middot; Verified Magna Carta &amp; Gateway Authorities</summary>
         <ul class="mt-2.5 space-y-1.5 text-[var(--muted-foreground)] list-disc pl-5">
           <li><strong class="text-[var(--foreground)]">Magna Carta Ancestry (2nd ed., 2011):</strong> Douglas Richardson, Vol. I, pp. 1&ndash;2 (<em>ABELL</em>) &amp; <em>Royal Ancestry</em> (2013), Vol. I, p. 107 &mdash; documents Robert Abell &rarr; George Abell &amp; Frances Cotton &rarr; Sir George Cotton &rarr; Sir John Sutton, K.G. &rarr; Barons Berkeley &rarr; Saher de Quincy.</li>
-          <li><strong class="text-[var(--foreground)]">Medieval English Ancestors of Robert Abell (2001):</strong> Carl Boyer, 3rd; reviewed and badged by the WikiTree Magna Carta Project (<code>Abell-9</code>, <code>Cotton-12</code>).</li>
+          <li><strong class="text-[var(--foreground)]">Medieval English Ancestors of Robert Abell (2001):</strong> Carl Boyer, 3rd; reviewed and badged by the WikiTree Magna Carta Project (<a href="https://www.wikitree.com/wiki/Abell-9" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Abell-9</a>, <a href="https://www.wikitree.com/wiki/Cotton-12" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Cotton-12</a>).</li>
           <li><strong class="text-[var(--foreground)]">Secondary Royal/Noble Line:</strong> Frances Cotton&rsquo;s mother, Mary Mainwaring, descended from Sir Robert Corbet &amp; Elizabeth Vernon (daughter of Sir Henry Vernon &amp; Anne Talbot), linking into the Earls of Shrewsbury and Plantagenet lines.</li>
         </ul>
       </details>
@@ -625,9 +625,9 @@
       <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 text-xs">
         <summary class="font-semibold cursor-pointer text-[var(--foreground)] select-none">Archival Trail &middot; Colonial &amp; Revolutionary Verification</summary>
         <ul class="mt-2.5 space-y-1.5 text-[var(--muted-foreground)] list-disc pl-5">
-          <li><strong class="text-[var(--foreground)]">Frances Hutchins (1651):</strong> Essex County Quarterly Court Records; WikiTree <code>Hutchins-900</code> &amp; Janet Delorey, <em>The Essex Genealogist</em> (2001).</li>
-          <li><strong class="text-[var(--foreground)]">Three U.S. Presidential Shared Ancestors:</strong> Sgt. Caleb Abell (<code>Abell-2</code>, Grover Cleveland); William Hyde (<code>Hyde-64</code>, Millard Fillmore); John Merrill Sr. (<code>Merrill-912</code>, Franklin Pierce).</li>
-          <li><strong class="text-[var(--foreground)]">Revolutionary War &amp; Green Mountain Boys:</strong> Capt. Adam Hurlbut (<code>Hurlbut-279</code>, NSSAR Patriot), Ephraim Samuel Hyde (FamilySearch <code>L4YM-LS7</code>), and Dr. Ebenezer Warner &amp; Martha Galpin (<code>Warner-1615</code>, <code>Galpin-198</code>).</li>
+          <li><strong class="text-[var(--foreground)]">Frances Hutchins (1651):</strong> Essex County Quarterly Court Records; WikiTree <a href="https://www.wikitree.com/wiki/Hutchins-900" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Hutchins-900</a> &amp; Janet Delorey, <em>The Essex Genealogist</em> (2001).</li>
+          <li><strong class="text-[var(--foreground)]">Three U.S. Presidential Shared Ancestors:</strong> Sgt. Caleb Abell (<a href="https://www.wikitree.com/wiki/Abell-2" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Abell-2</a>, Grover Cleveland); William Hyde (<a href="https://www.wikitree.com/wiki/Hyde-64" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Hyde-64</a>, Millard Fillmore); John Merrill Sr. (<a href="https://www.wikitree.com/wiki/Merrill-912" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Merrill-912</a>, Franklin Pierce).</li>
+          <li><strong class="text-[var(--foreground)]">Revolutionary War &amp; Green Mountain Boys:</strong> Capt. Adam Hurlbut (<a href="https://www.wikitree.com/wiki/Hurlbut-279" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Hurlbut-279</a>, NSSAR Patriot), Ephraim Samuel Hyde (FamilySearch <a href="https://www.familysearch.org/tree/person/details/L4YM-LS7" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">L4YM-LS7</a>), and Dr. Ebenezer Warner &amp; Martha Galpin (<a href="https://www.wikitree.com/wiki/Warner-1615" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Warner-1615</a>, <a href="https://www.wikitree.com/wiki/Galpin-198" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Galpin-198</a>).</li>
         </ul>
       </details>
     </article>
@@ -703,8 +703,8 @@
       <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 text-xs">
         <summary class="font-semibold cursor-pointer text-[var(--foreground)] select-none">Archival Trail &middot; Bliss, Parsons &amp; Morrison Sources</summary>
         <ul class="mt-2.5 space-y-1.5 text-[var(--muted-foreground)] list-disc pl-5">
-          <li><strong class="text-[var(--foreground)]">Thomas Bliss Sr. Two-Wives Proof:</strong> <em>The American Genealogist</em>, Vol. 91 (Jan. 2019); WikiTree <code>Bliss-1</code>, <code>Bliss-2</code>, &amp; <code>Bliss-86</code> (Mary Bliss Parsons).</li>
-          <li><strong class="text-[var(--foreground)]">Morrison &amp; Parsons Line:</strong> WikiTree <code>Parsons-1760</code>, <code>Parsons-1761</code>, <code>Morrison-2413</code>, <code>Morrison-5041</code>; <em>History of Adams County, Ohio</em> (1900) for Robert Morrison (1782&ndash;1863, United Irishmen).</li>
+          <li><strong class="text-[var(--foreground)]">Thomas Bliss Sr. Two-Wives Proof:</strong> <em>The American Genealogist</em>, Vol. 91 (Jan. 2019); WikiTree <a href="https://www.wikitree.com/wiki/Bliss-1" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Bliss-1</a>, <a href="https://www.wikitree.com/wiki/Bliss-2" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Bliss-2</a>, &amp; <a href="https://www.wikitree.com/wiki/Bliss-86" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Bliss-86</a> (Mary Bliss Parsons).</li>
+          <li><strong class="text-[var(--foreground)]">Morrison &amp; Parsons Line:</strong> WikiTree <a href="https://www.wikitree.com/wiki/Parsons-1760" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Parsons-1760</a>, <a href="https://www.wikitree.com/wiki/Parsons-1761" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Parsons-1761</a>, <a href="https://www.wikitree.com/wiki/Morrison-2413" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Morrison-2413</a>, <a href="https://www.wikitree.com/wiki/Morrison-5041" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Morrison-5041</a>; <em>History of Adams County, Ohio</em> (1900) for Robert Morrison (1782&ndash;1863, United Irishmen).</li>
           <li><strong class="text-[var(--foreground)]">Linn County Overlap:</strong> Robert Emmet Brown &amp; Mary/Margaret Kennedy marriage, Nov. 22, 1881, Cedar Rapids, Linn County, Iowa; Eldad Parsons in 1840 U.S. Census, Essex, Chittenden Co., VT.</li>
         </ul>
       </details>
@@ -791,7 +791,7 @@
       <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 text-xs">
         <summary class="font-semibold cursor-pointer text-[var(--foreground)] select-none">Archival Trail &middot; 4 Iowa Legislative &amp; Newspaper Sources</summary>
         <ul class="mt-2.5 space-y-1.5 text-[var(--muted-foreground)] list-disc pl-5">
-          <li><strong class="text-[var(--foreground)]">Iowa Legislature Biographical Directory:</strong> Hon. John McAllister (<code>personID=3412</code>), 30th&ndash;32nd General Assemblies (1904&ndash;1909).</li>
+          <li><strong class="text-[var(--foreground)]">Iowa Legislature Biographical Directory:</strong> Hon. John McAllister (<a href="https://www.legis.iowa.gov/legislators/legislator?ga=30&personID=3412" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Iowa Legislature #3412</a>), 30th&ndash;32nd General Assemblies (1904&ndash;1909).</li>
           <li><strong class="text-[var(--foreground)]">History of Linn County, Iowa (1878):</strong> Confirms NYC arrival (June 6, 1852), Co. I 69th Ohio Infantry, Resaca neck wound, Jan. 15, 1871 marriage to Orissa Hutchins, and Perley&rsquo;s birth (Oct. 18, 1876).</li>
           <li><strong class="text-[var(--foreground)]">Annals of Iowa (Jan. 1929) &amp; The Evening Gazette and Republican (Nov. 3, 1927, p. 21):</strong> Documents Libby Prison imprisonment, Sherman&rsquo;s March to the Sea, Grand Review, and Cedar Rapids passing (Apr. 17, 1928).</li>
         </ul>
@@ -816,7 +816,7 @@
       <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 text-xs">
         <summary class="font-semibold cursor-pointer text-[var(--foreground)] select-none">Archival Trail &middot; Palo &amp; Cedar Rapids Family Records</summary>
         <ul class="mt-2.5 space-y-1.5 text-[var(--muted-foreground)] list-disc pl-5">
-          <li><strong class="text-[var(--foreground)]">Perley J. McAllister (b. Oct. 18, 1876):</strong> <em>History of Linn County, Iowa</em> (1878) &amp; FamilySearch <code>L694-T2S</code> (9 children of John &amp; Orissa McAllister).</li>
+          <li><strong class="text-[var(--foreground)]">Perley J. McAllister (b. Oct. 18, 1876):</strong> <em>History of Linn County, Iowa</em> (1878) &amp; FamilySearch <a href="https://www.familysearch.org/tree/person/details/L694-T2S" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">L694-T2S</a> (9 children of John &amp; Orissa McAllister).</li>
           <li><strong class="text-[var(--foreground)]">Frank Prusek (1857&ndash;1918) &amp; Frances Chmelik (1855&ndash;1922):</strong> Family records &amp; Cedar Rapids Czech-Bohemian community indexes (1925 Iowa State Census &amp; Czech National Cemetery flagged for next-step village-of-origin lookup).</li>
           <li><strong class="text-[var(--foreground)]">Robert Franklin McAllister (1917&ndash;1990) &amp; Eleanor M. Senft (1927&ndash;2005):</strong> Confirmed via 2026 Brosh Chapel obituary of son Robert George McAllister (1946&ndash;2026, inurnment at Palo Cemetery).</li>
         </ul>
@@ -1001,9 +1001,9 @@
       <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 text-xs">
         <summary class="font-semibold cursor-pointer text-[var(--foreground)] select-none">Archival Trail &middot; Kirkpatrick, Johnson &amp; Long Sources</summary>
         <ul class="mt-2.5 space-y-1.5 text-[var(--muted-foreground)] list-disc pl-5">
-          <li><strong class="text-[var(--foreground)]">Somerset County Historical Quarterly (Vol. III) &amp; WikiTree <code>Kirkpatrick-1022</code>:</strong> Andrew Kirkpatrick (c. 1690, Dumfriesshire &rarr; Belfast 1725 &rarr; starving Atlantic crossing &rarr; Basking Ridge, NJ).</li>
-          <li><strong class="text-[var(--foreground)]">DAR Patriot Ancestor #A065647 &amp; 1822 Sussex Co., NJ Will:</strong> Lt. John Kirkpatrick (<code>Kirkpatrick-3717</code>), explicitly naming heirs of deceased son Andrew Kirkpatrick.</li>
-          <li><strong class="text-[var(--foreground)]">Portrait and Biographical Album of Benton County, Iowa (1887, pp. 263&ndash;264):</strong> David Kirkpatrick&rsquo;s 1,200+ acres in Canton Twp. &amp; family trail via Hardin Co., OH (FamilySearch <code>KLJR-GF6</code>).</li>
+          <li><strong class="text-[var(--foreground)]">Somerset County Historical Quarterly (Vol. III) &amp; WikiTree <a href="https://www.wikitree.com/wiki/Kirkpatrick-1022" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Kirkpatrick-1022</a>:</strong> Andrew Kirkpatrick (c. 1690, Dumfriesshire &rarr; Belfast 1725 &rarr; starving Atlantic crossing &rarr; Basking Ridge, NJ).</li>
+          <li><strong class="text-[var(--foreground)]">DAR Patriot Ancestor #A065647 &amp; 1822 Sussex Co., NJ Will:</strong> Lt. John Kirkpatrick (<a href="https://www.wikitree.com/wiki/Kirkpatrick-3717" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Kirkpatrick-3717</a>), explicitly naming heirs of deceased son Andrew Kirkpatrick.</li>
+          <li><strong class="text-[var(--foreground)]">Portrait and Biographical Album of Benton County, Iowa (1887, pp. 263&ndash;264):</strong> David Kirkpatrick&rsquo;s 1,200+ acres in Canton Twp. &amp; family trail via Hardin Co., OH (FamilySearch <a href="https://www.familysearch.org/tree/person/details/KLJR-GF6" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">KLJR-GF6</a>).</li>
         </ul>
       </details>
     </article>
@@ -1058,7 +1058,7 @@
       <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 text-xs">
         <summary class="font-semibold cursor-pointer text-[var(--foreground)] select-none">Archival Trail &middot; Bixby &amp; Perry Records</summary>
         <ul class="mt-2.5 space-y-1.5 text-[var(--muted-foreground)] list-disc pl-5">
-          <li><strong class="text-[var(--foreground)]">Joel Bixby (1789&ndash;1870):</strong> FamilySearch <code>KJPD-F9N</code>, <code>L5JZ-4GG</code>; WikiTree <code>Bixby-1038</code>; Find A Grave #37047731 (Stockton, Portage Co., WI).</li>
+          <li><strong class="text-[var(--foreground)]">Joel Bixby (1789&ndash;1870):</strong> FamilySearch <a href="https://www.familysearch.org/tree/person/details/KJPD-F9N" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">KJPD-F9N</a>, <a href="https://www.familysearch.org/tree/person/details/L5JZ-4GG" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">L5JZ-4GG</a>; WikiTree <a href="https://www.wikitree.com/wiki/Bixby-1038" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">Bixby-1038</a>; Find A Grave #37047731 (Stockton, Portage Co., WI).</li>
           <li><strong class="text-[var(--foreground)]">Anson Philander Bixby (1814&ndash;1896) &amp; Electa Sarah Bruce (1829&ndash;1903):</strong> Dodge Co., WI marriage (Nov. 23, 1845) &amp; Oakwood Cemetery, Shellsburg, IA.</li>
           <li><strong class="text-[var(--foreground)]">Wallace Edgar Bixby (1851&ndash;1926) &amp; Abigail Jane &ldquo;Abi&rdquo; Perry (1856&ndash;1917):</strong> Oakwood Cemetery gravestone readings (confirming May 31, 1926 death date) &amp; Benton County Perry records.</li>
         </ul>
@@ -1084,7 +1084,7 @@
         <summary class="font-semibold cursor-pointer text-[var(--foreground)] select-none">Archival Trail &middot; Saxony &amp; Benton County Records</summary>
         <ul class="mt-2.5 space-y-1.5 text-[var(--muted-foreground)] list-disc pl-5">
           <li><strong class="text-[var(--foreground)]">History of Benton County, Iowa (1910, pp. 557&ndash;558):</strong> Full biography of Frederich G. Walther (b. June 30, 1843, Saxony; arrived April 1865), Christina Johannah Kahler (m. Feb. 13, 1867, Geneseo, IL), and parents Gottlob &amp; Caroline Walther in Saxony.</li>
-          <li><strong class="text-[var(--foreground)]">FamilySearch <code>L241-6HS</code> &amp; Mount Auburn Cemetery:</strong> Confirms Christina (1847&ndash;1926), Frederich (1843&ndash;1928), and correct surname spelling <em>Walther</em>.</li>
+          <li><strong class="text-[var(--foreground)]">FamilySearch <a href="https://www.familysearch.org/tree/person/details/L241-6HS" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80 font-mono">L241-6HS</a> &amp; Mount Auburn Cemetery:</strong> Confirms Christina (1847&ndash;1926), Frederich (1843&ndash;1928), and correct surname spelling <em>Walther</em>.</li>
         </ul>
       </details>
     </article>
@@ -1240,12 +1240,17 @@
           </div>
 
           <!-- Unified Chapter Pagination Footer -->
-          <div id="story-chapter-pager" class="no-print flex items-center justify-between gap-3 pt-2 pb-2">
-            <button id="story-btn-prev" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--card)] text-sm font-semibold text-[var(--foreground)] hover:border-[var(--primary)] disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer">
-              &larr; Previous
-            </button>
-            <span id="story-pager-indicator" class="text-xs font-semibold text-[var(--muted-foreground)] tabular-nums">1 / 7</span>
-            <button id="story-btn-next" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[var(--primary)] text-sm font-semibold text-[var(--primary-foreground)] hover:opacity-90 disabled:opacity-40 disabled:cursor-not-allowed transition-opacity cursor-pointer">
+          <div id="story-chapter-pager" class="no-print flex flex-col sm:flex-row items-center justify-between gap-2.5 pt-2 pb-2">
+            <div class="flex items-center justify-between w-full sm:w-auto gap-2 order-1 sm:order-none">
+              <button id="story-btn-prev" type="button" class="whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-[var(--border)] bg-[var(--card)] text-xs sm:text-sm font-semibold text-[var(--foreground)] hover:border-[var(--primary)] disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer">
+                &larr; Previous
+              </button>
+              <button id="story-btn-next" type="button" class="sm:hidden whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[var(--primary)] text-xs font-semibold text-[var(--primary-foreground)] hover:opacity-90 disabled:opacity-40 disabled:cursor-not-allowed transition-opacity cursor-pointer">
+                Next Chapter &rarr;
+              </button>
+            </div>
+            <span id="story-pager-indicator" class="text-xs font-semibold text-[var(--muted-foreground)] tabular-nums text-center">1 / 7</span>
+            <button id="story-btn-next-desktop" type="button" class="hidden sm:inline-flex whitespace-nowrap items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[var(--primary)] text-sm font-semibold text-[var(--primary-foreground)] hover:opacity-90 disabled:opacity-40 disabled:cursor-not-allowed transition-opacity cursor-pointer">
               Next Chapter &rarr;
             </button>
           </div>
@@ -1270,7 +1275,7 @@
   </div>
 
   <!-- Mobile Detail Sheet / Modal -->
-  <div id="mobileModal" class="fixed inset-0 z-50 hidden lg:hidden bg-black/50 p-3 flex items-end sm:items-center justify-center">
+  <div id="mobileModal" role="dialog" aria-modal="true" aria-label="Ancestor Profile" class="fixed inset-0 z-50 hidden lg:hidden bg-black/50 p-3 flex items-end sm:items-center justify-center">
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl w-full max-w-lg max-h-[85vh] overflow-y-auto p-4 space-y-3">
       <div class="flex items-center justify-between border-b border-[var(--border)] pb-2">
         <span class="text-xs font-semibold text-[var(--muted-foreground)]">Ancestor Profile</span>
@@ -2762,6 +2767,23 @@
       return BRANCH_META[branch] || BRANCH_META['Root'];
     }
 
+    function formatSourceLinks(src) {
+      let out = src;
+      // Linkify WikiTree IDs (e.g. WikiTree Abell-9, Bliss-1, Kirkpatrick-1022)
+      out = out.replace(/\b([A-Z][a-z]+-\d+)\b/g, (m) =>
+        `<a href="https://www.wikitree.com/wiki/${m}" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      // Linkify FamilySearch PIDs (e.g. L694-T2S, KLJR-GF6)
+      out = out.replace(/\b([A-Z0-9]{4}-[A-Z0-9]{3})\b/g, (m) =>
+        `<a href="https://www.familysearch.org/tree/person/details/${m}" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">${m}</a>`
+      );
+      // Linkify Iowa Legislature personID=3412
+      out = out.replace(/personID=3412/g,
+        `<a href="https://www.legis.iowa.gov/legislators/legislator?ga=30&personID=3412" target="_blank" rel="noopener noreferrer" class="underline text-[var(--link)] hover:opacity-80">Iowa Legislature #3412</a>`
+      );
+      return out;
+    }
+
     function renderInspector(id) {
       const p = PEOPLE_MAP[id];
       if (!p) return;
@@ -2835,7 +2857,7 @@
         <div class="space-y-1 border-t border-[var(--border)] pt-3">
           <div class="text-xs font-semibold text-[var(--muted-foreground)]">Sources</div>
           <ul class="list-disc pl-4 text-xs text-[var(--muted-foreground)] space-y-0.5">
-            ${(p.sources || []).map(s => `<li>${s}</li>`).join('')}
+            ${(p.sources || []).map(s => `<li>${formatSourceLinks(s)}</li>`).join('')}
           </ul>
         </div>
       `;
@@ -3078,17 +3100,19 @@
     });
 
     document.getElementById('btnMagnaCarta').addEventListener('click', () => {
-      // Switch to tree tab and expand entire Magna Carta trail
-      document.querySelector('[data-tab="tree"]').click();
+      activateMainTab('tree');
       highlightMode = 'magna';
       expandedNodes = new Set(MAGNA_CARTA_PATH);
       document.getElementById('treeSearch').value = '';
       document.getElementById('branchFilter').value = 'all';
       selectPerson('saher-de-quincy', false);
       renderPedigree();
+      const nav = document.getElementById('mainNavTabs');
+      if (nav) nav.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
 
     document.getElementById('btnResetView').addEventListener('click', () => {
+      activateMainTab('tree');
       highlightMode = null;
       document.getElementById('treeSearch').value = '';
       document.getElementById('branchFilter').value = 'all';
@@ -3100,6 +3124,8 @@
       ]);
       selectPerson('robert-franklin-mcallister', false);
       renderPedigree();
+      const nav = document.getElementById('mainNavTabs');
+      if (nav) nav.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
 
     document.getElementById('treeSearch').addEventListener('input', renderPedigree);
@@ -3140,8 +3166,10 @@
     }
 
     document.getElementById('btnJohnWayne').addEventListener('click', () => {
-      document.querySelector('[data-tab="wayne"]').click();
+      activateMainTab('wayne');
       selectPerson('thomas-bliss-sr', false);
+      const nav = document.getElementById('mainNavTabs');
+      if (nav) nav.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
 
 
@@ -3201,6 +3229,7 @@
       const pagerEl = document.getElementById('story-chapter-pager');
       const btnPrev = document.getElementById('story-btn-prev');
       const btnNext = document.getElementById('story-btn-next');
+      const btnNextDesk = document.getElementById('story-btn-next-desktop');
       const pagerInd = document.getElementById('story-pager-indicator');
       const progressBar = document.getElementById('story-read-progress');
       const btnModeCh = document.getElementById('story-mode-chapters');
@@ -3238,15 +3267,18 @@
         });
         pagerEl.classList.toggle('hidden', storyMode === 'full');
         btnPrev.disabled = activeCh === 0;
-        btnNext.disabled = activeCh === bk.chapters.length - 1;
-        btnNext.textContent = activeCh === bk.chapters.length - 1 ? 'Finished Book' : 'Next Chapter →';
+        const atEnd = activeCh === bk.chapters.length - 1;
+        const nextLabel = atEnd ? 'Finished Book' : 'Next Chapter →';
+        btnNext.disabled = atEnd;
+        btnNext.textContent = nextLabel;
+        if (btnNextDesk) { btnNextDesk.disabled = atEnd; btnNextDesk.textContent = nextLabel; }
         pagerInd.textContent = `${activeCh + 1} / ${bk.chapters.length} · ${bk.chapters[activeCh].label}`;
         if (storyMode === 'chapters') {
           progressBar.style.width = `${Math.round(((activeCh + 1) / bk.chapters.length) * 100)}%`;
         }
         renderStoryNav();
         if (scrollToReader) {
-          const tabEl = document.getElementById('tab-stories');
+          const tabEl = document.getElementById('mainNavTabs') || document.getElementById('tab-stories');
           if (tabEl) tabEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
       }
@@ -3280,6 +3312,7 @@
       btnModeFull.addEventListener('click', () => setStoryMode('full'));
       btnPrev.addEventListener('click', () => setStoryChapter(activeCh - 1, true));
       btnNext.addEventListener('click', () => setStoryChapter(activeCh + 1, true));
+      if (btnNextDesk) btnNextDesk.addEventListener('click', () => setStoryChapter(activeCh + 1, true));
       if (btnPrint) btnPrint.addEventListener('click', () => window.print());
 
       const SVG_NS = "http://www.w3.org/2000/svg";
